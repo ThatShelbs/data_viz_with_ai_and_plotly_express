@@ -8,7 +8,7 @@ What it does for each notebook
    on GitHub and in the HTML portables. (Learners who run it get interactive charts.)
 2. Saves the chart from every code cell tagged "image:<file_name>" to images/<file_name>.png
 3. Saves the notebook with its outputs
-4. Exports a self-contained HTML copy (images embedded) to portables/
+4. Exports a self-contained HTML copy (images embedded, web links open in a new tab) to portables/
 """
 
 import base64
@@ -65,5 +65,8 @@ for path in notebooks:
     exporter = HTMLExporter(template_name="lab")
     exporter.embed_images = True
     html, _ = exporter.from_notebook_node(nb, resources={"metadata": {"path": str(ROOT)}})
+    # Open web links (like the Colab badge) in a new tab. Colab refuses to load inside
+    # a frame, so without this the badge does nothing in previews like Outlook, Teams or OneDrive
+    html = html.replace('<a href="http', '<a target="_blank" rel="noopener" href="http')
     (PORTABLES / f"{path.stem}.html").write_text(html, encoding="utf-8")
     print(f"  done: {count} code cells, portable saved")
