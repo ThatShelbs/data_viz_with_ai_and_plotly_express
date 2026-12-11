@@ -1,0 +1,1826 @@
+date,month,weekday,truck,neighborhood,temp_f,rain_in,customers,tacos_sold,revenue,avg_rating
+2025-01-01,Jan,Wed,Guac & Roll,Downtown,37.0,0.0,201,199,1692.0,4.75
+2025-01-02,Jan,Thu,Guac & Roll,Downtown,29.0,0.0,183,162,1267.5,4.57
+2025-01-03,Jan,Fri,Guac & Roll,Downtown,39.0,0.0,212,201,1753.25,4.6
+2025-01-04,Jan,Sat,Guac & Roll,Downtown,40.0,0.0,151,134,1087.75,4.6
+2025-01-05,Jan,Sun,Guac & Roll,Downtown,23.0,0.0,101,110,855.75,4.31
+2025-01-06,Jan,Mon,Guac & Roll,Downtown,27.0,0.22,127,125,972.0,4.55
+2025-01-07,Jan,Tue,Guac & Roll,Downtown,35.0,0.0,164,158,1228.75,4.44
+2025-01-08,Jan,Wed,Guac & Roll,Downtown,33.0,0.0,180,155,1355.5,4.73
+2025-01-09,Jan,Thu,Guac & Roll,Downtown,34.0,0.0,220,221,1718.25,4.5
+2025-01-10,Jan,Fri,Guac & Roll,Downtown,29.0,0.81,59,63,514.0,4.44
+2025-01-11,Jan,Sat,Guac & Roll,Downtown,39.0,0.0,140,172,1337.75,4.74
+2025-01-12,Jan,Sun,Guac & Roll,Downtown,39.0,0.0,143,134,1174.0,4.74
+2025-01-13,Jan,Mon,Guac & Roll,Downtown,35.0,1.01,54,43,347.75,4.61
+2025-01-14,Jan,Tue,Guac & Roll,Downtown,41.0,0.0,208,240,2015.0,4.58
+2025-01-15,Jan,Wed,Guac & Roll,Downtown,37.0,0.0,215,210,1649.25,4.75
+2025-01-16,Jan,Thu,Guac & Roll,Downtown,29.0,0.74,55,53,414.75,4.36
+2025-01-17,Jan,Fri,Guac & Roll,Downtown,36.0,0.24,131,145,1136.5,4.56
+2025-01-18,Jan,Sat,Guac & Roll,Downtown,28.0,0.0,124,114,967.0,4.07
+2025-01-19,Jan,Sun,Guac & Roll,Downtown,39.0,0.03,143,150,1105.0,4.86
+2025-01-20,Jan,Mon,Guac & Roll,Downtown,34.0,0.23,145,161,1262.25,4.28
+2025-01-21,Jan,Tue,Guac & Roll,Downtown,33.0,0.55,78,79,659.25,4.51
+2025-01-22,Jan,Wed,Guac & Roll,Downtown,30.0,0.01,165,160,1300.25,4.66
+2025-01-23,Jan,Thu,Guac & Roll,Downtown,41.0,0.0,211,185,1599.25,4.54
+2025-01-24,Jan,Fri,Guac & Roll,Downtown,33.0,0.0,190,200,1645.0,4.3
+2025-01-25,Jan,Sat,Guac & Roll,Downtown,32.0,0.06,139,123,1202.25,4.47
+2025-01-26,Jan,Sun,Guac & Roll,Downtown,32.0,0.0,120,107,917.5,4.37
+2025-01-27,Jan,Mon,Guac & Roll,Downtown,37.0,0.0,186,182,1512.25,4.67
+2025-01-28,Jan,Tue,Guac & Roll,Downtown,36.0,0.67,80,84,679.0,4.4
+2025-01-29,Jan,Wed,Guac & Roll,Downtown,37.0,0.0,188,189,1628.75,4.67
+2025-01-30,Jan,Thu,Guac & Roll,Downtown,37.0,1.75,26,39,250.75,4.18
+2025-01-31,Jan,Fri,Guac & Roll,Downtown,47.0,0.0,242,252,2150.75,4.67
+2025-02-01,Feb,Sat,Guac & Roll,Downtown,32.0,0.0,143,137,1115.75,4.72
+2025-02-02,Feb,Sun,Guac & Roll,Downtown,32.0,0.0,127,113,998.75,4.57
+2025-02-03,Feb,Mon,Guac & Roll,Downtown,30.0,0.02,184,180,1507.25,4.8
+2025-02-04,Feb,Tue,Guac & Roll,Downtown,39.0,0.0,208,191,1598.5,5.0
+2025-02-05,Feb,Wed,Guac & Roll,Downtown,42.0,1.17,41,43,362.75,4.4
+2025-02-06,Feb,Thu,Guac & Roll,Downtown,34.0,0.24,135,125,1156.0,4.72
+2025-02-07,Feb,Fri,Guac & Roll,Downtown,30.0,0.7,79,80,615.5,4.21
+2025-02-08,Feb,Sat,Guac & Roll,Downtown,30.0,0.0,118,108,959.75,4.35
+2025-02-09,Feb,Sun,Guac & Roll,Downtown,39.0,0.26,105,97,893.25,4.58
+2025-02-10,Feb,Mon,Guac & Roll,Downtown,40.0,0.0,208,200,1639.5,4.5
+2025-02-11,Feb,Tue,Guac & Roll,Downtown,39.0,0.0,204,218,1693.5,4.4
+2025-02-12,Feb,Wed,Guac & Roll,Downtown,32.0,0.21,147,142,1237.25,4.39
+2025-02-13,Feb,Thu,Guac & Roll,Downtown,38.0,0.87,59,65,495.75,4.54
+2025-02-14,Feb,Fri,Guac & Roll,Downtown,37.0,0.35,119,108,888.75,4.46
+2025-02-15,Feb,Sat,Guac & Roll,Downtown,38.0,0.0,148,143,1168.5,5.0
+2025-02-16,Feb,Sun,Guac & Roll,Downtown,42.0,0.0,126,129,997.5,4.46
+2025-02-17,Feb,Mon,Guac & Roll,Downtown,38.0,0.12,163,161,1318.0,4.42
+2025-02-18,Feb,Tue,Guac & Roll,Downtown,41.0,0.0,202,197,1606.0,5.0
+2025-02-19,Feb,Wed,Guac & Roll,Downtown,38.0,0.0,213,202,1619.5,4.55
+2025-02-20,Feb,Thu,Guac & Roll,Downtown,39.0,0.0,191,192,1621.5,4.74
+2025-02-21,Feb,Fri,Guac & Roll,Downtown,42.0,0.0,207,222,1663.25,4.76
+2025-02-22,Feb,Sat,Guac & Roll,Downtown,29.0,0.0,117,109,869.75,4.79
+2025-02-23,Feb,Sun,Guac & Roll,Downtown,36.0,0.0,156,152,1302.0,4.53
+2025-02-24,Feb,Mon,Guac & Roll,Downtown,36.0,0.0,196,207,1629.75,4.71
+2025-02-25,Feb,Tue,Guac & Roll,Downtown,35.0,0.84,79,91,711.0,4.11
+2025-02-26,Feb,Wed,Guac & Roll,Downtown,37.0,0.14,195,189,1509.25,4.6
+2025-02-27,Feb,Thu,Guac & Roll,Downtown,48.0,1.04,58,60,517.75,4.22
+2025-02-28,Feb,Fri,Guac & Roll,Downtown,34.0,0.0,198,190,1637.25,4.39
+2025-03-01,Mar,Sat,Guac & Roll,Downtown,46.0,0.0,167,163,1177.0,4.62
+2025-03-02,Mar,Sun,Guac & Roll,Downtown,30.0,0.0,117,106,787.5,4.52
+2025-03-03,Mar,Mon,Guac & Roll,Downtown,38.0,0.0,212,201,1709.0,4.85
+2025-03-04,Mar,Tue,Guac & Roll,Downtown,42.0,0.06,219,217,1706.5,4.86
+2025-03-05,Mar,Wed,Guac & Roll,Downtown,44.0,0.0,203,207,1636.0,4.87
+2025-03-06,Mar,Thu,Guac & Roll,Downtown,45.0,0.5,119,127,1095.75,4.72
+2025-03-07,Mar,Fri,Guac & Roll,Downtown,46.0,0.0,216,207,1784.5,4.32
+2025-03-08,Mar,Sat,Guac & Roll,Downtown,40.0,0.0,145,159,1252.0,4.71
+2025-03-09,Mar,Sun,Guac & Roll,Downtown,39.0,0.0,155,157,1317.5,4.29
+2025-03-10,Mar,Mon,Guac & Roll,Downtown,48.0,0.0,246,250,1857.25,4.5
+2025-03-11,Mar,Tue,Guac & Roll,Downtown,42.0,0.94,64,57,550.0,4.47
+2025-03-12,Mar,Wed,Guac & Roll,Downtown,35.0,0.0,191,164,1359.25,4.52
+2025-03-13,Mar,Thu,Guac & Roll,Downtown,37.0,0.4,135,138,1114.25,4.45
+2025-03-14,Mar,Fri,Guac & Roll,Downtown,38.0,0.0,246,233,1993.25,4.76
+2025-03-15,Mar,Sat,Guac & Roll,Downtown,47.0,0.0,165,160,1430.0,4.28
+2025-03-16,Mar,Sun,Guac & Roll,Downtown,45.0,0.03,136,129,997.75,4.74
+2025-03-17,Mar,Mon,Guac & Roll,Downtown,49.0,0.5,133,119,1064.0,4.71
+2025-03-18,Mar,Tue,Guac & Roll,Downtown,43.0,0.04,196,183,1633.25,4.43
+2025-03-19,Mar,Wed,Guac & Roll,Downtown,46.0,0.0,215,225,1855.75,4.31
+2025-03-20,Mar,Thu,Guac & Roll,Downtown,50.0,0.0,240,227,1945.5,4.36
+2025-03-21,Mar,Fri,Guac & Roll,Downtown,44.0,0.0,221,222,1807.75,4.5
+2025-03-22,Mar,Sat,Guac & Roll,Downtown,49.0,0.0,165,169,1423.5,4.49
+2025-03-23,Mar,Sun,Guac & Roll,Downtown,43.0,0.0,160,157,1210.5,4.49
+2025-03-24,Mar,Mon,Guac & Roll,Downtown,45.0,0.07,206,193,1627.0,4.56
+2025-03-25,Mar,Tue,Guac & Roll,Downtown,45.0,0.0,227,246,1890.75,4.41
+2025-03-26,Mar,Wed,Guac & Roll,Downtown,41.0,0.82,85,88,681.5,4.44
+2025-03-27,Mar,Thu,Guac & Roll,Downtown,51.0,0.0,239,213,1875.5,4.57
+2025-03-28,Mar,Fri,Guac & Roll,Downtown,46.0,0.0,246,248,1923.5,4.79
+2025-03-29,Mar,Sat,Guac & Roll,Downtown,49.0,0.0,159,152,1377.5,4.47
+2025-03-30,Mar,Sun,Guac & Roll,Downtown,52.0,0.0,179,180,1481.75,4.52
+2025-03-31,Mar,Mon,Guac & Roll,Downtown,53.0,0.4,147,138,1170.0,4.65
+2025-04-01,Apr,Tue,Guac & Roll,Downtown,54.0,0.0,267,253,2262.5,4.65
+2025-04-02,Apr,Wed,Guac & Roll,Downtown,50.0,0.0,230,203,1751.5,4.6
+2025-04-03,Apr,Thu,Guac & Roll,Downtown,49.0,0.0,244,256,2169.0,4.49
+2025-04-04,Apr,Fri,Guac & Roll,Downtown,51.0,0.58,121,121,1014.25,4.54
+2025-04-05,Apr,Sat,Guac & Roll,Downtown,42.0,0.01,157,154,1219.0,4.81
+2025-04-06,Apr,Sun,Guac & Roll,Downtown,44.0,0.41,108,130,985.5,4.35
+2025-04-07,Apr,Mon,Guac & Roll,Downtown,45.0,0.34,147,147,1086.5,4.61
+2025-04-08,Apr,Tue,Guac & Roll,Downtown,47.0,0.0,234,243,1857.5,4.28
+2025-04-09,Apr,Wed,Guac & Roll,Downtown,56.0,0.0,235,220,1858.5,4.74
+2025-04-10,Apr,Thu,Guac & Roll,Downtown,48.0,0.0,223,227,1763.25,4.31
+2025-04-11,Apr,Fri,Guac & Roll,Downtown,52.0,0.0,254,243,2184.75,4.56
+2025-04-12,Apr,Sat,Guac & Roll,Downtown,63.0,0.0,220,201,1801.0,4.38
+2025-04-13,Apr,Sun,Guac & Roll,Downtown,53.0,0.06,179,178,1508.75,4.5
+2025-04-14,Apr,Mon,Guac & Roll,Downtown,60.0,0.0,273,306,2394.5,4.7
+2025-04-15,Apr,Tue,Guac & Roll,Downtown,50.0,0.0,234,223,1797.0,4.76
+2025-04-16,Apr,Wed,Guac & Roll,Downtown,55.0,0.04,243,241,2027.25,4.68
+2025-04-17,Apr,Thu,Guac & Roll,Downtown,51.0,0.0,262,267,2081.0,4.39
+2025-04-18,Apr,Fri,Guac & Roll,Downtown,55.0,0.0,303,306,2458.5,4.62
+2025-04-19,Apr,Sat,Guac & Roll,Downtown,63.0,0.18,164,138,1241.0,4.72
+2025-04-20,Apr,Sun,Guac & Roll,Downtown,48.0,0.0,151,156,1189.75,4.95
+2025-04-21,Apr,Mon,Guac & Roll,Downtown,61.0,0.0,258,244,1967.25,4.58
+2025-04-22,Apr,Tue,Guac & Roll,Downtown,60.0,0.0,274,234,2061.5,4.79
+2025-04-23,Apr,Wed,Guac & Roll,Downtown,56.0,0.0,254,248,1884.25,4.35
+2025-04-24,Apr,Thu,Guac & Roll,Downtown,51.0,0.0,232,243,1811.5,4.61
+2025-04-25,Apr,Fri,Guac & Roll,Downtown,60.0,0.0,281,262,2264.25,4.59
+2025-04-26,Apr,Sat,Guac & Roll,Downtown,57.0,0.0,160,151,1178.0,4.69
+2025-04-27,Apr,Sun,Guac & Roll,Downtown,62.0,0.0,214,222,1755.25,4.4
+2025-04-28,Apr,Mon,Guac & Roll,Downtown,61.0,0.0,279,277,2213.25,4.77
+2025-04-29,Apr,Tue,Guac & Roll,Downtown,71.0,0.0,311,311,2516.0,4.65
+2025-04-30,Apr,Wed,Guac & Roll,Downtown,61.0,0.0,275,283,2305.0,4.51
+2025-05-01,May,Thu,Guac & Roll,Downtown,56.0,0.0,259,264,2131.0,4.59
+2025-05-02,May,Fri,Guac & Roll,Downtown,64.0,0.0,262,226,2047.5,4.65
+2025-05-03,May,Sat,Guac & Roll,Downtown,65.0,0.0,195,183,1496.0,4.69
+2025-05-04,May,Sun,Guac & Roll,Downtown,72.0,0.0,223,229,1972.5,4.48
+2025-05-05,May,Mon,Guac & Roll,Downtown,69.0,0.0,318,312,2638.5,4.47
+2025-05-06,May,Tue,Guac & Roll,Downtown,67.0,0.0,309,319,2628.0,4.61
+2025-05-07,May,Wed,Guac & Roll,Downtown,74.0,0.0,316,319,2734.0,4.48
+2025-05-08,May,Thu,Guac & Roll,Downtown,58.0,0.0,282,279,2264.0,4.73
+2025-05-09,May,Fri,Guac & Roll,Downtown,62.0,0.0,267,271,2142.5,4.32
+2025-05-10,May,Sat,Guac & Roll,Downtown,61.0,0.0,203,223,1732.0,4.56
+2025-05-11,May,Sun,Guac & Roll,Downtown,64.0,0.38,121,124,1078.5,4.42
+2025-05-12,May,Mon,Guac & Roll,Downtown,59.0,0.31,173,146,1239.0,4.21
+2025-05-13,May,Tue,Guac & Roll,Downtown,71.0,0.0,317,310,2564.5,4.57
+2025-05-14,May,Wed,Guac & Roll,Downtown,66.0,0.06,281,259,2142.25,4.57
+2025-05-15,May,Thu,Guac & Roll,Downtown,59.0,0.0,259,233,2137.5,4.36
+2025-05-16,May,Fri,Guac & Roll,Downtown,62.0,0.0,278,261,2302.0,4.53
+2025-05-17,May,Sat,Guac & Roll,Downtown,71.0,1.22,51,40,354.5,4.66
+2025-05-18,May,Sun,Guac & Roll,Downtown,74.0,0.0,203,205,1797.0,4.37
+2025-05-19,May,Mon,Guac & Roll,Downtown,81.0,0.0,341,350,2782.25,4.56
+2025-05-20,May,Tue,Guac & Roll,Downtown,87.0,0.06,307,275,2334.25,4.69
+2025-05-21,May,Wed,Guac & Roll,Downtown,73.0,0.0,309,303,2575.75,4.73
+2025-05-22,May,Thu,Guac & Roll,Downtown,65.0,0.0,263,293,2241.0,4.55
+2025-05-23,May,Fri,Guac & Roll,Downtown,58.0,0.0,283,249,2219.75,4.58
+2025-05-24,May,Sat,Guac & Roll,Downtown,73.0,0.04,222,223,1840.25,4.51
+2025-05-25,May,Sun,Guac & Roll,Downtown,67.0,0.0,209,210,1683.0,4.56
+2025-05-26,May,Mon,Guac & Roll,Downtown,69.0,0.08,286,270,2354.5,4.36
+2025-05-27,May,Tue,Guac & Roll,Downtown,69.0,0.0,297,273,2371.5,4.51
+2025-05-28,May,Wed,Guac & Roll,Downtown,72.0,0.0,326,368,2915.5,4.45
+2025-05-29,May,Thu,Guac & Roll,Downtown,79.0,0.0,332,330,2837.5,4.77
+2025-05-30,May,Fri,Guac & Roll,Downtown,74.0,0.0,344,334,2707.75,4.65
+2025-05-31,May,Sat,Guac & Roll,Downtown,73.0,0.0,248,259,1942.0,4.36
+2025-06-01,Jun,Sun,Guac & Roll,Downtown,68.0,0.0,204,221,1560.0,4.7
+2025-06-02,Jun,Mon,Guac & Roll,Downtown,64.0,0.0,266,236,1911.5,4.61
+2025-06-03,Jun,Tue,Guac & Roll,Downtown,72.0,0.0,314,298,2299.0,4.31
+2025-06-04,Jun,Wed,Guac & Roll,Downtown,74.0,0.0,319,297,2384.0,4.67
+2025-06-05,Jun,Thu,Guac & Roll,Downtown,86.0,0.0,396,377,3057.5,4.82
+2025-06-06,Jun,Fri,Guac & Roll,Downtown,76.0,0.0,356,367,3001.5,4.47
+2025-06-07,Jun,Sat,Guac & Roll,Downtown,82.0,0.0,252,266,2155.5,4.42
+2025-06-08,Jun,Sun,Guac & Roll,Downtown,73.0,1.99,20,17,144.75,4.39
+2025-06-09,Jun,Mon,Guac & Roll,Downtown,69.0,0.0,294,333,2508.75,4.64
+2025-06-10,Jun,Tue,Guac & Roll,Downtown,71.0,0.0,299,309,2561.5,4.57
+2025-06-11,Jun,Wed,Guac & Roll,Downtown,72.0,0.0,315,326,2534.75,4.76
+2025-06-12,Jun,Thu,Guac & Roll,Downtown,90.0,0.0,373,343,2784.5,4.85
+2025-06-13,Jun,Fri,Guac & Roll,Downtown,72.0,0.0,331,347,2547.25,4.7
+2025-06-14,Jun,Sat,Guac & Roll,Downtown,83.0,0.0,273,286,2275.0,4.7
+2025-06-15,Jun,Sun,Guac & Roll,Downtown,72.0,0.07,207,220,1644.0,4.56
+2025-06-16,Jun,Mon,Guac & Roll,Downtown,84.0,0.0,379,383,3108.5,4.62
+2025-06-17,Jun,Tue,Guac & Roll,Downtown,80.0,0.0,353,354,3002.5,4.36
+2025-06-18,Jun,Wed,Guac & Roll,Downtown,77.0,0.06,331,360,2815.5,4.22
+2025-06-19,Jun,Thu,Guac & Roll,Downtown,78.0,0.0,323,355,2639.25,4.3
+2025-06-20,Jun,Fri,Guac & Roll,Downtown,75.0,0.0,329,324,2668.5,4.58
+2025-06-21,Jun,Sat,Guac & Roll,Downtown,82.0,0.0,258,248,2105.5,4.73
+2025-06-22,Jun,Sun,Guac & Roll,Downtown,76.0,0.0,209,217,1687.25,4.55
+2025-06-23,Jun,Mon,Guac & Roll,Downtown,72.0,0.0,305,311,2411.5,4.37
+2025-06-24,Jun,Tue,Guac & Roll,Downtown,72.0,0.0,319,343,2642.25,4.48
+2025-06-25,Jun,Wed,Guac & Roll,Downtown,81.0,0.13,304,327,2575.0,4.47
+2025-06-26,Jun,Thu,Guac & Roll,Downtown,89.0,0.0,404,427,3342.5,4.43
+2025-06-27,Jun,Fri,Guac & Roll,Downtown,81.0,0.0,329,319,2514.0,4.52
+2025-06-28,Jun,Sat,Guac & Roll,Downtown,80.0,0.0,269,263,2102.5,4.42
+2025-06-29,Jun,Sun,Guac & Roll,Downtown,82.0,0.0,270,287,2196.75,4.92
+2025-06-30,Jun,Mon,Guac & Roll,Downtown,88.0,0.0,365,401,3074.5,4.41
+2025-07-01,Jul,Tue,Guac & Roll,Downtown,82.0,0.19,271,283,2146.0,4.64
+2025-07-02,Jul,Wed,Guac & Roll,Downtown,78.0,0.0,359,348,2930.75,4.34
+2025-07-03,Jul,Thu,Guac & Roll,Downtown,88.0,0.0,378,371,3099.5,4.52
+2025-07-04,Jul,Fri,Guac & Roll,Downtown,84.0,0.0,346,342,2669.25,4.59
+2025-07-05,Jul,Sat,Guac & Roll,Downtown,90.0,0.0,276,274,2104.75,4.68
+2025-07-06,Jul,Sun,Guac & Roll,Downtown,82.0,0.0,259,259,2118.25,4.8
+2025-07-07,Jul,Mon,Guac & Roll,Downtown,74.0,0.0,305,300,2475.25,4.55
+2025-07-08,Jul,Tue,Guac & Roll,Downtown,73.0,0.14,241,241,1952.75,4.65
+2025-07-09,Jul,Wed,Guac & Roll,Downtown,91.0,0.0,360,336,2629.5,4.48
+2025-07-10,Jul,Thu,Guac & Roll,Downtown,92.0,0.0,391,421,3184.25,4.05
+2025-07-11,Jul,Fri,Guac & Roll,Downtown,81.0,0.0,320,323,2689.25,4.83
+2025-07-12,Jul,Sat,Guac & Roll,Downtown,79.0,0.0,247,218,1921.25,4.66
+2025-07-13,Jul,Sun,Guac & Roll,Downtown,91.0,0.0,258,259,2024.75,4.52
+2025-07-14,Jul,Mon,Guac & Roll,Downtown,75.0,0.0,315,330,2552.0,4.74
+2025-07-15,Jul,Tue,Guac & Roll,Downtown,77.0,0.0,337,331,2818.5,4.59
+2025-07-16,Jul,Wed,Guac & Roll,Downtown,86.0,0.0,357,365,2902.5,4.74
+2025-07-17,Jul,Thu,Guac & Roll,Downtown,80.0,0.0,365,405,3142.75,4.49
+2025-07-18,Jul,Fri,Guac & Roll,Downtown,82.0,0.0,303,317,2489.5,4.79
+2025-07-19,Jul,Sat,Guac & Roll,Downtown,81.0,0.0,250,255,2051.5,4.44
+2025-07-20,Jul,Sun,Guac & Roll,Downtown,84.0,0.0,266,249,1993.75,4.66
+2025-07-21,Jul,Mon,Guac & Roll,Downtown,90.0,0.0,383,413,3194.75,4.59
+2025-07-22,Jul,Tue,Guac & Roll,Downtown,83.0,0.0,338,342,2774.75,4.42
+2025-07-23,Jul,Wed,Guac & Roll,Downtown,86.0,0.49,198,203,1624.0,4.41
+2025-07-24,Jul,Thu,Guac & Roll,Downtown,70.0,0.0,318,323,2660.25,4.7
+2025-07-25,Jul,Fri,Guac & Roll,Downtown,82.0,0.0,331,366,2767.0,4.52
+2025-07-26,Jul,Sat,Guac & Roll,Downtown,77.0,0.0,227,254,1925.25,4.35
+2025-07-27,Jul,Sun,Guac & Roll,Downtown,75.0,0.0,203,231,1681.75,4.82
+2025-07-28,Jul,Mon,Guac & Roll,Downtown,77.0,0.0,310,309,2442.0,4.82
+2025-07-29,Jul,Tue,Guac & Roll,Downtown,80.0,0.0,324,328,2536.75,4.36
+2025-07-30,Jul,Wed,Guac & Roll,Downtown,87.0,0.32,244,234,1768.25,4.74
+2025-07-31,Jul,Thu,Guac & Roll,Downtown,74.0,0.0,316,325,2569.5,4.98
+2025-08-01,Aug,Fri,Guac & Roll,Downtown,82.0,0.0,344,345,2846.5,4.75
+2025-08-02,Aug,Sat,Guac & Roll,Downtown,79.0,0.0,241,241,1886.75,4.67
+2025-08-03,Aug,Sun,Guac & Roll,Downtown,79.0,0.0,236,252,1953.0,4.22
+2025-08-04,Aug,Mon,Guac & Roll,Downtown,87.0,0.21,288,290,2383.5,4.63
+2025-08-05,Aug,Tue,Guac & Roll,Downtown,84.0,0.0,374,386,2962.75,4.74
+2025-08-06,Aug,Wed,Guac & Roll,Downtown,89.0,0.0,371,344,2842.75,4.52
+2025-08-07,Aug,Thu,Guac & Roll,Downtown,80.0,0.0,325,336,2772.25,4.81
+2025-08-08,Aug,Fri,Guac & Roll,Downtown,77.0,0.0,315,348,2709.75,4.6
+2025-08-09,Aug,Sat,Guac & Roll,Downtown,79.0,0.0,263,253,2172.25,4.82
+2025-08-10,Aug,Sun,Guac & Roll,Downtown,82.0,0.0,261,255,2138.25,4.34
+2025-08-11,Aug,Mon,Guac & Roll,Downtown,81.0,0.0,339,314,2566.25,4.45
+2025-08-12,Aug,Tue,Guac & Roll,Downtown,74.0,0.0,306,323,2533.5,4.63
+2025-08-13,Aug,Wed,Guac & Roll,Downtown,81.0,0.0,342,331,2764.75,4.54
+2025-08-14,Aug,Thu,Guac & Roll,Downtown,81.0,0.0,326,331,2762.0,4.61
+2025-08-15,Aug,Fri,Guac & Roll,Downtown,95.0,0.0,316,333,2540.75,5.0
+2025-08-16,Aug,Sat,Guac & Roll,Downtown,91.0,0.0,283,267,2143.0,4.6
+2025-08-17,Aug,Sun,Guac & Roll,Downtown,74.0,0.42,140,138,1087.5,4.15
+2025-08-18,Aug,Mon,Guac & Roll,Downtown,77.0,0.0,346,355,2811.0,4.71
+2025-08-19,Aug,Tue,Guac & Roll,Downtown,70.0,0.0,275,311,2368.0,4.44
+2025-08-20,Aug,Wed,Guac & Roll,Downtown,75.0,0.0,302,316,2395.25,4.69
+2025-08-21,Aug,Thu,Guac & Roll,Downtown,80.0,0.0,322,346,2670.0,4.71
+2025-08-22,Aug,Fri,Guac & Roll,Downtown,86.0,0.0,371,369,2895.75,4.77
+2025-08-23,Aug,Sat,Guac & Roll,Downtown,74.0,0.0,232,258,1962.0,4.73
+2025-08-24,Aug,Sun,Guac & Roll,Downtown,74.0,0.0,250,287,2241.25,4.6
+2025-08-25,Aug,Mon,Guac & Roll,Downtown,65.0,0.0,295,282,2384.5,4.64
+2025-08-26,Aug,Tue,Guac & Roll,Downtown,76.0,0.0,329,361,2513.0,4.59
+2025-08-27,Aug,Wed,Guac & Roll,Downtown,71.0,0.0,340,344,2680.0,4.61
+2025-08-28,Aug,Thu,Guac & Roll,Downtown,74.0,0.54,141,147,1140.5,4.4
+2025-08-29,Aug,Fri,Guac & Roll,Downtown,71.0,0.38,193,213,1694.5,4.45
+2025-08-30,Aug,Sat,Guac & Roll,Downtown,76.0,0.0,229,255,1963.75,4.77
+2025-08-31,Aug,Sun,Guac & Roll,Downtown,66.0,0.0,199,205,1585.75,4.69
+2025-09-01,Sep,Mon,Guac & Roll,Downtown,67.0,0.0,298,301,2462.5,4.71
+2025-09-02,Sep,Tue,Guac & Roll,Downtown,88.0,0.0,385,368,3224.5,4.41
+2025-09-03,Sep,Wed,Guac & Roll,Downtown,67.0,0.0,295,288,2374.0,4.56
+2025-09-04,Sep,Thu,Guac & Roll,Downtown,68.0,0.0,307,286,2480.5,4.38
+2025-09-05,Sep,Fri,Guac & Roll,Downtown,86.0,0.0,355,364,3068.25,4.72
+2025-09-06,Sep,Sat,Guac & Roll,Downtown,92.0,0.18,205,212,1812.5,4.2
+2025-09-07,Sep,Sun,Guac & Roll,Downtown,67.0,0.0,211,211,1648.75,4.7
+2025-09-08,Sep,Mon,Guac & Roll,Downtown,72.0,0.0,297,298,2512.25,4.58
+2025-09-09,Sep,Tue,Guac & Roll,Downtown,75.0,0.0,326,314,2530.25,4.74
+2025-09-10,Sep,Wed,Guac & Roll,Downtown,83.0,0.0,378,389,3323.5,4.71
+2025-09-11,Sep,Thu,Guac & Roll,Downtown,67.0,0.31,223,226,1750.5,4.67
+2025-09-12,Sep,Fri,Guac & Roll,Downtown,71.0,0.0,340,360,2977.5,4.67
+2025-09-13,Sep,Sat,Guac & Roll,Downtown,77.0,0.32,167,171,1451.25,4.42
+2025-09-14,Sep,Sun,Guac & Roll,Downtown,74.0,0.3,140,150,1207.75,4.35
+2025-09-15,Sep,Mon,Guac & Roll,Downtown,69.0,0.0,270,267,2176.5,4.29
+2025-09-16,Sep,Tue,Guac & Roll,Downtown,70.0,0.0,289,268,2270.0,4.55
+2025-09-17,Sep,Wed,Guac & Roll,Downtown,62.0,0.0,280,278,2173.0,4.74
+2025-09-18,Sep,Thu,Guac & Roll,Downtown,69.0,0.0,291,287,2293.75,4.28
+2025-09-19,Sep,Fri,Guac & Roll,Downtown,68.0,0.0,307,299,2568.25,4.57
+2025-09-20,Sep,Sat,Guac & Roll,Downtown,71.0,0.0,239,265,1954.5,4.84
+2025-09-21,Sep,Sun,Guac & Roll,Downtown,66.0,0.13,194,207,1737.0,4.8
+2025-09-22,Sep,Mon,Guac & Roll,Downtown,72.0,0.0,301,294,2471.75,4.57
+2025-09-23,Sep,Tue,Guac & Roll,Downtown,75.0,0.0,287,272,2303.75,4.63
+2025-09-24,Sep,Wed,Guac & Roll,Downtown,69.0,0.0,284,268,2055.0,4.34
+2025-09-25,Sep,Thu,Guac & Roll,Downtown,70.0,0.05,269,264,2305.0,4.45
+2025-09-26,Sep,Fri,Guac & Roll,Downtown,68.0,0.0,329,313,2653.5,4.96
+2025-09-27,Sep,Sat,Guac & Roll,Downtown,67.0,0.0,229,188,1798.5,4.96
+2025-09-28,Sep,Sun,Guac & Roll,Downtown,62.0,0.48,127,117,957.5,4.7
+2025-09-29,Sep,Mon,Guac & Roll,Downtown,68.0,0.0,286,264,2257.0,4.37
+2025-09-30,Sep,Tue,Guac & Roll,Downtown,65.0,0.0,281,295,2301.0,4.33
+2025-10-01,Oct,Wed,Guac & Roll,Downtown,78.0,0.0,352,331,2751.0,4.74
+2025-10-02,Oct,Thu,Guac & Roll,Downtown,75.0,0.56,171,151,1287.75,4.68
+2025-10-03,Oct,Fri,Guac & Roll,Downtown,67.0,0.0,291,270,2204.5,4.43
+2025-10-04,Oct,Sat,Guac & Roll,Downtown,60.0,0.0,186,185,1556.75,4.67
+2025-10-05,Oct,Sun,Guac & Roll,Downtown,57.0,0.0,171,164,1383.5,4.71
+2025-10-06,Oct,Mon,Guac & Roll,Downtown,71.0,0.0,306,305,2564.75,4.74
+2025-10-07,Oct,Tue,Guac & Roll,Downtown,65.0,0.0,270,256,2085.75,4.8
+2025-10-08,Oct,Wed,Guac & Roll,Downtown,66.0,0.0,289,269,2287.25,4.97
+2025-10-09,Oct,Thu,Guac & Roll,Downtown,52.0,0.0,240,218,1906.75,4.37
+2025-10-10,Oct,Fri,Guac & Roll,Downtown,67.0,0.0,279,304,2429.75,4.55
+2025-10-11,Oct,Sat,Guac & Roll,Downtown,64.0,0.28,130,141,964.75,4.54
+2025-10-12,Oct,Sun,Guac & Roll,Downtown,54.0,0.34,128,133,1030.0,4.33
+2025-10-13,Oct,Mon,Guac & Roll,Downtown,58.0,0.0,315,296,2500.0,4.61
+2025-10-14,Oct,Tue,Guac & Roll,Downtown,62.0,0.0,283,281,2383.75,4.66
+2025-10-15,Oct,Wed,Guac & Roll,Downtown,60.0,0.0,316,307,2654.5,4.57
+2025-10-16,Oct,Thu,Guac & Roll,Downtown,58.0,0.0,268,263,2136.25,4.31
+2025-10-17,Oct,Fri,Guac & Roll,Downtown,58.0,0.0,262,257,2133.5,4.6
+2025-10-18,Oct,Sat,Guac & Roll,Downtown,57.0,0.0,178,159,1427.75,4.5
+2025-10-19,Oct,Sun,Guac & Roll,Downtown,59.0,0.12,157,147,1325.0,4.39
+2025-10-20,Oct,Mon,Guac & Roll,Downtown,67.0,0.0,321,294,2485.25,4.23
+2025-10-21,Oct,Tue,Guac & Roll,Downtown,42.0,0.0,240,236,1859.25,4.61
+2025-10-22,Oct,Wed,Guac & Roll,Downtown,56.0,0.0,252,251,2014.75,4.41
+2025-10-23,Oct,Thu,Guac & Roll,Downtown,58.0,0.0,288,294,2418.0,4.51
+2025-10-24,Oct,Fri,Guac & Roll,Downtown,58.0,0.0,256,271,2282.5,4.56
+2025-10-25,Oct,Sat,Guac & Roll,Downtown,53.0,0.0,186,181,1463.25,4.93
+2025-10-26,Oct,Sun,Guac & Roll,Downtown,45.0,0.0,142,114,1065.0,4.73
+2025-10-27,Oct,Mon,Guac & Roll,Downtown,57.0,0.19,217,235,1927.0,4.37
+2025-10-28,Oct,Tue,Guac & Roll,Downtown,65.0,0.0,328,341,2780.25,4.61
+2025-10-29,Oct,Wed,Guac & Roll,Downtown,45.0,0.65,107,112,880.75,4.29
+2025-10-30,Oct,Thu,Guac & Roll,Downtown,59.0,0.2,205,172,1478.5,4.66
+2025-10-31,Oct,Fri,Guac & Roll,Downtown,51.0,0.35,168,170,1402.75,4.58
+2025-11-01,Nov,Sat,Guac & Roll,Downtown,53.0,0.0,179,169,1414.0,4.46
+2025-11-02,Nov,Sun,Guac & Roll,Downtown,46.0,0.0,178,162,1314.0,4.63
+2025-11-03,Nov,Mon,Guac & Roll,Downtown,50.0,0.36,149,153,1275.0,4.49
+2025-11-04,Nov,Tue,Guac & Roll,Downtown,59.0,0.0,274,278,2287.25,4.34
+2025-11-05,Nov,Wed,Guac & Roll,Downtown,55.0,0.0,237,233,1963.5,4.43
+2025-11-06,Nov,Thu,Guac & Roll,Downtown,61.0,0.0,284,278,2397.5,4.81
+2025-11-07,Nov,Fri,Guac & Roll,Downtown,58.0,0.0,330,309,2633.5,4.67
+2025-11-08,Nov,Sat,Guac & Roll,Downtown,53.0,0.13,152,161,1322.25,4.73
+2025-11-09,Nov,Sun,Guac & Roll,Downtown,60.0,0.0,195,197,1666.0,5.0
+2025-11-10,Nov,Mon,Guac & Roll,Downtown,52.0,0.61,119,125,1019.75,4.49
+2025-11-11,Nov,Tue,Guac & Roll,Downtown,54.0,0.6,141,130,1087.0,4.53
+2025-11-12,Nov,Wed,Guac & Roll,Downtown,47.0,0.0,235,221,1917.5,5.0
+2025-11-13,Nov,Thu,Guac & Roll,Downtown,49.0,0.0,235,220,1799.75,4.71
+2025-11-14,Nov,Fri,Guac & Roll,Downtown,44.0,0.0,223,226,1793.25,4.81
+2025-11-15,Nov,Sat,Guac & Roll,Downtown,53.0,0.0,189,200,1590.75,4.58
+2025-11-16,Nov,Sun,Guac & Roll,Downtown,40.0,0.0,159,168,1300.0,4.6
+2025-11-17,Nov,Mon,Guac & Roll,Downtown,51.0,0.26,187,202,1644.75,4.7
+2025-11-18,Nov,Tue,Guac & Roll,Downtown,45.0,0.46,141,129,1109.25,4.24
+2025-11-19,Nov,Wed,Guac & Roll,Downtown,53.0,0.12,214,216,1739.25,4.54
+2025-11-20,Nov,Thu,Guac & Roll,Downtown,50.0,0.78,96,102,796.25,4.46
+2025-11-21,Nov,Fri,Guac & Roll,Downtown,56.0,0.0,228,237,2001.5,4.77
+2025-11-22,Nov,Sat,Guac & Roll,Downtown,49.0,0.42,111,98,844.25,4.54
+2025-11-23,Nov,Sun,Guac & Roll,Downtown,35.0,0.0,144,158,1201.5,4.62
+2025-11-24,Nov,Mon,Guac & Roll,Downtown,44.0,0.0,240,222,1880.5,4.62
+2025-11-25,Nov,Tue,Guac & Roll,Downtown,37.0,0.0,212,231,1748.25,4.45
+2025-11-26,Nov,Wed,Guac & Roll,Downtown,40.0,0.0,221,192,1704.75,4.47
+2025-11-27,Nov,Thu,Guac & Roll,Downtown,52.0,0.0,243,233,1891.5,4.71
+2025-11-28,Nov,Fri,Guac & Roll,Downtown,47.0,0.0,240,214,1924.25,4.39
+2025-11-29,Nov,Sat,Guac & Roll,Downtown,38.0,0.0,149,150,1334.0,4.66
+2025-11-30,Nov,Sun,Guac & Roll,Downtown,36.0,0.0,144,138,1126.0,4.53
+2025-12-01,Dec,Mon,Guac & Roll,Downtown,42.0,0.0,249,238,2015.75,4.57
+2025-12-02,Dec,Tue,Guac & Roll,Downtown,34.0,0.0,223,223,1727.75,4.63
+2025-12-03,Dec,Wed,Guac & Roll,Downtown,37.0,0.56,115,103,888.25,4.73
+2025-12-04,Dec,Thu,Guac & Roll,Downtown,43.0,0.0,268,259,2029.75,4.79
+2025-12-05,Dec,Fri,Guac & Roll,Downtown,48.0,0.09,262,267,2192.25,4.82
+2025-12-06,Dec,Sat,Guac & Roll,Downtown,44.0,0.0,196,178,1449.5,4.39
+2025-12-07,Dec,Sun,Guac & Roll,Downtown,26.0,0.0,143,159,1124.25,4.57
+2025-12-08,Dec,Mon,Guac & Roll,Downtown,42.0,0.0,237,242,1954.0,4.62
+2025-12-09,Dec,Tue,Guac & Roll,Downtown,40.0,0.01,231,236,1860.25,4.57
+2025-12-10,Dec,Wed,Guac & Roll,Downtown,42.0,0.17,180,172,1459.25,4.5
+2025-12-11,Dec,Thu,Guac & Roll,Downtown,49.0,0.0,302,291,2449.25,4.83
+2025-12-12,Dec,Fri,Guac & Roll,Downtown,27.0,0.59,97,91,784.5,4.42
+2025-12-13,Dec,Sat,Guac & Roll,Downtown,35.0,0.18,129,126,954.5,4.4
+2025-12-14,Dec,Sun,Guac & Roll,Downtown,42.0,0.37,99,105,829.5,4.37
+2025-12-15,Dec,Mon,Guac & Roll,Downtown,29.0,0.16,167,168,1375.75,4.47
+2025-12-16,Dec,Tue,Guac & Roll,Downtown,47.0,0.0,270,264,2169.25,4.56
+2025-12-17,Dec,Wed,Guac & Roll,Downtown,40.0,0.0,240,221,1972.0,4.89
+2025-12-18,Dec,Thu,Guac & Roll,Downtown,43.0,0.09,224,234,1905.75,4.61
+2025-12-19,Dec,Fri,Guac & Roll,Downtown,34.0,0.28,167,141,1296.0,4.12
+2025-12-20,Dec,Sat,Guac & Roll,Downtown,42.0,0.24,113,115,870.0,4.59
+2025-12-21,Dec,Sun,Guac & Roll,Downtown,43.0,1.08,54,46,304.5,4.01
+2025-12-22,Dec,Mon,Guac & Roll,Downtown,38.0,0.04,204,208,1686.0,4.52
+2025-12-23,Dec,Tue,Guac & Roll,Downtown,38.0,0.0,236,231,1985.5,4.74
+2025-12-24,Dec,Wed,Guac & Roll,Downtown,38.0,0.51,99,93,719.0,4.39
+2025-12-25,Dec,Thu,Guac & Roll,Downtown,31.0,0.25,148,139,1055.5,4.49
+2025-12-26,Dec,Fri,Guac & Roll,Downtown,35.0,0.93,48,57,421.75,4.62
+2025-12-27,Dec,Sat,Guac & Roll,Downtown,35.0,0.17,117,120,947.5,4.48
+2025-12-28,Dec,Sun,Guac & Roll,Downtown,38.0,0.06,125,111,964.5,4.65
+2025-12-29,Dec,Mon,Guac & Roll,Downtown,42.0,0.75,79,77,669.75,4.5
+2025-12-30,Dec,Tue,Guac & Roll,Downtown,29.0,0.0,155,143,1202.75,4.8
+2025-12-31,Dec,Wed,Guac & Roll,Downtown,34.0,0.2,174,179,1421.75,4.33
+2025-01-01,Jan,Wed,Taco 'Bout It,University,37.0,0.0,149,177,1036.5,4.54
+2025-01-02,Jan,Thu,Taco 'Bout It,University,29.0,0.0,181,192,1190.5,4.21
+2025-01-03,Jan,Fri,Taco 'Bout It,University,39.0,0.0,214,281,1651.5,4.3
+2025-01-04,Jan,Sat,Taco 'Bout It,University,40.0,0.0,192,237,1467.0,4.17
+2025-01-05,Jan,Sun,Taco 'Bout It,University,23.0,0.0,71,88,543.0,4.35
+2025-01-06,Jan,Mon,Taco 'Bout It,University,27.0,0.22,109,136,841.75,4.23
+2025-01-07,Jan,Tue,Taco 'Bout It,University,35.0,0.0,139,210,1216.0,4.06
+2025-01-08,Jan,Wed,Taco 'Bout It,University,33.0,0.0,117,140,861.75,4.4
+2025-01-09,Jan,Thu,Taco 'Bout It,University,34.0,0.0,165,193,1211.25,4.36
+2025-01-10,Jan,Fri,Taco 'Bout It,University,29.0,0.81,63,88,521.5,4.12
+2025-01-11,Jan,Sat,Taco 'Bout It,University,39.0,0.0,221,310,1927.25,4.47
+2025-01-12,Jan,Sun,Taco 'Bout It,University,39.0,0.0,94,118,750.0,4.3
+2025-01-13,Jan,Mon,Taco 'Bout It,University,35.0,1.01,32,47,231.75,4.26
+2025-01-14,Jan,Tue,Taco 'Bout It,University,41.0,0.0,139,185,1038.5,4.2
+2025-01-15,Jan,Wed,Taco 'Bout It,University,37.0,0.0,138,146,983.0,4.06
+2025-01-16,Jan,Thu,Taco 'Bout It,University,29.0,0.74,51,70,442.5,3.86
+2025-01-17,Jan,Fri,Taco 'Bout It,University,36.0,0.24,150,213,1269.25,4.28
+2025-01-18,Jan,Sat,Taco 'Bout It,University,28.0,0.0,161,190,1089.0,4.36
+2025-01-19,Jan,Sun,Taco 'Bout It,University,39.0,0.03,105,131,765.75,4.61
+2025-01-20,Jan,Mon,Taco 'Bout It,University,34.0,0.23,105,143,894.25,4.36
+2025-01-21,Jan,Tue,Taco 'Bout It,University,33.0,0.55,67,96,575.75,3.98
+2025-01-22,Jan,Wed,Taco 'Bout It,University,30.0,0.01,133,173,992.0,3.93
+2025-01-23,Jan,Thu,Taco 'Bout It,University,41.0,0.0,244,292,1819.5,4.33
+2025-01-24,Jan,Fri,Taco 'Bout It,University,33.0,0.0,204,252,1532.0,4.75
+2025-01-25,Jan,Sat,Taco 'Bout It,University,32.0,0.06,187,222,1331.0,4.07
+2025-01-26,Jan,Sun,Taco 'Bout It,University,32.0,0.0,93,107,629.0,4.15
+2025-01-27,Jan,Mon,Taco 'Bout It,University,37.0,0.0,158,209,1275.75,4.15
+2025-01-28,Jan,Tue,Taco 'Bout It,University,36.0,0.67,61,75,480.5,4.12
+2025-01-29,Jan,Wed,Taco 'Bout It,University,37.0,0.0,127,166,997.25,4.39
+2025-01-30,Jan,Thu,Taco 'Bout It,University,37.0,1.75,19,30,174.25,4.31
+2025-01-31,Jan,Fri,Taco 'Bout It,University,47.0,0.0,265,370,2176.75,4.56
+2025-02-01,Feb,Sat,Taco 'Bout It,University,32.0,0.0,184,233,1438.25,4.31
+2025-02-02,Feb,Sun,Taco 'Bout It,University,32.0,0.0,96,119,711.25,4.26
+2025-02-03,Feb,Mon,Taco 'Bout It,University,30.0,0.02,100,149,919.5,4.5
+2025-02-04,Feb,Tue,Taco 'Bout It,University,39.0,0.0,152,207,1277.75,3.86
+2025-02-05,Feb,Wed,Taco 'Bout It,University,42.0,1.17,31,38,234.0,4.3
+2025-02-06,Feb,Thu,Taco 'Bout It,University,34.0,0.24,148,184,1123.0,4.2
+2025-02-07,Feb,Fri,Taco 'Bout It,University,30.0,0.7,85,125,729.0,4.01
+2025-02-08,Feb,Sat,Taco 'Bout It,University,30.0,0.0,176,230,1284.25,4.23
+2025-02-09,Feb,Sun,Taco 'Bout It,University,39.0,0.26,67,76,429.5,4.02
+2025-02-10,Feb,Mon,Taco 'Bout It,University,40.0,0.0,141,163,977.5,4.39
+2025-02-11,Feb,Tue,Taco 'Bout It,University,39.0,0.0,137,150,919.25,4.35
+2025-02-12,Feb,Wed,Taco 'Bout It,University,32.0,0.21,104,134,816.75,4.24
+2025-02-13,Feb,Thu,Taco 'Bout It,University,38.0,0.87,73,71,412.5,4.15
+2025-02-14,Feb,Fri,Taco 'Bout It,University,37.0,0.35,137,155,975.0,4.17
+2025-02-15,Feb,Sat,Taco 'Bout It,University,38.0,0.0,203,266,1603.75,4.63
+2025-02-16,Feb,Sun,Taco 'Bout It,University,42.0,0.0,105,128,787.75,4.13
+2025-02-17,Feb,Mon,Taco 'Bout It,University,38.0,0.12,111,127,825.0,3.9
+2025-02-18,Feb,Tue,Taco 'Bout It,University,41.0,0.0,149,165,1120.25,4.69
+2025-02-19,Feb,Wed,Taco 'Bout It,University,38.0,0.0,154,221,1362.0,4.09
+2025-02-20,Feb,Thu,Taco 'Bout It,University,39.0,0.0,202,235,1504.25,4.19
+2025-02-21,Feb,Fri,Taco 'Bout It,University,42.0,0.0,215,270,1630.75,4.42
+2025-02-22,Feb,Sat,Taco 'Bout It,University,29.0,0.0,146,184,1125.25,4.24
+2025-02-23,Feb,Sun,Taco 'Bout It,University,36.0,0.0,105,123,713.5,4.51
+2025-02-24,Feb,Mon,Taco 'Bout It,University,36.0,0.0,135,166,1032.25,4.2
+2025-02-25,Feb,Tue,Taco 'Bout It,University,35.0,0.84,51,60,385.25,4.23
+2025-02-26,Feb,Wed,Taco 'Bout It,University,37.0,0.14,118,148,875.0,4.52
+2025-02-27,Feb,Thu,Taco 'Bout It,University,48.0,1.04,74,107,622.0,3.85
+2025-02-28,Feb,Fri,Taco 'Bout It,University,34.0,0.0,215,296,1807.75,4.24
+2025-03-01,Mar,Sat,Taco 'Bout It,University,46.0,0.0,241,290,1839.5,4.36
+2025-03-02,Mar,Sun,Taco 'Bout It,University,30.0,0.0,102,125,829.75,4.1
+2025-03-03,Mar,Mon,Taco 'Bout It,University,38.0,0.0,162,181,1065.0,4.2
+2025-03-04,Mar,Tue,Taco 'Bout It,University,42.0,0.06,152,228,1330.5,4.09
+2025-03-05,Mar,Wed,Taco 'Bout It,University,44.0,0.0,146,188,1103.25,4.21
+2025-03-06,Mar,Thu,Taco 'Bout It,University,45.0,0.5,120,156,934.75,4.26
+2025-03-07,Mar,Fri,Taco 'Bout It,University,46.0,0.0,232,294,1817.25,4.39
+2025-03-08,Mar,Sat,Taco 'Bout It,University,40.0,0.0,238,313,1894.0,4.25
+2025-03-09,Mar,Sun,Taco 'Bout It,University,39.0,0.0,105,116,717.75,4.23
+2025-03-10,Mar,Mon,Taco 'Bout It,University,48.0,0.0,163,211,1253.75,4.37
+2025-03-11,Mar,Tue,Taco 'Bout It,University,42.0,0.94,45,63,359.25,3.95
+2025-03-12,Mar,Wed,Taco 'Bout It,University,35.0,0.0,147,184,1083.75,4.31
+2025-03-13,Mar,Thu,Taco 'Bout It,University,37.0,0.4,115,145,901.75,4.12
+2025-03-14,Mar,Fri,Taco 'Bout It,University,38.0,0.0,216,281,1621.0,4.46
+2025-03-15,Mar,Sat,Taco 'Bout It,University,47.0,0.0,224,292,1732.25,4.64
+2025-03-16,Mar,Sun,Taco 'Bout It,University,45.0,0.03,134,153,1009.25,4.22
+2025-03-17,Mar,Mon,Taco 'Bout It,University,49.0,0.5,81,115,670.0,3.99
+2025-03-18,Mar,Tue,Taco 'Bout It,University,43.0,0.04,151,178,1050.75,4.15
+2025-03-19,Mar,Wed,Taco 'Bout It,University,46.0,0.0,158,211,1238.5,4.31
+2025-03-20,Mar,Thu,Taco 'Bout It,University,50.0,0.0,244,294,1728.25,4.47
+2025-03-21,Mar,Fri,Taco 'Bout It,University,44.0,0.0,239,310,1886.5,4.16
+2025-03-22,Mar,Sat,Taco 'Bout It,University,49.0,0.0,239,299,1814.5,4.11
+2025-03-23,Mar,Sun,Taco 'Bout It,University,43.0,0.0,111,121,771.5,4.04
+2025-03-24,Mar,Mon,Taco 'Bout It,University,45.0,0.07,144,194,1099.75,4.32
+2025-03-25,Mar,Tue,Taco 'Bout It,University,45.0,0.0,150,211,1263.25,4.53
+2025-03-26,Mar,Wed,Taco 'Bout It,University,41.0,0.82,46,52,335.75,4.18
+2025-03-27,Mar,Thu,Taco 'Bout It,University,51.0,0.0,253,328,1959.75,4.37
+2025-03-28,Mar,Fri,Taco 'Bout It,University,46.0,0.0,253,316,1855.75,4.21
+2025-03-29,Mar,Sat,Taco 'Bout It,University,49.0,0.0,229,306,1782.75,4.1
+2025-03-30,Mar,Sun,Taco 'Bout It,University,52.0,0.0,134,165,1040.75,4.22
+2025-03-31,Mar,Mon,Taco 'Bout It,University,53.0,0.4,104,104,627.75,4.1
+2025-04-01,Apr,Tue,Taco 'Bout It,University,54.0,0.0,164,208,1205.5,4.37
+2025-04-02,Apr,Wed,Taco 'Bout It,University,50.0,0.0,172,230,1360.5,4.26
+2025-04-03,Apr,Thu,Taco 'Bout It,University,49.0,0.0,249,328,1982.25,4.24
+2025-04-04,Apr,Fri,Taco 'Bout It,University,51.0,0.58,141,186,1059.0,3.99
+2025-04-05,Apr,Sat,Taco 'Bout It,University,42.0,0.01,202,280,1601.5,4.22
+2025-04-06,Apr,Sun,Taco 'Bout It,University,44.0,0.41,70,89,533.75,3.98
+2025-04-07,Apr,Mon,Taco 'Bout It,University,45.0,0.34,100,134,804.5,4.14
+2025-04-08,Apr,Tue,Taco 'Bout It,University,47.0,0.0,142,184,1122.5,4.02
+2025-04-09,Apr,Wed,Taco 'Bout It,University,56.0,0.0,183,221,1317.25,4.0
+2025-04-10,Apr,Thu,Taco 'Bout It,University,48.0,0.0,247,301,1855.75,4.53
+2025-04-11,Apr,Fri,Taco 'Bout It,University,52.0,0.0,263,320,1897.0,4.58
+2025-04-12,Apr,Sat,Taco 'Bout It,University,63.0,0.0,285,351,2222.25,4.39
+2025-04-13,Apr,Sun,Taco 'Bout It,University,53.0,0.06,137,185,1074.5,4.27
+2025-04-14,Apr,Mon,Taco 'Bout It,University,60.0,0.0,179,219,1289.75,3.81
+2025-04-15,Apr,Tue,Taco 'Bout It,University,50.0,0.0,156,185,1184.75,4.24
+2025-04-16,Apr,Wed,Taco 'Bout It,University,55.0,0.04,180,218,1313.5,3.88
+2025-04-17,Apr,Thu,Taco 'Bout It,University,51.0,0.0,260,361,2204.25,4.1
+2025-04-18,Apr,Fri,Taco 'Bout It,University,55.0,0.0,290,356,2207.75,3.99
+2025-04-19,Apr,Sat,Taco 'Bout It,University,63.0,0.18,215,273,1633.5,4.36
+2025-04-20,Apr,Sun,Taco 'Bout It,University,48.0,0.0,132,187,1117.25,4.45
+2025-04-21,Apr,Mon,Taco 'Bout It,University,61.0,0.0,196,247,1483.5,4.63
+2025-04-22,Apr,Tue,Taco 'Bout It,University,60.0,0.0,201,238,1422.0,4.5
+2025-04-23,Apr,Wed,Taco 'Bout It,University,56.0,0.0,183,210,1246.75,4.28
+2025-04-24,Apr,Thu,Taco 'Bout It,University,51.0,0.0,208,274,1634.0,4.3
+2025-04-25,Apr,Fri,Taco 'Bout It,University,60.0,0.0,305,397,2384.75,4.4
+2025-04-26,Apr,Sat,Taco 'Bout It,University,57.0,0.0,266,370,2128.25,4.23
+2025-04-27,Apr,Sun,Taco 'Bout It,University,62.0,0.0,166,223,1304.5,4.39
+2025-04-28,Apr,Mon,Taco 'Bout It,University,61.0,0.0,181,221,1356.25,3.98
+2025-04-29,Apr,Tue,Taco 'Bout It,University,71.0,0.0,214,276,1600.5,4.3
+2025-04-30,Apr,Wed,Taco 'Bout It,University,61.0,0.0,181,228,1379.0,4.29
+2025-05-01,May,Thu,Taco 'Bout It,University,56.0,0.0,281,349,2145.75,4.66
+2025-05-02,May,Fri,Taco 'Bout It,University,64.0,0.0,311,376,2316.25,4.4
+2025-05-03,May,Sat,Taco 'Bout It,University,65.0,0.0,292,369,2137.0,4.61
+2025-05-04,May,Sun,Taco 'Bout It,University,72.0,0.0,192,225,1387.75,4.27
+2025-05-05,May,Mon,Taco 'Bout It,University,69.0,0.0,202,249,1543.75,4.55
+2025-05-06,May,Tue,Taco 'Bout It,University,67.0,0.0,222,263,1671.75,4.03
+2025-05-07,May,Wed,Taco 'Bout It,University,74.0,0.0,223,279,1643.0,4.2
+2025-05-08,May,Thu,Taco 'Bout It,University,58.0,0.0,239,302,1798.25,4.53
+2025-05-09,May,Fri,Taco 'Bout It,University,62.0,0.0,303,426,2517.75,4.37
+2025-05-10,May,Sat,Taco 'Bout It,University,61.0,0.0,282,357,2188.0,4.37
+2025-05-11,May,Sun,Taco 'Bout It,University,64.0,0.38,89,115,740.0,4.05
+2025-05-12,May,Mon,Taco 'Bout It,University,59.0,0.31,122,147,901.0,4.55
+2025-05-13,May,Tue,Taco 'Bout It,University,71.0,0.0,227,292,1720.25,4.38
+2025-05-14,May,Wed,Taco 'Bout It,University,66.0,0.06,196,259,1493.0,4.34
+2025-05-15,May,Thu,Taco 'Bout It,University,59.0,0.0,271,319,1960.75,4.24
+2025-05-16,May,Fri,Taco 'Bout It,University,62.0,0.0,282,339,2030.0,4.46
+2025-05-17,May,Sat,Taco 'Bout It,University,71.0,1.22,64,81,480.75,4.06
+2025-05-18,May,Sun,Taco 'Bout It,University,74.0,0.0,174,228,1388.75,4.45
+2025-05-19,May,Mon,Taco 'Bout It,University,81.0,0.0,243,340,2018.75,4.24
+2025-05-20,May,Tue,Taco 'Bout It,University,87.0,0.06,258,329,1944.5,4.4
+2025-05-21,May,Wed,Taco 'Bout It,University,73.0,0.0,227,282,1791.0,4.19
+2025-05-22,May,Thu,Taco 'Bout It,University,65.0,0.0,301,357,2224.5,4.26
+2025-05-23,May,Fri,Taco 'Bout It,University,58.0,0.0,277,376,2185.0,4.42
+2025-05-24,May,Sat,Taco 'Bout It,University,73.0,0.04,275,369,2187.25,4.45
+2025-05-25,May,Sun,Taco 'Bout It,University,67.0,0.0,146,185,1144.75,3.99
+2025-05-26,May,Mon,Taco 'Bout It,University,69.0,0.08,193,262,1641.75,4.6
+2025-05-27,May,Tue,Taco 'Bout It,University,69.0,0.0,236,302,1778.75,4.65
+2025-05-28,May,Wed,Taco 'Bout It,University,72.0,0.0,227,308,1814.5,4.04
+2025-05-29,May,Thu,Taco 'Bout It,University,79.0,0.0,352,453,2618.0,4.41
+2025-05-30,May,Fri,Taco 'Bout It,University,74.0,0.0,319,418,2577.25,4.22
+2025-05-31,May,Sat,Taco 'Bout It,University,73.0,0.0,327,409,2469.25,4.47
+2025-06-01,Jun,Sun,Taco 'Bout It,University,68.0,0.0,88,108,675.25,4.36
+2025-06-02,Jun,Mon,Taco 'Bout It,University,64.0,0.0,82,104,666.75,4.41
+2025-06-03,Jun,Tue,Taco 'Bout It,University,72.0,0.0,134,171,982.5,4.45
+2025-06-04,Jun,Wed,Taco 'Bout It,University,74.0,0.0,114,137,813.0,4.5
+2025-06-05,Jun,Thu,Taco 'Bout It,University,86.0,0.0,199,268,1674.75,4.43
+2025-06-06,Jun,Fri,Taco 'Bout It,University,76.0,0.0,223,269,1583.5,4.2
+2025-06-07,Jun,Sat,Taco 'Bout It,University,82.0,0.0,193,226,1383.25,4.39
+2025-06-08,Jun,Sun,Taco 'Bout It,University,73.0,1.99,5,8,49.75,3.95
+2025-06-09,Jun,Mon,Taco 'Bout It,University,69.0,0.0,135,175,986.25,4.08
+2025-06-10,Jun,Tue,Taco 'Bout It,University,71.0,0.0,108,140,836.75,4.62
+2025-06-11,Jun,Wed,Taco 'Bout It,University,72.0,0.0,137,155,982.75,4.39
+2025-06-12,Jun,Thu,Taco 'Bout It,University,90.0,0.0,213,303,1761.5,3.95
+2025-06-13,Jun,Fri,Taco 'Bout It,University,72.0,0.0,177,232,1369.0,4.3
+2025-06-14,Jun,Sat,Taco 'Bout It,University,83.0,0.0,214,284,1682.25,4.38
+2025-06-15,Jun,Sun,Taco 'Bout It,University,72.0,0.07,85,102,620.75,4.72
+2025-06-16,Jun,Mon,Taco 'Bout It,University,84.0,0.0,146,186,1154.25,4.6
+2025-06-17,Jun,Tue,Taco 'Bout It,University,80.0,0.0,139,162,981.75,4.47
+2025-06-18,Jun,Wed,Taco 'Bout It,University,77.0,0.06,120,158,916.5,4.64
+2025-06-19,Jun,Thu,Taco 'Bout It,University,78.0,0.0,203,257,1486.75,4.33
+2025-06-20,Jun,Fri,Taco 'Bout It,University,75.0,0.0,190,223,1399.5,4.49
+2025-06-21,Jun,Sat,Taco 'Bout It,University,82.0,0.0,195,260,1597.75,4.03
+2025-06-22,Jun,Sun,Taco 'Bout It,University,76.0,0.0,84,103,611.0,4.34
+2025-06-23,Jun,Mon,Taco 'Bout It,University,72.0,0.0,139,191,1089.0,4.58
+2025-06-24,Jun,Tue,Taco 'Bout It,University,72.0,0.0,116,133,866.25,4.26
+2025-06-25,Jun,Wed,Taco 'Bout It,University,81.0,0.13,102,136,816.75,4.35
+2025-06-26,Jun,Thu,Taco 'Bout It,University,89.0,0.0,223,271,1653.5,4.21
+2025-06-27,Jun,Fri,Taco 'Bout It,University,81.0,0.0,189,244,1485.5,4.51
+2025-06-28,Jun,Sat,Taco 'Bout It,University,80.0,0.0,158,208,1213.5,4.65
+2025-06-29,Jun,Sun,Taco 'Bout It,University,82.0,0.0,107,145,867.25,4.3
+2025-06-30,Jun,Mon,Taco 'Bout It,University,88.0,0.0,144,170,1029.75,4.35
+2025-07-01,Jul,Tue,Taco 'Bout It,University,82.0,0.19,85,101,538.0,4.27
+2025-07-02,Jul,Wed,Taco 'Bout It,University,78.0,0.0,124,154,922.5,4.17
+2025-07-03,Jul,Thu,Taco 'Bout It,University,88.0,0.0,213,281,1627.5,4.62
+2025-07-04,Jul,Fri,Taco 'Bout It,University,84.0,0.0,199,271,1499.25,4.74
+2025-07-05,Jul,Sat,Taco 'Bout It,University,90.0,0.0,200,261,1399.5,4.02
+2025-07-06,Jul,Sun,Taco 'Bout It,University,82.0,0.0,88,111,721.5,4.44
+2025-07-07,Jul,Mon,Taco 'Bout It,University,74.0,0.0,113,144,838.5,4.37
+2025-07-08,Jul,Tue,Taco 'Bout It,University,73.0,0.14,109,135,828.5,4.38
+2025-07-09,Jul,Wed,Taco 'Bout It,University,91.0,0.0,151,196,1240.5,4.08
+2025-07-10,Jul,Thu,Taco 'Bout It,University,92.0,0.0,241,275,1782.75,4.45
+2025-07-11,Jul,Fri,Taco 'Bout It,University,81.0,0.0,198,246,1521.25,4.16
+2025-07-12,Jul,Sat,Taco 'Bout It,University,79.0,0.0,215,255,1541.0,4.04
+2025-07-13,Jul,Sun,Taco 'Bout It,University,91.0,0.0,81,80,487.0,4.36
+2025-07-14,Jul,Mon,Taco 'Bout It,University,75.0,0.0,89,103,602.25,3.91
+2025-07-15,Jul,Tue,Taco 'Bout It,University,77.0,0.0,132,159,965.75,4.34
+2025-07-16,Jul,Wed,Taco 'Bout It,University,86.0,0.0,144,162,944.5,4.44
+2025-07-17,Jul,Thu,Taco 'Bout It,University,80.0,0.0,192,231,1443.25,4.54
+2025-07-18,Jul,Fri,Taco 'Bout It,University,82.0,0.0,192,242,1423.25,4.33
+2025-07-19,Jul,Sat,Taco 'Bout It,University,81.0,0.0,177,226,1324.75,4.43
+2025-07-20,Jul,Sun,Taco 'Bout It,University,84.0,0.0,85,89,507.25,4.64
+2025-07-21,Jul,Mon,Taco 'Bout It,University,90.0,0.0,157,209,1194.75,4.21
+2025-07-22,Jul,Tue,Taco 'Bout It,University,83.0,0.0,144,165,1043.0,4.13
+2025-07-23,Jul,Wed,Taco 'Bout It,University,86.0,0.49,66,85,505.75,3.85
+2025-07-24,Jul,Thu,Taco 'Bout It,University,70.0,0.0,167,197,1188.25,4.43
+2025-07-25,Jul,Fri,Taco 'Bout It,University,82.0,0.0,221,280,1639.25,4.07
+2025-07-26,Jul,Sat,Taco 'Bout It,University,77.0,0.0,169,190,1205.5,4.02
+2025-07-27,Jul,Sun,Taco 'Bout It,University,75.0,0.0,80,118,700.75,4.32
+2025-07-28,Jul,Mon,Taco 'Bout It,University,77.0,0.0,143,201,1134.5,4.21
+2025-07-29,Jul,Tue,Taco 'Bout It,University,80.0,0.0,111,142,743.25,4.19
+2025-07-30,Jul,Wed,Taco 'Bout It,University,87.0,0.32,96,134,801.5,4.34
+2025-07-31,Jul,Thu,Taco 'Bout It,University,74.0,0.0,171,218,1299.0,4.54
+2025-08-01,Aug,Fri,Taco 'Bout It,University,82.0,0.0,375,468,2832.0,4.22
+2025-08-02,Aug,Sat,Taco 'Bout It,University,79.0,0.0,303,384,2303.25,4.25
+2025-08-03,Aug,Sun,Taco 'Bout It,University,79.0,0.0,177,207,1290.75,4.49
+2025-08-04,Aug,Mon,Taco 'Bout It,University,87.0,0.21,190,243,1437.75,4.63
+2025-08-05,Aug,Tue,Taco 'Bout It,University,84.0,0.0,228,277,1752.0,4.25
+2025-08-06,Aug,Wed,Taco 'Bout It,University,89.0,0.0,252,341,2053.0,4.08
+2025-08-07,Aug,Thu,Taco 'Bout It,University,80.0,0.0,335,457,2714.75,4.23
+2025-08-08,Aug,Fri,Taco 'Bout It,University,77.0,0.0,343,419,2597.5,4.33
+2025-08-09,Aug,Sat,Taco 'Bout It,University,79.0,0.0,310,358,2142.25,4.17
+2025-08-10,Aug,Sun,Taco 'Bout It,University,82.0,0.0,157,189,1132.5,4.23
+2025-08-11,Aug,Mon,Taco 'Bout It,University,81.0,0.0,232,302,1743.75,4.24
+2025-08-12,Aug,Tue,Taco 'Bout It,University,74.0,0.0,240,346,1950.25,4.36
+2025-08-13,Aug,Wed,Taco 'Bout It,University,81.0,0.0,249,312,1923.5,4.27
+2025-08-14,Aug,Thu,Taco 'Bout It,University,81.0,0.0,312,406,2361.5,4.2
+2025-08-15,Aug,Fri,Taco 'Bout It,University,95.0,0.0,341,469,2816.25,4.39
+2025-08-16,Aug,Sat,Taco 'Bout It,University,91.0,0.0,377,458,2836.5,4.03
+2025-08-17,Aug,Sun,Taco 'Bout It,University,74.0,0.42,100,119,715.0,4.1
+2025-08-18,Aug,Mon,Taco 'Bout It,University,77.0,0.0,243,311,1789.75,4.25
+2025-08-19,Aug,Tue,Taco 'Bout It,University,70.0,0.0,228,310,1845.5,4.32
+2025-08-20,Aug,Wed,Taco 'Bout It,University,75.0,0.0,225,290,1785.0,4.46
+2025-08-21,Aug,Thu,Taco 'Bout It,University,80.0,0.0,355,454,2752.25,4.51
+2025-08-22,Aug,Fri,Taco 'Bout It,University,86.0,0.0,387,499,2921.25,4.01
+2025-08-23,Aug,Sat,Taco 'Bout It,University,74.0,0.0,305,382,2280.75,4.25
+2025-08-24,Aug,Sun,Taco 'Bout It,University,74.0,0.0,180,236,1373.5,4.28
+2025-08-25,Aug,Mon,Taco 'Bout It,University,65.0,0.0,207,300,1701.5,4.16
+2025-08-26,Aug,Tue,Taco 'Bout It,University,76.0,0.0,233,291,1731.25,4.57
+2025-08-27,Aug,Wed,Taco 'Bout It,University,71.0,0.0,198,216,1343.75,4.28
+2025-08-28,Aug,Thu,Taco 'Bout It,University,74.0,0.54,191,264,1522.5,3.67
+2025-08-29,Aug,Fri,Taco 'Bout It,University,71.0,0.38,192,248,1523.25,4.25
+2025-08-30,Aug,Sat,Taco 'Bout It,University,76.0,0.0,317,409,2379.0,4.36
+2025-08-31,Aug,Sun,Taco 'Bout It,University,66.0,0.0,143,166,1028.0,3.76
+2025-09-01,Sep,Mon,Taco 'Bout It,University,67.0,0.0,231,280,1671.0,3.91
+2025-09-02,Sep,Tue,Taco 'Bout It,University,88.0,0.0,225,300,1691.75,4.07
+2025-09-03,Sep,Wed,Taco 'Bout It,University,67.0,0.0,230,273,1699.5,4.33
+2025-09-04,Sep,Thu,Taco 'Bout It,University,68.0,0.0,317,358,2285.25,4.24
+2025-09-05,Sep,Fri,Taco 'Bout It,University,86.0,0.0,372,490,2937.0,4.05
+2025-09-06,Sep,Sat,Taco 'Bout It,University,92.0,0.18,303,371,2257.0,4.44
+2025-09-07,Sep,Sun,Taco 'Bout It,University,67.0,0.0,154,214,1203.5,4.13
+2025-09-08,Sep,Mon,Taco 'Bout It,University,72.0,0.0,240,285,1771.75,4.39
+2025-09-09,Sep,Tue,Taco 'Bout It,University,75.0,0.0,229,305,1746.5,3.98
+2025-09-10,Sep,Wed,Taco 'Bout It,University,83.0,0.0,255,309,1909.0,4.2
+2025-09-11,Sep,Thu,Taco 'Bout It,University,67.0,0.31,208,259,1525.75,3.98
+2025-09-12,Sep,Fri,Taco 'Bout It,University,71.0,0.0,345,438,2628.0,4.42
+2025-09-13,Sep,Sat,Taco 'Bout It,University,77.0,0.32,214,271,1606.5,4.21
+2025-09-14,Sep,Sun,Taco 'Bout It,University,74.0,0.3,95,113,704.25,4.02
+2025-09-15,Sep,Mon,Taco 'Bout It,University,69.0,0.0,214,263,1649.5,4.59
+2025-09-16,Sep,Tue,Taco 'Bout It,University,70.0,0.0,224,316,1853.0,4.23
+2025-09-17,Sep,Wed,Taco 'Bout It,University,62.0,0.0,186,249,1461.5,4.53
+2025-09-18,Sep,Thu,Taco 'Bout It,University,69.0,0.0,298,385,2271.75,4.33
+2025-09-19,Sep,Fri,Taco 'Bout It,University,68.0,0.0,316,407,2420.25,4.46
+2025-09-20,Sep,Sat,Taco 'Bout It,University,71.0,0.0,269,316,1837.0,3.97
+2025-09-21,Sep,Sun,Taco 'Bout It,University,66.0,0.13,124,144,872.25,4.28
+2025-09-22,Sep,Mon,Taco 'Bout It,University,72.0,0.0,234,313,1780.75,3.92
+2025-09-23,Sep,Tue,Taco 'Bout It,University,75.0,0.0,237,280,1676.0,4.18
+2025-09-24,Sep,Wed,Taco 'Bout It,University,69.0,0.0,222,282,1694.0,4.1
+2025-09-25,Sep,Thu,Taco 'Bout It,University,70.0,0.05,318,418,2520.0,4.52
+2025-09-26,Sep,Fri,Taco 'Bout It,University,68.0,0.0,302,338,2165.25,4.29
+2025-09-27,Sep,Sat,Taco 'Bout It,University,67.0,0.0,294,391,2306.25,4.4
+2025-09-28,Sep,Sun,Taco 'Bout It,University,62.0,0.48,82,98,574.25,3.95
+2025-09-29,Sep,Mon,Taco 'Bout It,University,68.0,0.0,204,236,1466.75,4.2
+2025-09-30,Sep,Tue,Taco 'Bout It,University,65.0,0.0,190,225,1418.0,4.5
+2025-10-01,Oct,Wed,Taco 'Bout It,University,78.0,0.0,218,272,1620.5,4.35
+2025-10-02,Oct,Thu,Taco 'Bout It,University,75.0,0.56,164,196,1187.25,4.57
+2025-10-03,Oct,Fri,Taco 'Bout It,University,67.0,0.0,353,456,2715.25,4.26
+2025-10-04,Oct,Sat,Taco 'Bout It,University,60.0,0.0,259,373,2185.5,4.46
+2025-10-05,Oct,Sun,Taco 'Bout It,University,57.0,0.0,138,174,1011.5,4.17
+2025-10-06,Oct,Mon,Taco 'Bout It,University,71.0,0.0,224,266,1664.75,4.36
+2025-10-07,Oct,Tue,Taco 'Bout It,University,65.0,0.0,196,240,1434.75,4.58
+2025-10-08,Oct,Wed,Taco 'Bout It,University,66.0,0.0,219,266,1531.0,4.2
+2025-10-09,Oct,Thu,Taco 'Bout It,University,52.0,0.0,236,312,1846.75,4.15
+2025-10-10,Oct,Fri,Taco 'Bout It,University,67.0,0.0,316,398,2393.0,4.34
+2025-10-11,Oct,Sat,Taco 'Bout It,University,64.0,0.28,192,244,1430.75,3.81
+2025-10-12,Oct,Sun,Taco 'Bout It,University,54.0,0.34,85,98,610.75,4.38
+2025-10-13,Oct,Mon,Taco 'Bout It,University,58.0,0.0,174,197,1223.75,4.24
+2025-10-14,Oct,Tue,Taco 'Bout It,University,62.0,0.0,205,249,1507.75,4.5
+2025-10-15,Oct,Wed,Taco 'Bout It,University,60.0,0.0,189,244,1404.5,4.38
+2025-10-16,Oct,Thu,Taco 'Bout It,University,58.0,0.0,252,321,1803.75,4.13
+2025-10-17,Oct,Fri,Taco 'Bout It,University,58.0,0.0,292,365,2208.5,4.35
+2025-10-18,Oct,Sat,Taco 'Bout It,University,57.0,0.0,272,366,2147.75,4.01
+2025-10-19,Oct,Sun,Taco 'Bout It,University,59.0,0.12,129,177,1054.0,4.16
+2025-10-20,Oct,Mon,Taco 'Bout It,University,67.0,0.0,202,232,1565.25,4.53
+2025-10-21,Oct,Tue,Taco 'Bout It,University,42.0,0.0,156,164,1103.75,4.2
+2025-10-22,Oct,Wed,Taco 'Bout It,University,56.0,0.0,175,237,1394.25,4.26
+2025-10-23,Oct,Thu,Taco 'Bout It,University,58.0,0.0,273,348,2098.75,3.88
+2025-10-24,Oct,Fri,Taco 'Bout It,University,58.0,0.0,274,321,1887.25,4.36
+2025-10-25,Oct,Sat,Taco 'Bout It,University,53.0,0.0,242,287,1723.75,4.34
+2025-10-26,Oct,Sun,Taco 'Bout It,University,45.0,0.0,108,163,899.75,4.24
+2025-10-27,Oct,Mon,Taco 'Bout It,University,57.0,0.19,147,196,1153.25,4.48
+2025-10-28,Oct,Tue,Taco 'Bout It,University,65.0,0.0,199,224,1367.25,4.28
+2025-10-29,Oct,Wed,Taco 'Bout It,University,45.0,0.65,57,66,405.5,3.95
+2025-10-30,Oct,Thu,Taco 'Bout It,University,59.0,0.2,207,247,1506.25,4.55
+2025-10-31,Oct,Fri,Taco 'Bout It,University,51.0,0.35,185,227,1380.5,3.86
+2025-11-01,Nov,Sat,Taco 'Bout It,University,53.0,0.0,227,280,1730.5,4.31
+2025-11-02,Nov,Sun,Taco 'Bout It,University,46.0,0.0,120,146,836.75,4.44
+2025-11-03,Nov,Mon,Taco 'Bout It,University,50.0,0.36,104,148,832.5,4.17
+2025-11-04,Nov,Tue,Taco 'Bout It,University,59.0,0.0,205,244,1502.25,4.58
+2025-11-05,Nov,Wed,Taco 'Bout It,University,55.0,0.0,153,184,1098.5,4.28
+2025-11-06,Nov,Thu,Taco 'Bout It,University,61.0,0.0,295,368,2162.0,4.21
+2025-11-07,Nov,Fri,Taco 'Bout It,University,58.0,0.0,268,324,1945.25,4.02
+2025-11-08,Nov,Sat,Taco 'Bout It,University,53.0,0.13,222,248,1500.75,4.49
+2025-11-09,Nov,Sun,Taco 'Bout It,University,60.0,0.0,135,140,882.25,4.35
+2025-11-10,Nov,Mon,Taco 'Bout It,University,52.0,0.61,85,109,677.5,3.99
+2025-11-11,Nov,Tue,Taco 'Bout It,University,54.0,0.6,94,119,738.75,4.36
+2025-11-12,Nov,Wed,Taco 'Bout It,University,47.0,0.0,178,204,1362.0,4.08
+2025-11-13,Nov,Thu,Taco 'Bout It,University,49.0,0.0,260,316,1925.0,4.3
+2025-11-14,Nov,Fri,Taco 'Bout It,University,44.0,0.0,226,261,1670.5,4.42
+2025-11-15,Nov,Sat,Taco 'Bout It,University,53.0,0.0,259,323,2014.75,4.26
+2025-11-16,Nov,Sun,Taco 'Bout It,University,40.0,0.0,103,150,830.25,4.33
+2025-11-17,Nov,Mon,Taco 'Bout It,University,51.0,0.26,118,136,785.5,4.34
+2025-11-18,Nov,Tue,Taco 'Bout It,University,45.0,0.46,82,103,575.75,3.75
+2025-11-19,Nov,Wed,Taco 'Bout It,University,53.0,0.12,153,196,1210.25,4.16
+2025-11-20,Nov,Thu,Taco 'Bout It,University,50.0,0.78,92,122,695.5,3.75
+2025-11-21,Nov,Fri,Taco 'Bout It,University,56.0,0.0,317,383,2324.5,4.46
+2025-11-22,Nov,Sat,Taco 'Bout It,University,49.0,0.42,130,167,1004.0,4.14
+2025-11-23,Nov,Sun,Taco 'Bout It,University,35.0,0.0,99,107,638.0,4.41
+2025-11-24,Nov,Mon,Taco 'Bout It,University,44.0,0.0,150,225,1368.5,4.24
+2025-11-25,Nov,Tue,Taco 'Bout It,University,37.0,0.0,135,164,965.75,4.38
+2025-11-26,Nov,Wed,Taco 'Bout It,University,40.0,0.0,152,167,1031.25,4.47
+2025-11-27,Nov,Thu,Taco 'Bout It,University,52.0,0.0,250,306,1780.0,4.35
+2025-11-28,Nov,Fri,Taco 'Bout It,University,47.0,0.0,274,319,1984.0,4.34
+2025-11-29,Nov,Sat,Taco 'Bout It,University,38.0,0.0,220,276,1648.25,4.2
+2025-11-30,Nov,Sun,Taco 'Bout It,University,36.0,0.0,122,151,978.5,4.66
+2025-12-01,Dec,Mon,Taco 'Bout It,University,42.0,0.0,182,240,1481.75,4.58
+2025-12-02,Dec,Tue,Taco 'Bout It,University,34.0,0.0,172,205,1216.0,4.13
+2025-12-03,Dec,Wed,Taco 'Bout It,University,37.0,0.56,76,94,601.5,3.92
+2025-12-04,Dec,Thu,Taco 'Bout It,University,43.0,0.0,247,303,1808.25,4.52
+2025-12-05,Dec,Fri,Taco 'Bout It,University,48.0,0.09,275,345,2081.25,3.99
+2025-12-06,Dec,Sat,Taco 'Bout It,University,44.0,0.0,260,326,2061.5,4.38
+2025-12-07,Dec,Sun,Taco 'Bout It,University,26.0,0.0,92,105,664.25,4.53
+2025-12-08,Dec,Mon,Taco 'Bout It,University,42.0,0.0,186,246,1448.0,4.13
+2025-12-09,Dec,Tue,Taco 'Bout It,University,40.0,0.01,162,218,1351.25,4.57
+2025-12-10,Dec,Wed,Taco 'Bout It,University,42.0,0.17,131,149,850.0,4.24
+2025-12-11,Dec,Thu,Taco 'Bout It,University,49.0,0.0,271,364,2111.75,4.25
+2025-12-12,Dec,Fri,Taco 'Bout It,University,27.0,0.59,105,156,851.5,4.39
+2025-12-13,Dec,Sat,Taco 'Bout It,University,35.0,0.18,170,213,1330.75,4.57
+2025-12-14,Dec,Sun,Taco 'Bout It,University,42.0,0.37,80,98,563.25,4.01
+2025-12-15,Dec,Mon,Taco 'Bout It,University,29.0,0.16,121,164,1035.75,4.31
+2025-12-16,Dec,Tue,Taco 'Bout It,University,47.0,0.0,228,271,1657.75,4.4
+2025-12-17,Dec,Wed,Taco 'Bout It,University,40.0,0.0,167,233,1446.25,4.15
+2025-12-18,Dec,Thu,Taco 'Bout It,University,43.0,0.09,197,241,1478.5,4.77
+2025-12-19,Dec,Fri,Taco 'Bout It,University,34.0,0.28,160,198,1244.75,4.33
+2025-12-20,Dec,Sat,Taco 'Bout It,University,42.0,0.24,162,189,1102.75,4.24
+2025-12-21,Dec,Sun,Taco 'Bout It,University,43.0,1.08,34,38,249.0,4.58
+2025-12-22,Dec,Mon,Taco 'Bout It,University,38.0,0.04,134,150,909.5,4.32
+2025-12-23,Dec,Tue,Taco 'Bout It,University,38.0,0.0,181,256,1541.25,4.48
+2025-12-24,Dec,Wed,Taco 'Bout It,University,38.0,0.51,89,107,673.5,3.89
+2025-12-25,Dec,Thu,Taco 'Bout It,University,31.0,0.25,128,162,976.5,4.31
+2025-12-26,Dec,Fri,Taco 'Bout It,University,35.0,0.93,59,64,428.5,4.41
+2025-12-27,Dec,Sat,Taco 'Bout It,University,35.0,0.17,138,169,981.25,4.37
+2025-12-28,Dec,Sun,Taco 'Bout It,University,38.0,0.06,91,114,687.75,4.36
+2025-12-29,Dec,Mon,Taco 'Bout It,University,42.0,0.75,48,57,384.5,4.09
+2025-12-30,Dec,Tue,Taco 'Bout It,University,29.0,0.0,126,146,824.0,4.36
+2025-12-31,Dec,Wed,Taco 'Bout It,University,34.0,0.2,120,131,799.0,4.03
+2025-01-01,Jan,Wed,Salsa Dancing,Old Town,37.0,0.0,71,88,509.25,4.54
+2025-01-02,Jan,Thu,Salsa Dancing,Old Town,29.0,0.0,61,75,473.25,4.01
+2025-01-03,Jan,Fri,Salsa Dancing,Old Town,39.0,0.0,117,156,965.25,3.95
+2025-01-04,Jan,Sat,Salsa Dancing,Old Town,40.0,0.0,97,126,784.0,4.42
+2025-01-05,Jan,Sun,Salsa Dancing,Old Town,23.0,0.0,84,118,740.0,3.81
+2025-01-06,Jan,Mon,Salsa Dancing,Old Town,27.0,0.22,52,58,368.75,4.59
+2025-01-07,Jan,Tue,Salsa Dancing,Old Town,35.0,0.0,65,101,553.75,4.16
+2025-01-08,Jan,Wed,Salsa Dancing,Old Town,33.0,0.0,50,63,371.0,4.24
+2025-01-09,Jan,Thu,Salsa Dancing,Old Town,34.0,0.0,68,78,500.25,4.5
+2025-01-10,Jan,Fri,Salsa Dancing,Old Town,29.0,0.81,42,65,360.5,3.84
+2025-01-11,Jan,Sat,Salsa Dancing,Old Town,39.0,0.0,107,148,917.25,3.95
+2025-01-12,Jan,Sun,Salsa Dancing,Old Town,39.0,0.0,114,127,830.0,4.44
+2025-01-13,Jan,Mon,Salsa Dancing,Old Town,35.0,1.01,17,21,112.0,4.26
+2025-01-14,Jan,Tue,Salsa Dancing,Old Town,41.0,0.0,64,78,484.75,4.2
+2025-01-15,Jan,Wed,Salsa Dancing,Old Town,37.0,0.0,60,79,487.75,4.2
+2025-01-16,Jan,Thu,Salsa Dancing,Old Town,29.0,0.74,26,32,182.75,4.3
+2025-01-17,Jan,Fri,Salsa Dancing,Old Town,36.0,0.24,81,101,611.5,4.19
+2025-01-18,Jan,Sat,Salsa Dancing,Old Town,28.0,0.0,78,98,586.5,3.87
+2025-01-19,Jan,Sun,Salsa Dancing,Old Town,39.0,0.03,101,128,796.0,4.07
+2025-01-20,Jan,Mon,Salsa Dancing,Old Town,34.0,0.23,55,86,467.75,4.18
+2025-01-21,Jan,Tue,Salsa Dancing,Old Town,33.0,0.55,39,60,313.75,3.93
+2025-01-22,Jan,Wed,Salsa Dancing,Old Town,30.0,0.01,72,84,531.25,4.12
+2025-01-23,Jan,Thu,Salsa Dancing,Old Town,41.0,0.0,79,94,530.0,4.37
+2025-01-24,Jan,Fri,Salsa Dancing,Old Town,33.0,0.0,102,148,859.5,4.45
+2025-01-25,Jan,Sat,Salsa Dancing,Old Town,32.0,0.06,88,101,637.25,4.03
+2025-01-26,Jan,Sun,Salsa Dancing,Old Town,32.0,0.0,77,94,620.0,3.83
+2025-01-27,Jan,Mon,Salsa Dancing,Old Town,37.0,0.0,83,99,631.25,3.93
+2025-01-28,Jan,Tue,Salsa Dancing,Old Town,36.0,0.67,33,44,239.75,3.77
+2025-01-29,Jan,Wed,Salsa Dancing,Old Town,37.0,0.0,71,99,593.5,4.06
+2025-01-30,Jan,Thu,Salsa Dancing,Old Town,37.0,1.75,1,0,0.0,4.16
+2025-01-31,Jan,Fri,Salsa Dancing,Old Town,47.0,0.0,134,193,1116.5,4.28
+2025-02-01,Feb,Sat,Salsa Dancing,Old Town,32.0,0.0,109,146,874.25,3.96
+2025-02-02,Feb,Sun,Salsa Dancing,Old Town,32.0,0.0,120,131,859.25,4.05
+2025-02-03,Feb,Mon,Salsa Dancing,Old Town,30.0,0.02,73,104,648.75,4.48
+2025-02-04,Feb,Tue,Salsa Dancing,Old Town,39.0,0.0,69,77,523.5,4.02
+2025-02-05,Feb,Wed,Salsa Dancing,Old Town,42.0,1.17,21,19,139.25,4.05
+2025-02-06,Feb,Thu,Salsa Dancing,Old Town,34.0,0.24,57,78,477.75,4.22
+2025-02-07,Feb,Fri,Salsa Dancing,Old Town,30.0,0.7,30,38,223.5,4.06
+2025-02-08,Feb,Sat,Salsa Dancing,Old Town,30.0,0.0,88,121,705.25,4.34
+2025-02-09,Feb,Sun,Salsa Dancing,Old Town,39.0,0.26,87,126,794.0,3.59
+2025-02-10,Feb,Mon,Salsa Dancing,Old Town,40.0,0.0,80,81,556.0,4.24
+2025-02-11,Feb,Tue,Salsa Dancing,Old Town,39.0,0.0,67,67,428.75,4.17
+2025-02-12,Feb,Wed,Salsa Dancing,Old Town,32.0,0.21,52,61,356.0,3.96
+2025-02-13,Feb,Thu,Salsa Dancing,Old Town,38.0,0.87,21,28,188.0,3.76
+2025-02-14,Feb,Fri,Salsa Dancing,Old Town,37.0,0.35,91,109,665.0,3.95
+2025-02-15,Feb,Sat,Salsa Dancing,Old Town,38.0,0.0,116,150,918.75,4.46
+2025-02-16,Feb,Sun,Salsa Dancing,Old Town,42.0,0.0,124,147,910.25,4.31
+2025-02-17,Feb,Mon,Salsa Dancing,Old Town,38.0,0.12,67,88,510.25,4.23
+2025-02-18,Feb,Tue,Salsa Dancing,Old Town,41.0,0.0,73,90,566.75,4.09
+2025-02-19,Feb,Wed,Salsa Dancing,Old Town,38.0,0.0,71,88,568.0,4.12
+2025-02-20,Feb,Thu,Salsa Dancing,Old Town,39.0,0.0,80,112,666.75,4.37
+2025-02-21,Feb,Fri,Salsa Dancing,Old Town,42.0,0.0,129,150,955.5,3.89
+2025-02-22,Feb,Sat,Salsa Dancing,Old Town,29.0,0.0,92,135,781.25,4.36
+2025-02-23,Feb,Sun,Salsa Dancing,Old Town,36.0,0.0,96,121,720.75,4.03
+2025-02-24,Feb,Mon,Salsa Dancing,Old Town,36.0,0.0,80,102,601.75,4.4
+2025-02-25,Feb,Tue,Salsa Dancing,Old Town,35.0,0.84,26,41,215.0,4.13
+2025-02-26,Feb,Wed,Salsa Dancing,Old Town,37.0,0.14,75,94,617.75,4.2
+2025-02-27,Feb,Thu,Salsa Dancing,Old Town,48.0,1.04,29,40,271.75,4.07
+2025-02-28,Feb,Fri,Salsa Dancing,Old Town,34.0,0.0,106,160,896.0,3.91
+2025-03-01,Mar,Sat,Salsa Dancing,Old Town,46.0,0.0,136,176,1044.5,4.22
+2025-03-02,Mar,Sun,Salsa Dancing,Old Town,30.0,0.0,88,119,710.0,4.35
+2025-03-03,Mar,Mon,Salsa Dancing,Old Town,38.0,0.0,73,90,549.0,3.96
+2025-03-04,Mar,Tue,Salsa Dancing,Old Town,42.0,0.06,81,103,595.5,4.09
+2025-03-05,Mar,Wed,Salsa Dancing,Old Town,44.0,0.0,98,147,790.0,4.1
+2025-03-06,Mar,Thu,Salsa Dancing,Old Town,45.0,0.5,54,51,326.5,4.13
+2025-03-07,Mar,Fri,Salsa Dancing,Old Town,46.0,0.0,147,192,1179.25,4.15
+2025-03-08,Mar,Sat,Salsa Dancing,Old Town,40.0,0.0,141,170,1037.5,4.04
+2025-03-09,Mar,Sun,Salsa Dancing,Old Town,39.0,0.0,123,172,976.0,4.07
+2025-03-10,Mar,Mon,Salsa Dancing,Old Town,48.0,0.0,68,80,462.5,4.52
+2025-03-11,Mar,Tue,Salsa Dancing,Old Town,42.0,0.94,31,36,217.5,3.72
+2025-03-12,Mar,Wed,Salsa Dancing,Old Town,35.0,0.0,99,132,800.0,4.27
+2025-03-13,Mar,Thu,Salsa Dancing,Old Town,37.0,0.4,66,67,397.75,3.86
+2025-03-14,Mar,Fri,Salsa Dancing,Old Town,38.0,0.0,117,134,842.75,4.37
+2025-03-15,Mar,Sat,Salsa Dancing,Old Town,47.0,0.0,153,204,1157.0,4.06
+2025-03-16,Mar,Sun,Salsa Dancing,Old Town,45.0,0.03,135,156,1020.25,4.19
+2025-03-17,Mar,Mon,Salsa Dancing,Old Town,49.0,0.5,54,73,456.5,3.8
+2025-03-18,Mar,Tue,Salsa Dancing,Old Town,43.0,0.04,86,99,557.75,4.09
+2025-03-19,Mar,Wed,Salsa Dancing,Old Town,46.0,0.0,83,132,758.0,4.53
+2025-03-20,Mar,Thu,Salsa Dancing,Old Town,50.0,0.0,111,138,877.0,4.15
+2025-03-21,Mar,Fri,Salsa Dancing,Old Town,44.0,0.0,129,174,1039.0,4.24
+2025-03-22,Mar,Sat,Salsa Dancing,Old Town,49.0,0.0,157,195,1207.5,4.13
+2025-03-23,Mar,Sun,Salsa Dancing,Old Town,43.0,0.0,140,173,1044.5,4.2
+2025-03-24,Mar,Mon,Salsa Dancing,Old Town,45.0,0.07,87,116,683.0,4.3
+2025-03-25,Mar,Tue,Salsa Dancing,Old Town,45.0,0.0,89,101,611.0,4.17
+2025-03-26,Mar,Wed,Salsa Dancing,Old Town,41.0,0.82,33,56,291.5,4.13
+2025-03-27,Mar,Thu,Salsa Dancing,Old Town,51.0,0.0,128,178,987.0,3.81
+2025-03-28,Mar,Fri,Salsa Dancing,Old Town,46.0,0.0,137,161,966.25,3.86
+2025-03-29,Mar,Sat,Salsa Dancing,Old Town,49.0,0.0,182,240,1497.0,4.11
+2025-03-30,Mar,Sun,Salsa Dancing,Old Town,52.0,0.0,164,200,1203.0,4.32
+2025-03-31,Mar,Mon,Salsa Dancing,Old Town,53.0,0.4,56,70,376.25,4.13
+2025-04-01,Apr,Tue,Salsa Dancing,Old Town,54.0,0.0,109,137,785.0,4.48
+2025-04-02,Apr,Wed,Salsa Dancing,Old Town,50.0,0.0,114,133,828.75,4.25
+2025-04-03,Apr,Thu,Salsa Dancing,Old Town,49.0,0.0,125,167,1034.0,4.2
+2025-04-04,Apr,Fri,Salsa Dancing,Old Town,51.0,0.58,73,80,502.25,3.95
+2025-04-05,Apr,Sat,Salsa Dancing,Old Town,42.0,0.01,125,162,972.0,4.69
+2025-04-06,Apr,Sun,Salsa Dancing,Old Town,44.0,0.41,76,90,553.25,3.82
+2025-04-07,Apr,Mon,Salsa Dancing,Old Town,45.0,0.34,72,93,539.5,3.74
+2025-04-08,Apr,Tue,Salsa Dancing,Old Town,47.0,0.0,112,158,902.75,4.01
+2025-04-09,Apr,Wed,Salsa Dancing,Old Town,56.0,0.0,117,157,965.25,4.11
+2025-04-10,Apr,Thu,Salsa Dancing,Old Town,48.0,0.0,99,128,773.25,4.01
+2025-04-11,Apr,Fri,Salsa Dancing,Old Town,52.0,0.0,166,194,1212.0,4.04
+2025-04-12,Apr,Sat,Salsa Dancing,Old Town,63.0,0.0,179,246,1492.75,4.39
+2025-04-13,Apr,Sun,Salsa Dancing,Old Town,53.0,0.06,136,166,986.75,4.24
+2025-04-14,Apr,Mon,Salsa Dancing,Old Town,60.0,0.0,139,178,1093.25,4.32
+2025-04-15,Apr,Tue,Salsa Dancing,Old Town,50.0,0.0,109,146,867.0,4.07
+2025-04-16,Apr,Wed,Salsa Dancing,Old Town,55.0,0.04,114,158,948.5,4.12
+2025-04-17,Apr,Thu,Salsa Dancing,Old Town,51.0,0.0,123,154,916.5,4.18
+2025-04-18,Apr,Fri,Salsa Dancing,Old Town,55.0,0.0,174,202,1258.0,4.17
+2025-04-19,Apr,Sat,Salsa Dancing,Old Town,63.0,0.18,146,169,1112.75,4.39
+2025-04-20,Apr,Sun,Salsa Dancing,Old Town,48.0,0.0,136,150,1009.25,4.38
+2025-04-21,Apr,Mon,Salsa Dancing,Old Town,61.0,0.0,129,156,922.75,4.49
+2025-04-22,Apr,Tue,Salsa Dancing,Old Town,60.0,0.0,140,173,1020.0,4.44
+2025-04-23,Apr,Wed,Salsa Dancing,Old Town,56.0,0.0,157,198,1246.75,3.96
+2025-04-24,Apr,Thu,Salsa Dancing,Old Town,51.0,0.0,122,151,958.0,3.76
+2025-04-25,Apr,Fri,Salsa Dancing,Old Town,60.0,0.0,188,252,1440.5,4.09
+2025-04-26,Apr,Sat,Salsa Dancing,Old Town,57.0,0.0,179,231,1455.5,4.01
+2025-04-27,Apr,Sun,Salsa Dancing,Old Town,62.0,0.0,204,256,1526.75,4.3
+2025-04-28,Apr,Mon,Salsa Dancing,Old Town,61.0,0.0,128,167,1046.5,4.16
+2025-04-29,Apr,Tue,Salsa Dancing,Old Town,71.0,0.0,153,201,1232.0,4.26
+2025-04-30,Apr,Wed,Salsa Dancing,Old Town,61.0,0.0,128,149,892.75,4.3
+2025-05-01,May,Thu,Salsa Dancing,Old Town,56.0,0.0,137,165,1051.5,4.14
+2025-05-02,May,Fri,Salsa Dancing,Old Town,64.0,0.0,216,292,1843.5,4.29
+2025-05-03,May,Sat,Salsa Dancing,Old Town,65.0,0.0,237,334,1990.5,4.44
+2025-05-04,May,Sun,Salsa Dancing,Old Town,72.0,0.0,206,247,1446.75,4.64
+2025-05-05,May,Mon,Salsa Dancing,Old Town,69.0,0.0,161,203,1284.0,3.94
+2025-05-06,May,Tue,Salsa Dancing,Old Town,67.0,0.0,127,177,1039.75,3.85
+2025-05-07,May,Wed,Salsa Dancing,Old Town,74.0,0.0,157,214,1287.5,4.01
+2025-05-08,May,Thu,Salsa Dancing,Old Town,58.0,0.0,135,169,1006.25,4.17
+2025-05-09,May,Fri,Salsa Dancing,Old Town,62.0,0.0,222,277,1647.75,4.33
+2025-05-10,May,Sat,Salsa Dancing,Old Town,61.0,0.0,185,229,1399.5,3.95
+2025-05-11,May,Sun,Salsa Dancing,Old Town,64.0,0.38,137,181,1119.25,3.98
+2025-05-12,May,Mon,Salsa Dancing,Old Town,59.0,0.31,82,110,630.25,4.28
+2025-05-13,May,Tue,Salsa Dancing,Old Town,71.0,0.0,152,192,1132.0,4.35
+2025-05-14,May,Wed,Salsa Dancing,Old Town,66.0,0.06,139,169,988.5,4.28
+2025-05-15,May,Thu,Salsa Dancing,Old Town,59.0,0.0,145,169,1092.0,4.31
+2025-05-16,May,Fri,Salsa Dancing,Old Town,62.0,0.0,199,255,1557.0,4.29
+2025-05-17,May,Sat,Salsa Dancing,Old Town,71.0,1.22,52,65,385.75,3.78
+2025-05-18,May,Sun,Salsa Dancing,Old Town,74.0,0.0,268,325,1993.75,4.18
+2025-05-19,May,Mon,Salsa Dancing,Old Town,81.0,0.0,163,216,1263.0,4.1
+2025-05-20,May,Tue,Salsa Dancing,Old Town,87.0,0.06,169,219,1361.5,4.29
+2025-05-21,May,Wed,Salsa Dancing,Old Town,73.0,0.0,154,189,1171.0,4.66
+2025-05-22,May,Thu,Salsa Dancing,Old Town,65.0,0.0,148,193,1191.75,4.27
+2025-05-23,May,Fri,Salsa Dancing,Old Town,58.0,0.0,192,262,1559.0,4.45
+2025-05-24,May,Sat,Salsa Dancing,Old Town,73.0,0.04,244,312,1885.5,4.43
+2025-05-25,May,Sun,Salsa Dancing,Old Town,67.0,0.0,222,289,1746.25,4.2
+2025-05-26,May,Mon,Salsa Dancing,Old Town,69.0,0.08,171,208,1242.5,4.35
+2025-05-27,May,Tue,Salsa Dancing,Old Town,69.0,0.0,179,229,1374.25,4.16
+2025-05-28,May,Wed,Salsa Dancing,Old Town,72.0,0.0,170,231,1387.5,3.8
+2025-05-29,May,Thu,Salsa Dancing,Old Town,79.0,0.0,181,238,1367.5,4.24
+2025-05-30,May,Fri,Salsa Dancing,Old Town,74.0,0.0,256,336,1955.75,4.58
+2025-05-31,May,Sat,Salsa Dancing,Old Town,73.0,0.0,255,353,2211.75,4.36
+2025-06-01,Jun,Sun,Salsa Dancing,Old Town,68.0,0.0,233,258,1590.5,4.54
+2025-06-02,Jun,Mon,Salsa Dancing,Old Town,64.0,0.0,142,184,1072.0,3.99
+2025-06-03,Jun,Tue,Salsa Dancing,Old Town,72.0,0.0,184,256,1483.5,4.24
+2025-06-04,Jun,Wed,Salsa Dancing,Old Town,74.0,0.0,175,262,1460.5,4.11
+2025-06-05,Jun,Thu,Salsa Dancing,Old Town,86.0,0.0,228,293,1742.5,3.8
+2025-06-06,Jun,Fri,Salsa Dancing,Old Town,76.0,0.0,254,321,1991.75,4.3
+2025-06-07,Jun,Sat,Salsa Dancing,Old Town,82.0,0.0,271,359,2190.5,4.23
+2025-06-08,Jun,Sun,Salsa Dancing,Old Town,73.0,1.99,16,21,114.25,4.06
+2025-06-09,Jun,Mon,Salsa Dancing,Old Town,69.0,0.0,169,199,1252.25,4.34
+2025-06-10,Jun,Tue,Salsa Dancing,Old Town,71.0,0.0,165,225,1285.25,4.24
+2025-06-11,Jun,Wed,Salsa Dancing,Old Town,72.0,0.0,177,224,1364.5,3.87
+2025-06-12,Jun,Thu,Salsa Dancing,Old Town,90.0,0.0,211,269,1609.0,4.47
+2025-06-13,Jun,Fri,Salsa Dancing,Old Town,72.0,0.0,259,325,1937.0,4.24
+2025-06-14,Jun,Sat,Salsa Dancing,Old Town,83.0,0.0,279,355,2064.0,4.09
+2025-06-15,Jun,Sun,Salsa Dancing,Old Town,72.0,0.07,242,322,1950.0,4.07
+2025-06-16,Jun,Mon,Salsa Dancing,Old Town,84.0,0.0,193,284,1628.75,4.23
+2025-06-17,Jun,Tue,Salsa Dancing,Old Town,80.0,0.0,191,233,1438.0,4.22
+2025-06-18,Jun,Wed,Salsa Dancing,Old Town,77.0,0.06,191,264,1563.75,4.35
+2025-06-19,Jun,Thu,Salsa Dancing,Old Town,78.0,0.0,194,254,1487.0,4.39
+2025-06-20,Jun,Fri,Salsa Dancing,Old Town,75.0,0.0,259,316,1883.0,4.03
+2025-06-21,Jun,Sat,Salsa Dancing,Old Town,82.0,0.0,266,346,2108.5,4.23
+2025-06-22,Jun,Sun,Salsa Dancing,Old Town,76.0,0.0,244,306,1859.75,4.46
+2025-06-23,Jun,Mon,Salsa Dancing,Old Town,72.0,0.0,163,220,1396.5,4.49
+2025-06-24,Jun,Tue,Salsa Dancing,Old Town,72.0,0.0,196,242,1450.25,4.19
+2025-06-25,Jun,Wed,Salsa Dancing,Old Town,81.0,0.13,150,181,1056.0,4.6
+2025-06-26,Jun,Thu,Salsa Dancing,Old Town,89.0,0.0,219,270,1566.0,4.04
+2025-06-27,Jun,Fri,Salsa Dancing,Old Town,81.0,0.0,325,415,2519.5,4.42
+2025-06-28,Jun,Sat,Salsa Dancing,Old Town,80.0,0.0,295,395,2369.5,4.33
+2025-06-29,Jun,Sun,Salsa Dancing,Old Town,82.0,0.0,287,385,2204.0,4.19
+2025-06-30,Jun,Mon,Salsa Dancing,Old Town,88.0,0.0,183,204,1329.25,3.96
+2025-07-01,Jul,Tue,Salsa Dancing,Old Town,82.0,0.19,174,223,1283.5,4.25
+2025-07-02,Jul,Wed,Salsa Dancing,Old Town,78.0,0.0,202,271,1607.5,4.15
+2025-07-03,Jul,Thu,Salsa Dancing,Old Town,88.0,0.0,238,312,1842.25,4.54
+2025-07-04,Jul,Fri,Salsa Dancing,Old Town,84.0,0.0,294,388,2290.25,4.3
+2025-07-05,Jul,Sat,Salsa Dancing,Old Town,90.0,0.0,286,398,2366.75,4.39
+2025-07-06,Jul,Sun,Salsa Dancing,Old Town,82.0,0.0,275,344,2016.5,4.04
+2025-07-07,Jul,Mon,Salsa Dancing,Old Town,74.0,0.0,181,250,1396.25,4.56
+2025-07-08,Jul,Tue,Salsa Dancing,Old Town,73.0,0.14,154,211,1228.0,4.37
+2025-07-09,Jul,Wed,Salsa Dancing,Old Town,91.0,0.0,217,267,1563.0,4.44
+2025-07-10,Jul,Thu,Salsa Dancing,Old Town,92.0,0.0,220,287,1709.75,4.01
+2025-07-11,Jul,Fri,Salsa Dancing,Old Town,81.0,0.0,266,359,2020.75,4.82
+2025-07-12,Jul,Sat,Salsa Dancing,Old Town,79.0,0.0,262,361,2143.75,4.26
+2025-07-13,Jul,Sun,Salsa Dancing,Old Town,91.0,0.0,357,469,2826.25,4.15
+2025-07-14,Jul,Mon,Salsa Dancing,Old Town,75.0,0.0,207,277,1683.5,4.34
+2025-07-15,Jul,Tue,Salsa Dancing,Old Town,77.0,0.0,192,232,1397.0,3.77
+2025-07-16,Jul,Wed,Salsa Dancing,Old Town,86.0,0.0,220,305,1745.75,4.58
+2025-07-17,Jul,Thu,Salsa Dancing,Old Town,80.0,0.0,209,270,1632.5,4.3
+2025-07-18,Jul,Fri,Salsa Dancing,Old Town,82.0,0.0,295,402,2320.75,4.46
+2025-07-19,Jul,Sat,Salsa Dancing,Old Town,81.0,0.0,325,418,2531.25,4.25
+2025-07-20,Jul,Sun,Salsa Dancing,Old Town,84.0,0.0,283,361,2139.5,4.18
+2025-07-21,Jul,Mon,Salsa Dancing,Old Town,90.0,0.0,235,301,1815.0,4.61
+2025-07-22,Jul,Tue,Salsa Dancing,Old Town,83.0,0.0,235,265,1602.75,4.09
+2025-07-23,Jul,Wed,Salsa Dancing,Old Town,86.0,0.49,95,115,747.0,4.1
+2025-07-24,Jul,Thu,Salsa Dancing,Old Town,70.0,0.0,188,231,1334.25,4.04
+2025-07-25,Jul,Fri,Salsa Dancing,Old Town,82.0,0.0,320,396,2421.75,4.43
+2025-07-26,Jul,Sat,Salsa Dancing,Old Town,77.0,0.0,309,423,2462.75,4.35
+2025-07-27,Jul,Sun,Salsa Dancing,Old Town,75.0,0.0,307,396,2317.5,4.05
+2025-07-28,Jul,Mon,Salsa Dancing,Old Town,77.0,0.0,202,256,1519.0,4.41
+2025-07-29,Jul,Tue,Salsa Dancing,Old Town,80.0,0.0,198,254,1555.5,4.42
+2025-07-30,Jul,Wed,Salsa Dancing,Old Town,87.0,0.32,134,187,1109.5,4.18
+2025-07-31,Jul,Thu,Salsa Dancing,Old Town,74.0,0.0,222,323,1864.75,4.35
+2025-08-01,Aug,Fri,Salsa Dancing,Old Town,82.0,0.0,296,383,2297.5,4.54
+2025-08-02,Aug,Sat,Salsa Dancing,Old Town,79.0,0.0,303,392,2184.25,4.3
+2025-08-03,Aug,Sun,Salsa Dancing,Old Town,79.0,0.0,301,381,2287.5,4.17
+2025-08-04,Aug,Mon,Salsa Dancing,Old Town,87.0,0.21,175,219,1311.25,4.44
+2025-08-05,Aug,Tue,Salsa Dancing,Old Town,84.0,0.0,224,309,1686.25,4.42
+2025-08-06,Aug,Wed,Salsa Dancing,Old Town,89.0,0.0,227,264,1630.0,4.09
+2025-08-07,Aug,Thu,Salsa Dancing,Old Town,80.0,0.0,201,281,1582.75,4.02
+2025-08-08,Aug,Fri,Salsa Dancing,Old Town,77.0,0.0,301,373,2266.0,4.4
+2025-08-09,Aug,Sat,Salsa Dancing,Old Town,79.0,0.0,315,417,2424.5,4.16
+2025-08-10,Aug,Sun,Salsa Dancing,Old Town,82.0,0.0,299,388,2234.0,4.48
+2025-08-11,Aug,Mon,Salsa Dancing,Old Town,81.0,0.0,202,297,1736.25,4.54
+2025-08-12,Aug,Tue,Salsa Dancing,Old Town,74.0,0.0,205,268,1540.25,4.18
+2025-08-13,Aug,Wed,Salsa Dancing,Old Town,81.0,0.0,217,277,1635.5,4.36
+2025-08-14,Aug,Thu,Salsa Dancing,Old Town,81.0,0.0,221,269,1687.75,4.09
+2025-08-15,Aug,Fri,Salsa Dancing,Old Town,95.0,0.0,294,411,2392.5,4.71
+2025-08-16,Aug,Sat,Salsa Dancing,Old Town,91.0,0.0,335,422,2506.25,4.31
+2025-08-17,Aug,Sun,Salsa Dancing,Old Town,74.0,0.42,180,234,1366.75,3.97
+2025-08-18,Aug,Mon,Salsa Dancing,Old Town,77.0,0.0,214,269,1614.0,4.53
+2025-08-19,Aug,Tue,Salsa Dancing,Old Town,70.0,0.0,192,255,1456.0,4.19
+2025-08-20,Aug,Wed,Salsa Dancing,Old Town,75.0,0.0,195,240,1460.5,4.18
+2025-08-21,Aug,Thu,Salsa Dancing,Old Town,80.0,0.0,218,251,1530.5,4.3
+2025-08-22,Aug,Fri,Salsa Dancing,Old Town,86.0,0.0,335,406,2430.25,4.13
+2025-08-23,Aug,Sat,Salsa Dancing,Old Town,74.0,0.0,312,405,2405.25,4.54
+2025-08-24,Aug,Sun,Salsa Dancing,Old Town,74.0,0.0,317,443,2502.75,4.19
+2025-08-25,Aug,Mon,Salsa Dancing,Old Town,65.0,0.0,205,283,1693.0,4.46
+2025-08-26,Aug,Tue,Salsa Dancing,Old Town,76.0,0.0,212,284,1675.5,4.41
+2025-08-27,Aug,Wed,Salsa Dancing,Old Town,71.0,0.0,194,265,1502.25,4.51
+2025-08-28,Aug,Thu,Salsa Dancing,Old Town,74.0,0.54,106,126,803.75,4.27
+2025-08-29,Aug,Fri,Salsa Dancing,Old Town,71.0,0.38,183,236,1428.25,4.15
+2025-08-30,Aug,Sat,Salsa Dancing,Old Town,76.0,0.0,313,352,2107.5,4.27
+2025-08-31,Aug,Sun,Salsa Dancing,Old Town,66.0,0.0,277,359,2118.75,4.36
+2025-09-01,Sep,Mon,Salsa Dancing,Old Town,67.0,0.0,198,266,1626.5,4.33
+2025-09-02,Sep,Tue,Salsa Dancing,Old Town,88.0,0.0,239,300,1967.25,4.12
+2025-09-03,Sep,Wed,Salsa Dancing,Old Town,67.0,0.0,202,246,1547.0,4.5
+2025-09-04,Sep,Thu,Salsa Dancing,Old Town,68.0,0.0,213,266,1597.25,4.34
+2025-09-05,Sep,Fri,Salsa Dancing,Old Town,86.0,0.0,352,492,2966.0,4.11
+2025-09-06,Sep,Sat,Salsa Dancing,Old Town,92.0,0.18,297,359,2221.25,4.4
+2025-09-07,Sep,Sun,Salsa Dancing,Old Town,67.0,0.0,318,414,2401.5,4.42
+2025-09-08,Sep,Mon,Salsa Dancing,Old Town,72.0,0.0,208,274,1614.25,4.4
+2025-09-09,Sep,Tue,Salsa Dancing,Old Town,75.0,0.0,228,273,1659.75,4.1
+2025-09-10,Sep,Wed,Salsa Dancing,Old Town,83.0,0.0,250,325,1871.75,4.63
+2025-09-11,Sep,Thu,Salsa Dancing,Old Town,67.0,0.31,167,207,1240.25,4.01
+2025-09-12,Sep,Fri,Salsa Dancing,Old Town,71.0,0.0,292,377,2355.25,4.57
+2025-09-13,Sep,Sat,Salsa Dancing,Old Town,77.0,0.32,219,275,1767.25,4.11
+2025-09-14,Sep,Sun,Salsa Dancing,Old Town,74.0,0.3,197,257,1515.5,4.14
+2025-09-15,Sep,Mon,Salsa Dancing,Old Town,69.0,0.0,215,274,1549.5,4.15
+2025-09-16,Sep,Tue,Salsa Dancing,Old Town,70.0,0.0,222,290,1631.0,4.48
+2025-09-17,Sep,Wed,Salsa Dancing,Old Town,62.0,0.0,181,218,1361.25,3.74
+2025-09-18,Sep,Thu,Salsa Dancing,Old Town,69.0,0.0,204,221,1400.5,4.61
+2025-09-19,Sep,Fri,Salsa Dancing,Old Town,68.0,0.0,307,399,2378.5,4.57
+2025-09-20,Sep,Sat,Salsa Dancing,Old Town,71.0,0.0,300,369,2245.25,4.34
+2025-09-21,Sep,Sun,Salsa Dancing,Old Town,66.0,0.13,254,302,1823.75,4.45
+2025-09-22,Sep,Mon,Salsa Dancing,Old Town,72.0,0.0,196,271,1561.25,4.24
+2025-09-23,Sep,Tue,Salsa Dancing,Old Town,75.0,0.0,194,253,1504.5,4.08
+2025-09-24,Sep,Wed,Salsa Dancing,Old Town,69.0,0.0,215,267,1594.5,4.08
+2025-09-25,Sep,Thu,Salsa Dancing,Old Town,70.0,0.05,190,243,1470.25,4.44
+2025-09-26,Sep,Fri,Salsa Dancing,Old Town,68.0,0.0,307,372,2251.75,4.47
+2025-09-27,Sep,Sat,Salsa Dancing,Old Town,67.0,0.0,311,416,2494.25,4.62
+2025-09-28,Sep,Sun,Salsa Dancing,Old Town,62.0,0.48,148,184,1059.25,4.37
+2025-09-29,Sep,Mon,Salsa Dancing,Old Town,68.0,0.0,218,274,1566.75,4.47
+2025-09-30,Sep,Tue,Salsa Dancing,Old Town,65.0,0.0,207,244,1434.75,4.38
+2025-10-01,Oct,Wed,Salsa Dancing,Old Town,78.0,0.0,208,248,1506.75,4.63
+2025-10-02,Oct,Thu,Salsa Dancing,Old Town,75.0,0.56,113,172,1029.5,4.19
+2025-10-03,Oct,Fri,Salsa Dancing,Old Town,67.0,0.0,322,403,2407.75,4.63
+2025-10-04,Oct,Sat,Salsa Dancing,Old Town,60.0,0.0,273,348,2038.0,4.54
+2025-10-05,Oct,Sun,Salsa Dancing,Old Town,57.0,0.0,276,350,2086.75,4.35
+2025-10-06,Oct,Mon,Salsa Dancing,Old Town,71.0,0.0,253,325,1933.0,4.32
+2025-10-07,Oct,Tue,Salsa Dancing,Old Town,65.0,0.0,210,248,1531.5,4.5
+2025-10-08,Oct,Wed,Salsa Dancing,Old Town,66.0,0.0,215,267,1585.5,4.45
+2025-10-09,Oct,Thu,Salsa Dancing,Old Town,52.0,0.0,164,203,1236.75,4.47
+2025-10-10,Oct,Fri,Salsa Dancing,Old Town,67.0,0.0,320,410,2412.5,4.74
+2025-10-11,Oct,Sat,Salsa Dancing,Old Town,64.0,0.28,202,248,1472.75,4.35
+2025-10-12,Oct,Sun,Salsa Dancing,Old Town,54.0,0.34,186,238,1400.25,3.81
+2025-10-13,Oct,Mon,Salsa Dancing,Old Town,58.0,0.0,190,222,1326.0,4.31
+2025-10-14,Oct,Tue,Salsa Dancing,Old Town,62.0,0.0,216,291,1708.0,4.44
+2025-10-15,Oct,Wed,Salsa Dancing,Old Town,60.0,0.0,203,235,1455.5,4.36
+2025-10-16,Oct,Thu,Salsa Dancing,Old Town,58.0,0.0,177,224,1408.75,4.15
+2025-10-17,Oct,Fri,Salsa Dancing,Old Town,58.0,0.0,274,338,2014.0,4.42
+2025-10-18,Oct,Sat,Salsa Dancing,Old Town,57.0,0.0,294,376,2179.25,4.3
+2025-10-19,Oct,Sun,Salsa Dancing,Old Town,59.0,0.12,269,362,2144.0,4.4
+2025-10-20,Oct,Mon,Salsa Dancing,Old Town,67.0,0.0,215,250,1548.0,4.4
+2025-10-21,Oct,Tue,Salsa Dancing,Old Town,42.0,0.0,165,229,1374.75,4.04
+2025-10-22,Oct,Wed,Salsa Dancing,Old Town,56.0,0.0,186,243,1467.5,4.36
+2025-10-23,Oct,Thu,Salsa Dancing,Old Town,58.0,0.0,218,298,1799.25,4.51
+2025-10-24,Oct,Fri,Salsa Dancing,Old Town,58.0,0.0,289,366,2220.25,4.51
+2025-10-25,Oct,Sat,Salsa Dancing,Old Town,53.0,0.0,261,322,1998.0,4.51
+2025-10-26,Oct,Sun,Salsa Dancing,Old Town,45.0,0.0,246,283,1675.25,4.23
+2025-10-27,Oct,Mon,Salsa Dancing,Old Town,57.0,0.19,126,146,898.0,4.74
+2025-10-28,Oct,Tue,Salsa Dancing,Old Town,65.0,0.0,223,300,1830.25,4.35
+2025-10-29,Oct,Wed,Salsa Dancing,Old Town,45.0,0.65,82,114,633.75,4.24
+2025-10-30,Oct,Thu,Salsa Dancing,Old Town,59.0,0.2,154,197,1223.75,4.34
+2025-10-31,Oct,Fri,Salsa Dancing,Old Town,51.0,0.35,145,185,1072.25,4.51
+2025-11-01,Nov,Sat,Salsa Dancing,Old Town,53.0,0.0,277,368,2290.0,4.3
+2025-11-02,Nov,Sun,Salsa Dancing,Old Town,46.0,0.0,261,369,2165.75,4.65
+2025-11-03,Nov,Mon,Salsa Dancing,Old Town,50.0,0.36,118,140,899.0,4.11
+2025-11-04,Nov,Tue,Salsa Dancing,Old Town,59.0,0.0,219,273,1712.25,4.49
+2025-11-05,Nov,Wed,Salsa Dancing,Old Town,55.0,0.0,179,221,1342.0,4.28
+2025-11-06,Nov,Thu,Salsa Dancing,Old Town,61.0,0.0,225,304,1873.25,4.5
+2025-11-07,Nov,Fri,Salsa Dancing,Old Town,58.0,0.0,285,330,2041.25,4.53
+2025-11-08,Nov,Sat,Salsa Dancing,Old Town,53.0,0.13,203,255,1487.25,4.64
+2025-11-09,Nov,Sun,Salsa Dancing,Old Town,60.0,0.0,296,385,2306.0,4.58
+2025-11-10,Nov,Mon,Salsa Dancing,Old Town,52.0,0.61,81,107,647.5,4.62
+2025-11-11,Nov,Tue,Salsa Dancing,Old Town,54.0,0.6,92,124,716.0,4.38
+2025-11-12,Nov,Wed,Salsa Dancing,Old Town,47.0,0.0,170,195,1195.5,4.83
+2025-11-13,Nov,Thu,Salsa Dancing,Old Town,49.0,0.0,192,246,1440.0,4.75
+2025-11-14,Nov,Fri,Salsa Dancing,Old Town,44.0,0.0,273,365,2210.5,4.22
+2025-11-15,Nov,Sat,Salsa Dancing,Old Town,53.0,0.0,257,328,1951.25,4.26
+2025-11-16,Nov,Sun,Salsa Dancing,Old Town,40.0,0.0,235,291,1875.5,4.36
+2025-11-17,Nov,Mon,Salsa Dancing,Old Town,51.0,0.26,134,184,1081.5,4.03
+2025-11-18,Nov,Tue,Salsa Dancing,Old Town,45.0,0.46,95,119,747.75,3.98
+2025-11-19,Nov,Wed,Salsa Dancing,Old Town,53.0,0.12,191,255,1470.25,4.35
+2025-11-20,Nov,Thu,Salsa Dancing,Old Town,50.0,0.78,71,91,536.0,4.58
+2025-11-21,Nov,Fri,Salsa Dancing,Old Town,56.0,0.0,271,347,2002.25,4.41
+2025-11-22,Nov,Sat,Salsa Dancing,Old Town,49.0,0.42,172,216,1369.75,4.42
+2025-11-23,Nov,Sun,Salsa Dancing,Old Town,35.0,0.0,221,286,1656.25,4.43
+2025-11-24,Nov,Mon,Salsa Dancing,Old Town,44.0,0.0,164,237,1387.25,4.41
+2025-11-25,Nov,Tue,Salsa Dancing,Old Town,37.0,0.0,153,193,1092.25,4.3
+2025-11-26,Nov,Wed,Salsa Dancing,Old Town,40.0,0.0,163,218,1297.25,4.35
+2025-11-27,Nov,Thu,Salsa Dancing,Old Town,52.0,0.0,199,220,1296.0,4.59
+2025-11-28,Nov,Fri,Salsa Dancing,Old Town,47.0,0.0,245,304,1816.75,4.2
+2025-11-29,Nov,Sat,Salsa Dancing,Old Town,38.0,0.0,221,283,1665.5,4.56
+2025-11-30,Nov,Sun,Salsa Dancing,Old Town,36.0,0.0,238,317,1775.5,4.41
+2025-12-01,Dec,Mon,Salsa Dancing,Old Town,42.0,0.0,196,248,1525.25,4.17
+2025-12-02,Dec,Tue,Salsa Dancing,Old Town,34.0,0.0,180,230,1398.0,4.34
+2025-12-03,Dec,Wed,Salsa Dancing,Old Town,37.0,0.56,87,121,680.0,4.47
+2025-12-04,Dec,Thu,Salsa Dancing,Old Town,43.0,0.0,207,250,1605.25,4.47
+2025-12-05,Dec,Fri,Salsa Dancing,Old Town,48.0,0.09,299,395,2332.0,4.66
+2025-12-06,Dec,Sat,Salsa Dancing,Old Town,44.0,0.0,320,393,2421.25,4.65
+2025-12-07,Dec,Sun,Salsa Dancing,Old Town,26.0,0.0,226,265,1677.5,4.44
+2025-12-08,Dec,Mon,Salsa Dancing,Old Town,42.0,0.0,207,248,1478.0,4.23
+2025-12-09,Dec,Tue,Salsa Dancing,Old Town,40.0,0.01,212,264,1593.25,4.11
+2025-12-10,Dec,Wed,Salsa Dancing,Old Town,42.0,0.17,139,185,1112.75,4.62
+2025-12-11,Dec,Thu,Salsa Dancing,Old Town,49.0,0.0,251,312,2004.5,4.32
+2025-12-12,Dec,Fri,Salsa Dancing,Old Town,27.0,0.59,104,128,753.75,4.52
+2025-12-13,Dec,Sat,Salsa Dancing,Old Town,35.0,0.18,212,276,1678.75,4.53
+2025-12-14,Dec,Sun,Salsa Dancing,Old Town,42.0,0.37,154,173,1030.75,4.43
+2025-12-15,Dec,Mon,Salsa Dancing,Old Town,29.0,0.16,119,159,948.25,4.33
+2025-12-16,Dec,Tue,Salsa Dancing,Old Town,47.0,0.0,221,286,1725.25,4.36
+2025-12-17,Dec,Wed,Salsa Dancing,Old Town,40.0,0.0,200,247,1493.75,4.38
+2025-12-18,Dec,Thu,Salsa Dancing,Old Town,43.0,0.09,156,179,1108.75,4.55
+2025-12-19,Dec,Fri,Salsa Dancing,Old Town,34.0,0.28,150,173,1113.5,4.42
+2025-12-20,Dec,Sat,Salsa Dancing,Old Town,42.0,0.24,203,237,1472.25,4.34
+2025-12-21,Dec,Sun,Salsa Dancing,Old Town,43.0,1.08,73,114,653.25,4.28
+2025-12-22,Dec,Mon,Salsa Dancing,Old Town,38.0,0.04,150,181,1060.25,4.43
+2025-12-23,Dec,Tue,Salsa Dancing,Old Town,38.0,0.0,205,272,1621.75,4.47
+2025-12-24,Dec,Wed,Salsa Dancing,Old Town,38.0,0.51,81,107,661.0,4.01
+2025-12-25,Dec,Thu,Salsa Dancing,Old Town,31.0,0.25,88,97,600.5,4.43
+2025-12-26,Dec,Fri,Salsa Dancing,Old Town,35.0,0.93,77,86,581.0,4.39
+2025-12-27,Dec,Sat,Salsa Dancing,Old Town,35.0,0.17,176,229,1323.0,4.45
+2025-12-28,Dec,Sun,Salsa Dancing,Old Town,38.0,0.06,189,245,1502.5,4.59
+2025-12-29,Dec,Mon,Salsa Dancing,Old Town,42.0,0.75,59,67,420.0,4.3
+2025-12-30,Dec,Tue,Salsa Dancing,Old Town,29.0,0.0,140,194,1116.25,4.14
+2025-12-31,Dec,Wed,Salsa Dancing,Old Town,34.0,0.2,139,158,1020.75,4.3
+2025-01-01,Jan,Wed,Nacho Average Truck,Riverside,37.0,0.0,93,68,747.0,3.62
+2025-01-02,Jan,Thu,Nacho Average Truck,Riverside,29.0,0.0,81,77,667.25,3.47
+2025-01-03,Jan,Fri,Nacho Average Truck,Riverside,39.0,0.0,127,103,984.75,3.81
+2025-01-04,Jan,Sat,Nacho Average Truck,Riverside,40.0,0.0,196,173,1614.75,3.66
+2025-01-05,Jan,Sun,Nacho Average Truck,Riverside,23.0,0.0,132,106,1134.0,3.71
+2025-01-06,Jan,Mon,Nacho Average Truck,Riverside,27.0,0.22,64,53,520.25,3.55
+2025-01-07,Jan,Tue,Nacho Average Truck,Riverside,35.0,0.0,115,96,888.75,3.63
+2025-01-08,Jan,Wed,Nacho Average Truck,Riverside,33.0,0.0,96,79,783.0,3.62
+2025-01-09,Jan,Thu,Nacho Average Truck,Riverside,34.0,0.0,91,78,742.5,3.51
+2025-01-10,Jan,Fri,Nacho Average Truck,Riverside,29.0,0.81,32,32,238.25,3.53
+2025-01-11,Jan,Sat,Nacho Average Truck,Riverside,39.0,0.0,178,169,1619.25,3.7
+2025-01-12,Jan,Sun,Nacho Average Truck,Riverside,39.0,0.0,192,161,1488.0,3.8
+2025-01-13,Jan,Mon,Nacho Average Truck,Riverside,35.0,1.01,30,32,279.0,3.36
+2025-01-14,Jan,Tue,Nacho Average Truck,Riverside,41.0,0.0,97,68,721.25,3.72
+2025-01-15,Jan,Wed,Nacho Average Truck,Riverside,37.0,0.0,106,87,905.75,3.3
+2025-01-16,Jan,Thu,Nacho Average Truck,Riverside,29.0,0.74,31,33,282.25,3.31
+2025-01-17,Jan,Fri,Nacho Average Truck,Riverside,36.0,0.24,73,55,584.0,3.55
+2025-01-18,Jan,Sat,Nacho Average Truck,Riverside,28.0,0.0,135,107,1094.25,3.5
+2025-01-19,Jan,Sun,Nacho Average Truck,Riverside,39.0,0.03,201,146,1511.5,3.72
+2025-01-20,Jan,Mon,Nacho Average Truck,Riverside,34.0,0.23,71,48,571.0,3.59
+2025-01-21,Jan,Tue,Nacho Average Truck,Riverside,33.0,0.55,45,31,372.75,3.26
+2025-01-22,Jan,Wed,Nacho Average Truck,Riverside,30.0,0.01,83,80,772.0,3.47
+2025-01-23,Jan,Thu,Nacho Average Truck,Riverside,41.0,0.0,119,84,999.5,3.69
+2025-01-24,Jan,Fri,Nacho Average Truck,Riverside,33.0,0.0,104,102,968.25,3.51
+2025-01-25,Jan,Sat,Nacho Average Truck,Riverside,32.0,0.06,140,120,1101.25,3.69
+2025-01-26,Jan,Sun,Nacho Average Truck,Riverside,32.0,0.0,179,161,1582.75,3.47
+2025-01-27,Jan,Mon,Nacho Average Truck,Riverside,37.0,0.0,94,88,842.25,3.42
+2025-01-28,Jan,Tue,Nacho Average Truck,Riverside,36.0,0.67,34,20,193.5,3.47
+2025-01-29,Jan,Wed,Nacho Average Truck,Riverside,37.0,0.0,88,62,734.75,3.62
+2025-01-30,Jan,Thu,Nacho Average Truck,Riverside,37.0,1.75,6,3,40.75,3.37
+2025-01-31,Jan,Fri,Nacho Average Truck,Riverside,47.0,0.0,132,107,1023.5,3.86
+2025-02-01,Feb,Sat,Nacho Average Truck,Riverside,32.0,0.0,151,118,1228.25,3.41
+2025-02-02,Feb,Sun,Nacho Average Truck,Riverside,32.0,0.0,154,131,1271.25,3.65
+2025-02-03,Feb,Mon,Nacho Average Truck,Riverside,30.0,0.02,92,86,782.75,3.65
+2025-02-04,Feb,Tue,Nacho Average Truck,Riverside,39.0,0.0,106,94,982.25,3.7
+2025-02-05,Feb,Wed,Nacho Average Truck,Riverside,42.0,1.17,23,22,227.0,3.47
+2025-02-06,Feb,Thu,Nacho Average Truck,Riverside,34.0,0.24,77,75,625.0,3.5
+2025-02-07,Feb,Fri,Nacho Average Truck,Riverside,30.0,0.7,44,33,340.5,3.89
+2025-02-08,Feb,Sat,Nacho Average Truck,Riverside,30.0,0.0,138,109,1151.25,3.56
+2025-02-09,Feb,Sun,Nacho Average Truck,Riverside,39.0,0.26,127,111,1127.5,3.62
+2025-02-10,Feb,Mon,Nacho Average Truck,Riverside,40.0,0.0,110,83,899.75,3.69
+2025-02-11,Feb,Tue,Nacho Average Truck,Riverside,39.0,0.0,96,84,880.0,3.64
+2025-02-12,Feb,Wed,Nacho Average Truck,Riverside,32.0,0.21,78,73,734.75,3.4
+2025-02-13,Feb,Thu,Nacho Average Truck,Riverside,38.0,0.87,40,21,338.25,3.41
+2025-02-14,Feb,Fri,Nacho Average Truck,Riverside,37.0,0.35,51,38,370.5,3.23
+2025-02-15,Feb,Sat,Nacho Average Truck,Riverside,38.0,0.0,163,138,1380.5,3.33
+2025-02-16,Feb,Sun,Nacho Average Truck,Riverside,42.0,0.0,199,178,1556.0,3.45
+2025-02-17,Feb,Mon,Nacho Average Truck,Riverside,38.0,0.12,90,83,818.75,3.54
+2025-02-18,Feb,Tue,Nacho Average Truck,Riverside,41.0,0.0,116,92,807.5,3.75
+2025-02-19,Feb,Wed,Nacho Average Truck,Riverside,38.0,0.0,105,91,991.25,3.32
+2025-02-20,Feb,Thu,Nacho Average Truck,Riverside,39.0,0.0,94,86,797.0,3.48
+2025-02-21,Feb,Fri,Nacho Average Truck,Riverside,42.0,0.0,99,100,871.5,3.77
+2025-02-22,Feb,Sat,Nacho Average Truck,Riverside,29.0,0.0,159,149,1387.0,3.65
+2025-02-23,Feb,Sun,Nacho Average Truck,Riverside,36.0,0.0,193,156,1573.5,3.67
+2025-02-24,Feb,Mon,Nacho Average Truck,Riverside,36.0,0.0,107,90,922.5,3.54
+2025-02-25,Feb,Tue,Nacho Average Truck,Riverside,35.0,0.84,30,30,256.25,3.31
+2025-02-26,Feb,Wed,Nacho Average Truck,Riverside,37.0,0.14,94,78,722.25,3.68
+2025-02-27,Feb,Thu,Nacho Average Truck,Riverside,48.0,1.04,25,17,184.5,3.16
+2025-02-28,Feb,Fri,Nacho Average Truck,Riverside,34.0,0.0,87,65,681.25,3.89
+2025-03-01,Mar,Sat,Nacho Average Truck,Riverside,46.0,0.0,221,172,1827.0,3.59
+2025-03-02,Mar,Sun,Nacho Average Truck,Riverside,30.0,0.0,118,97,973.5,3.67
+2025-03-03,Mar,Mon,Nacho Average Truck,Riverside,38.0,0.0,112,96,864.5,3.83
+2025-03-04,Mar,Tue,Nacho Average Truck,Riverside,42.0,0.06,106,97,889.5,4.05
+2025-03-05,Mar,Wed,Nacho Average Truck,Riverside,44.0,0.0,122,95,1024.25,3.36
+2025-03-06,Mar,Thu,Nacho Average Truck,Riverside,45.0,0.5,54,55,486.0,3.37
+2025-03-07,Mar,Fri,Nacho Average Truck,Riverside,46.0,0.0,124,90,917.0,3.69
+2025-03-08,Mar,Sat,Nacho Average Truck,Riverside,40.0,0.0,182,122,1272.5,3.98
+2025-03-09,Mar,Sun,Nacho Average Truck,Riverside,39.0,0.0,187,156,1557.0,3.54
+2025-03-10,Mar,Mon,Nacho Average Truck,Riverside,48.0,0.0,105,88,885.75,3.59
+2025-03-11,Mar,Tue,Nacho Average Truck,Riverside,42.0,0.94,28,23,254.5,3.26
+2025-03-12,Mar,Wed,Nacho Average Truck,Riverside,35.0,0.0,89,78,710.5,3.42
+2025-03-13,Mar,Thu,Nacho Average Truck,Riverside,37.0,0.4,78,85,646.0,3.34
+2025-03-14,Mar,Fri,Nacho Average Truck,Riverside,38.0,0.0,113,108,993.0,3.69
+2025-03-15,Mar,Sat,Nacho Average Truck,Riverside,47.0,0.0,185,148,1504.75,3.77
+2025-03-16,Mar,Sun,Nacho Average Truck,Riverside,45.0,0.03,178,148,1442.25,3.47
+2025-03-17,Mar,Mon,Nacho Average Truck,Riverside,49.0,0.5,65,49,529.75,3.22
+2025-03-18,Mar,Tue,Nacho Average Truck,Riverside,43.0,0.04,87,74,777.5,3.54
+2025-03-19,Mar,Wed,Nacho Average Truck,Riverside,46.0,0.0,128,113,1088.5,3.68
+2025-03-20,Mar,Thu,Nacho Average Truck,Riverside,50.0,0.0,119,113,1046.0,3.43
+2025-03-21,Mar,Fri,Nacho Average Truck,Riverside,44.0,0.0,121,93,883.25,3.39
+2025-03-22,Mar,Sat,Nacho Average Truck,Riverside,49.0,0.0,200,159,1549.25,3.5
+2025-03-23,Mar,Sun,Nacho Average Truck,Riverside,43.0,0.0,212,205,1778.5,3.39
+2025-03-24,Mar,Mon,Nacho Average Truck,Riverside,45.0,0.07,89,64,688.5,3.66
+2025-03-25,Mar,Tue,Nacho Average Truck,Riverside,45.0,0.0,115,99,958.5,3.83
+2025-03-26,Mar,Wed,Nacho Average Truck,Riverside,41.0,0.82,36,27,336.25,3.44
+2025-03-27,Mar,Thu,Nacho Average Truck,Riverside,51.0,0.0,111,82,907.5,4.09
+2025-03-28,Mar,Fri,Nacho Average Truck,Riverside,46.0,0.0,129,114,1042.0,3.44
+2025-03-29,Mar,Sat,Nacho Average Truck,Riverside,49.0,0.0,194,165,1743.5,3.74
+2025-03-30,Mar,Sun,Nacho Average Truck,Riverside,52.0,0.0,207,159,1749.25,3.63
+2025-03-31,Mar,Mon,Nacho Average Truck,Riverside,53.0,0.4,70,59,553.0,3.29
+2025-04-01,Apr,Tue,Nacho Average Truck,Riverside,54.0,0.0,138,123,1122.75,3.78
+2025-04-02,Apr,Wed,Nacho Average Truck,Riverside,50.0,0.0,111,92,851.75,3.44
+2025-04-03,Apr,Thu,Nacho Average Truck,Riverside,49.0,0.0,127,96,1082.25,3.38
+2025-04-04,Apr,Fri,Nacho Average Truck,Riverside,51.0,0.58,73,57,600.0,3.35
+2025-04-05,Apr,Sat,Nacho Average Truck,Riverside,42.0,0.01,165,136,1377.0,3.49
+2025-04-06,Apr,Sun,Nacho Average Truck,Riverside,44.0,0.41,106,89,844.0,3.06
+2025-04-07,Apr,Mon,Nacho Average Truck,Riverside,45.0,0.34,57,46,464.25,3.66
+2025-04-08,Apr,Tue,Nacho Average Truck,Riverside,47.0,0.0,120,95,1122.5,3.8
+2025-04-09,Apr,Wed,Nacho Average Truck,Riverside,56.0,0.0,134,119,1237.0,3.93
+2025-04-10,Apr,Thu,Nacho Average Truck,Riverside,48.0,0.0,94,71,735.25,3.67
+2025-04-11,Apr,Fri,Nacho Average Truck,Riverside,52.0,0.0,126,117,1093.5,3.93
+2025-04-12,Apr,Sat,Nacho Average Truck,Riverside,63.0,0.0,226,181,1756.75,3.58
+2025-04-13,Apr,Sun,Nacho Average Truck,Riverside,53.0,0.06,194,164,1644.25,3.65
+2025-04-14,Apr,Mon,Nacho Average Truck,Riverside,60.0,0.0,140,124,1199.25,3.3
+2025-04-15,Apr,Tue,Nacho Average Truck,Riverside,50.0,0.0,130,114,937.75,3.53
+2025-04-16,Apr,Wed,Nacho Average Truck,Riverside,55.0,0.04,119,102,1024.5,3.94
+2025-04-17,Apr,Thu,Nacho Average Truck,Riverside,51.0,0.0,147,137,1290.75,3.5
+2025-04-18,Apr,Fri,Nacho Average Truck,Riverside,55.0,0.0,122,110,1026.5,3.67
+2025-04-19,Apr,Sat,Nacho Average Truck,Riverside,63.0,0.18,188,162,1570.5,3.57
+2025-04-20,Apr,Sun,Nacho Average Truck,Riverside,48.0,0.0,198,165,1609.75,3.69
+2025-04-21,Apr,Mon,Nacho Average Truck,Riverside,61.0,0.0,156,162,1388.25,3.34
+2025-04-22,Apr,Tue,Nacho Average Truck,Riverside,60.0,0.0,131,126,1113.5,3.68
+2025-04-23,Apr,Wed,Nacho Average Truck,Riverside,56.0,0.0,123,96,984.5,3.45
+2025-04-24,Apr,Thu,Nacho Average Truck,Riverside,51.0,0.0,134,113,1193.5,3.51
+2025-04-25,Apr,Fri,Nacho Average Truck,Riverside,60.0,0.0,150,125,1099.5,3.59
+2025-04-26,Apr,Sat,Nacho Average Truck,Riverside,57.0,0.0,247,202,1942.25,3.5
+2025-04-27,Apr,Sun,Nacho Average Truck,Riverside,62.0,0.0,233,199,1894.25,3.23
+2025-04-28,Apr,Mon,Nacho Average Truck,Riverside,61.0,0.0,131,113,1090.5,3.97
+2025-04-29,Apr,Tue,Nacho Average Truck,Riverside,71.0,0.0,147,113,1285.75,3.4
+2025-04-30,Apr,Wed,Nacho Average Truck,Riverside,61.0,0.0,160,141,1517.5,3.49
+2025-05-01,May,Thu,Nacho Average Truck,Riverside,56.0,0.0,135,111,1041.5,3.62
+2025-05-02,May,Fri,Nacho Average Truck,Riverside,64.0,0.0,144,128,1072.25,3.54
+2025-05-03,May,Sat,Nacho Average Truck,Riverside,65.0,0.0,255,219,2058.75,3.88
+2025-05-04,May,Sun,Nacho Average Truck,Riverside,72.0,0.0,293,241,2364.75,3.65
+2025-05-05,May,Mon,Nacho Average Truck,Riverside,69.0,0.0,167,137,1319.25,3.59
+2025-05-06,May,Tue,Nacho Average Truck,Riverside,67.0,0.0,165,132,1321.5,3.52
+2025-05-07,May,Wed,Nacho Average Truck,Riverside,74.0,0.0,171,139,1389.5,3.28
+2025-05-08,May,Thu,Nacho Average Truck,Riverside,58.0,0.0,137,121,1138.0,3.66
+2025-05-09,May,Fri,Nacho Average Truck,Riverside,62.0,0.0,154,125,1266.75,3.59
+2025-05-10,May,Sat,Nacho Average Truck,Riverside,61.0,0.0,253,192,2002.75,4.2
+2025-05-11,May,Sun,Nacho Average Truck,Riverside,64.0,0.38,151,135,1247.75,3.16
+2025-05-12,May,Mon,Nacho Average Truck,Riverside,59.0,0.31,106,96,936.25,3.27
+2025-05-13,May,Tue,Nacho Average Truck,Riverside,71.0,0.0,180,153,1451.5,3.42
+2025-05-14,May,Wed,Nacho Average Truck,Riverside,66.0,0.06,139,135,1220.0,3.49
+2025-05-15,May,Thu,Nacho Average Truck,Riverside,59.0,0.0,120,103,1083.25,3.56
+2025-05-16,May,Fri,Nacho Average Truck,Riverside,62.0,0.0,137,95,1070.5,4.1
+2025-05-17,May,Sat,Nacho Average Truck,Riverside,71.0,1.22,59,62,545.5,3.45
+2025-05-18,May,Sun,Nacho Average Truck,Riverside,74.0,0.0,278,246,2344.0,3.73
+2025-05-19,May,Mon,Nacho Average Truck,Riverside,81.0,0.0,201,164,1636.75,3.61
+2025-05-20,May,Tue,Nacho Average Truck,Riverside,87.0,0.06,170,126,1339.0,3.43
+2025-05-21,May,Wed,Nacho Average Truck,Riverside,73.0,0.0,162,146,1353.0,3.78
+2025-05-22,May,Thu,Nacho Average Truck,Riverside,65.0,0.0,140,108,1130.25,3.68
+2025-05-23,May,Fri,Nacho Average Truck,Riverside,58.0,0.0,127,101,999.75,3.44
+2025-05-24,May,Sat,Nacho Average Truck,Riverside,73.0,0.04,255,248,2332.75,3.62
+2025-05-25,May,Sun,Nacho Average Truck,Riverside,67.0,0.0,281,232,2280.5,3.85
+2025-05-26,May,Mon,Nacho Average Truck,Riverside,69.0,0.08,154,149,1429.0,3.58
+2025-05-27,May,Tue,Nacho Average Truck,Riverside,69.0,0.0,166,152,1362.25,3.64
+2025-05-28,May,Wed,Nacho Average Truck,Riverside,72.0,0.0,128,105,1033.75,3.67
+2025-05-29,May,Thu,Nacho Average Truck,Riverside,79.0,0.0,162,128,1339.75,3.7
+2025-05-30,May,Fri,Nacho Average Truck,Riverside,74.0,0.0,145,124,1224.5,3.73
+2025-05-31,May,Sat,Nacho Average Truck,Riverside,73.0,0.0,267,223,2311.5,3.71
+2025-06-01,Jun,Sun,Nacho Average Truck,Riverside,68.0,0.0,249,214,2022.5,3.8
+2025-06-02,Jun,Mon,Nacho Average Truck,Riverside,64.0,0.0,155,148,1395.75,3.48
+2025-06-03,Jun,Tue,Nacho Average Truck,Riverside,72.0,0.0,151,131,1210.5,3.78
+2025-06-04,Jun,Wed,Nacho Average Truck,Riverside,74.0,0.0,166,155,1548.0,3.51
+2025-06-05,Jun,Thu,Nacho Average Truck,Riverside,86.0,0.0,178,154,1516.5,3.55
+2025-06-06,Jun,Fri,Nacho Average Truck,Riverside,76.0,0.0,156,134,1278.75,3.51
+2025-06-07,Jun,Sat,Nacho Average Truck,Riverside,82.0,0.0,319,275,2815.5,3.32
+2025-06-08,Jun,Sun,Nacho Average Truck,Riverside,73.0,1.99,17,9,121.25,3.66
+2025-06-09,Jun,Mon,Nacho Average Truck,Riverside,69.0,0.0,176,167,1454.25,3.34
+2025-06-10,Jun,Tue,Nacho Average Truck,Riverside,71.0,0.0,140,135,1200.25,3.74
+2025-06-11,Jun,Wed,Nacho Average Truck,Riverside,72.0,0.0,174,164,1502.25,3.6
+2025-06-12,Jun,Thu,Nacho Average Truck,Riverside,90.0,0.0,191,181,1672.5,3.58
+2025-06-13,Jun,Fri,Nacho Average Truck,Riverside,72.0,0.0,149,127,1353.25,3.73
+2025-06-14,Jun,Sat,Nacho Average Truck,Riverside,83.0,0.0,308,270,2641.0,3.21
+2025-06-15,Jun,Sun,Nacho Average Truck,Riverside,72.0,0.07,227,204,1683.0,3.96
+2025-06-16,Jun,Mon,Nacho Average Truck,Riverside,84.0,0.0,182,149,1378.25,3.58
+2025-06-17,Jun,Tue,Nacho Average Truck,Riverside,80.0,0.0,178,153,1521.75,3.55
+2025-06-18,Jun,Wed,Nacho Average Truck,Riverside,77.0,0.06,170,140,1389.0,3.25
+2025-06-19,Jun,Thu,Nacho Average Truck,Riverside,78.0,0.0,161,132,1226.75,3.97
+2025-06-20,Jun,Fri,Nacho Average Truck,Riverside,75.0,0.0,166,157,1409.75,3.63
+2025-06-21,Jun,Sat,Nacho Average Truck,Riverside,82.0,0.0,290,263,2579.0,3.64
+2025-06-22,Jun,Sun,Nacho Average Truck,Riverside,76.0,0.0,291,247,2296.25,3.43
+2025-06-23,Jun,Mon,Nacho Average Truck,Riverside,72.0,0.0,147,131,1178.75,3.69
+2025-06-24,Jun,Tue,Nacho Average Truck,Riverside,72.0,0.0,176,146,1425.0,3.48
+2025-06-25,Jun,Wed,Nacho Average Truck,Riverside,81.0,0.13,141,137,1200.5,3.49
+2025-06-26,Jun,Thu,Nacho Average Truck,Riverside,89.0,0.0,194,185,1642.5,3.63
+2025-06-27,Jun,Fri,Nacho Average Truck,Riverside,81.0,0.0,183,149,1430.0,3.5
+2025-06-28,Jun,Sat,Nacho Average Truck,Riverside,80.0,0.0,331,288,2950.5,3.55
+2025-06-29,Jun,Sun,Nacho Average Truck,Riverside,82.0,0.0,282,236,2425.5,3.82
+2025-06-30,Jun,Mon,Nacho Average Truck,Riverside,88.0,0.0,185,172,1613.0,3.56
+2025-07-01,Jul,Tue,Nacho Average Truck,Riverside,82.0,0.19,157,141,1366.5,3.61
+2025-07-02,Jul,Wed,Nacho Average Truck,Riverside,78.0,0.0,149,130,1233.5,3.89
+2025-07-03,Jul,Thu,Nacho Average Truck,Riverside,88.0,0.0,194,176,1624.5,3.63
+2025-07-04,Jul,Fri,Nacho Average Truck,Riverside,84.0,0.0,183,185,1743.0,3.69
+2025-07-05,Jul,Sat,Nacho Average Truck,Riverside,90.0,0.0,321,271,2564.25,3.91
+2025-07-06,Jul,Sun,Nacho Average Truck,Riverside,82.0,0.0,347,294,2859.5,3.73
+2025-07-07,Jul,Mon,Nacho Average Truck,Riverside,74.0,0.0,140,122,1218.5,3.83
+2025-07-08,Jul,Tue,Nacho Average Truck,Riverside,73.0,0.14,122,80,842.75,3.65
+2025-07-09,Jul,Wed,Nacho Average Truck,Riverside,91.0,0.0,195,172,1715.25,3.88
+2025-07-10,Jul,Thu,Nacho Average Truck,Riverside,92.0,0.0,186,162,1438.0,3.51
+2025-07-11,Jul,Fri,Nacho Average Truck,Riverside,81.0,0.0,166,139,1233.0,3.61
+2025-07-12,Jul,Sat,Nacho Average Truck,Riverside,79.0,0.0,299,239,2215.25,3.4
+2025-07-13,Jul,Sun,Nacho Average Truck,Riverside,91.0,0.0,323,286,2738.5,3.4
+2025-07-14,Jul,Mon,Nacho Average Truck,Riverside,75.0,0.0,187,169,1685.0,3.69
+2025-07-15,Jul,Tue,Nacho Average Truck,Riverside,77.0,0.0,181,165,1538.5,3.63
+2025-07-16,Jul,Wed,Nacho Average Truck,Riverside,86.0,0.0,189,190,1694.75,3.66
+2025-07-17,Jul,Thu,Nacho Average Truck,Riverside,80.0,0.0,172,156,1477.25,3.65
+2025-07-18,Jul,Fri,Nacho Average Truck,Riverside,82.0,0.0,189,187,1826.5,3.52
+2025-07-19,Jul,Sat,Nacho Average Truck,Riverside,81.0,0.0,304,256,2427.25,3.28
+2025-07-20,Jul,Sun,Nacho Average Truck,Riverside,84.0,0.0,321,261,2615.25,3.8
+2025-07-21,Jul,Mon,Nacho Average Truck,Riverside,90.0,0.0,181,164,1449.5,3.49
+2025-07-22,Jul,Tue,Nacho Average Truck,Riverside,83.0,0.0,178,153,1412.25,3.42
+2025-07-23,Jul,Wed,Nacho Average Truck,Riverside,86.0,0.49,101,99,945.5,3.43
+2025-07-24,Jul,Thu,Nacho Average Truck,Riverside,70.0,0.0,163,160,1378.0,3.68
+2025-07-25,Jul,Fri,Nacho Average Truck,Riverside,82.0,0.0,182,153,1477.25,3.39
+2025-07-26,Jul,Sat,Nacho Average Truck,Riverside,77.0,0.0,300,267,2497.75,3.87
+2025-07-27,Jul,Sun,Nacho Average Truck,Riverside,75.0,0.0,303,253,2446.5,3.57
+2025-07-28,Jul,Mon,Nacho Average Truck,Riverside,77.0,0.0,177,167,1603.0,3.56
+2025-07-29,Jul,Tue,Nacho Average Truck,Riverside,80.0,0.0,186,168,1660.25,3.35
+2025-07-30,Jul,Wed,Nacho Average Truck,Riverside,87.0,0.32,122,95,975.5,3.38
+2025-07-31,Jul,Thu,Nacho Average Truck,Riverside,74.0,0.0,166,157,1305.0,3.45
+2025-08-01,Aug,Fri,Nacho Average Truck,Riverside,82.0,0.0,175,152,1343.25,3.52
+2025-08-02,Aug,Sat,Nacho Average Truck,Riverside,79.0,0.0,274,239,2273.25,3.39
+2025-08-03,Aug,Sun,Nacho Average Truck,Riverside,79.0,0.0,316,295,2713.25,3.51
+2025-08-04,Aug,Mon,Nacho Average Truck,Riverside,87.0,0.21,152,137,1327.75,3.64
+2025-08-05,Aug,Tue,Nacho Average Truck,Riverside,84.0,0.0,154,126,1401.5,3.37
+2025-08-06,Aug,Wed,Nacho Average Truck,Riverside,89.0,0.0,188,153,1545.25,3.9
+2025-08-07,Aug,Thu,Nacho Average Truck,Riverside,80.0,0.0,167,168,1545.75,3.46
+2025-08-08,Aug,Fri,Nacho Average Truck,Riverside,77.0,0.0,178,170,1533.5,3.71
+2025-08-09,Aug,Sat,Nacho Average Truck,Riverside,79.0,0.0,311,274,2447.25,3.83
+2025-08-10,Aug,Sun,Nacho Average Truck,Riverside,82.0,0.0,335,290,2882.25,3.57
+2025-08-11,Aug,Mon,Nacho Average Truck,Riverside,81.0,0.0,193,168,1633.0,3.67
+2025-08-12,Aug,Tue,Nacho Average Truck,Riverside,74.0,0.0,173,180,1620.0,3.77
+2025-08-13,Aug,Wed,Nacho Average Truck,Riverside,81.0,0.0,163,142,1319.25,3.71
+2025-08-14,Aug,Thu,Nacho Average Truck,Riverside,81.0,0.0,177,142,1479.5,3.95
+2025-08-15,Aug,Fri,Nacho Average Truck,Riverside,95.0,0.0,166,119,1377.5,3.71
+2025-08-16,Aug,Sat,Nacho Average Truck,Riverside,91.0,0.0,343,353,3163.5,3.69
+2025-08-17,Aug,Sun,Nacho Average Truck,Riverside,74.0,0.42,173,143,1261.5,3.56
+2025-08-18,Aug,Mon,Nacho Average Truck,Riverside,77.0,0.0,156,123,1260.25,3.49
+2025-08-19,Aug,Tue,Nacho Average Truck,Riverside,70.0,0.0,157,116,1219.75,3.73
+2025-08-20,Aug,Wed,Nacho Average Truck,Riverside,75.0,0.0,161,157,1445.25,3.37
+2025-08-21,Aug,Thu,Nacho Average Truck,Riverside,80.0,0.0,182,137,1359.5,3.53
+2025-08-22,Aug,Fri,Nacho Average Truck,Riverside,86.0,0.0,184,151,1443.5,3.77
+2025-08-23,Aug,Sat,Nacho Average Truck,Riverside,74.0,0.0,265,211,2136.0,3.41
+2025-08-24,Aug,Sun,Nacho Average Truck,Riverside,74.0,0.0,296,267,2448.25,3.8
+2025-08-25,Aug,Mon,Nacho Average Truck,Riverside,65.0,0.0,141,131,1188.75,3.41
+2025-08-26,Aug,Tue,Nacho Average Truck,Riverside,76.0,0.0,166,154,1405.75,3.61
+2025-08-27,Aug,Wed,Nacho Average Truck,Riverside,71.0,0.0,175,159,1563.25,3.51
+2025-08-28,Aug,Thu,Nacho Average Truck,Riverside,74.0,0.54,80,65,719.25,3.25
+2025-08-29,Aug,Fri,Nacho Average Truck,Riverside,71.0,0.38,101,93,813.5,3.41
+2025-08-30,Aug,Sat,Nacho Average Truck,Riverside,76.0,0.0,286,259,2440.75,3.81
+2025-08-31,Aug,Sun,Nacho Average Truck,Riverside,66.0,0.0,246,210,2072.5,3.53
+2025-09-01,Sep,Mon,Nacho Average Truck,Riverside,67.0,0.0,156,147,1353.0,3.38
+2025-09-02,Sep,Tue,Nacho Average Truck,Riverside,88.0,0.0,195,156,1550.75,3.66
+2025-09-03,Sep,Wed,Nacho Average Truck,Riverside,67.0,0.0,148,126,1161.75,3.84
+2025-09-04,Sep,Thu,Nacho Average Truck,Riverside,68.0,0.0,145,105,1111.25,3.35
+2025-09-05,Sep,Fri,Nacho Average Truck,Riverside,86.0,0.0,194,164,1523.75,3.58
+2025-09-06,Sep,Sat,Nacho Average Truck,Riverside,92.0,0.18,273,248,2317.25,3.52
+2025-09-07,Sep,Sun,Nacho Average Truck,Riverside,67.0,0.0,257,225,2063.0,3.62
+2025-09-08,Sep,Mon,Nacho Average Truck,Riverside,72.0,0.0,192,160,1643.5,3.64
+2025-09-09,Sep,Tue,Nacho Average Truck,Riverside,75.0,0.0,160,137,1201.25,3.34
+2025-09-10,Sep,Wed,Nacho Average Truck,Riverside,83.0,0.0,180,153,1482.0,3.39
+2025-09-11,Sep,Thu,Nacho Average Truck,Riverside,67.0,0.31,95,82,929.0,3.19
+2025-09-12,Sep,Fri,Nacho Average Truck,Riverside,71.0,0.0,154,129,1271.5,3.48
+2025-09-13,Sep,Sat,Nacho Average Truck,Riverside,77.0,0.32,196,154,1631.75,3.57
+2025-09-14,Sep,Sun,Nacho Average Truck,Riverside,74.0,0.3,197,175,1592.25,3.63
+2025-09-15,Sep,Mon,Nacho Average Truck,Riverside,69.0,0.0,150,121,1200.25,3.6
+2025-09-16,Sep,Tue,Nacho Average Truck,Riverside,70.0,0.0,150,134,1187.5,4.18
+2025-09-17,Sep,Wed,Nacho Average Truck,Riverside,62.0,0.0,134,104,1036.0,3.85
+2025-09-18,Sep,Thu,Nacho Average Truck,Riverside,69.0,0.0,151,131,1202.75,3.41
+2025-09-19,Sep,Fri,Nacho Average Truck,Riverside,68.0,0.0,143,151,1348.5,3.51
+2025-09-20,Sep,Sat,Nacho Average Truck,Riverside,71.0,0.0,273,234,2386.25,3.52
+2025-09-21,Sep,Sun,Nacho Average Truck,Riverside,66.0,0.13,215,185,1848.0,3.48
+2025-09-22,Sep,Mon,Nacho Average Truck,Riverside,72.0,0.0,147,133,1292.0,3.75
+2025-09-23,Sep,Tue,Nacho Average Truck,Riverside,75.0,0.0,169,145,1389.5,3.3
+2025-09-24,Sep,Wed,Nacho Average Truck,Riverside,69.0,0.0,152,136,1154.75,3.9
+2025-09-25,Sep,Thu,Nacho Average Truck,Riverside,70.0,0.05,163,139,1412.0,3.81
+2025-09-26,Sep,Fri,Nacho Average Truck,Riverside,68.0,0.0,159,128,1345.0,3.42
+2025-09-27,Sep,Sat,Nacho Average Truck,Riverside,67.0,0.0,267,216,2069.25,3.75
+2025-09-28,Sep,Sun,Nacho Average Truck,Riverside,62.0,0.48,139,121,1241.75,3.77
+2025-09-29,Sep,Mon,Nacho Average Truck,Riverside,68.0,0.0,164,149,1385.25,3.72
+2025-09-30,Sep,Tue,Nacho Average Truck,Riverside,65.0,0.0,142,130,1295.5,3.8
+2025-10-01,Oct,Wed,Nacho Average Truck,Riverside,78.0,0.0,182,171,1541.75,3.42
+2025-10-02,Oct,Thu,Nacho Average Truck,Riverside,75.0,0.56,84,65,641.5,3.27
+2025-10-03,Oct,Fri,Nacho Average Truck,Riverside,67.0,0.0,160,128,1477.0,3.63
+2025-10-04,Oct,Sat,Nacho Average Truck,Riverside,60.0,0.0,254,240,2225.5,3.99
+2025-10-05,Oct,Sun,Nacho Average Truck,Riverside,57.0,0.0,228,186,1823.25,4.06
+2025-10-06,Oct,Mon,Nacho Average Truck,Riverside,71.0,0.0,133,116,1141.25,3.3
+2025-10-07,Oct,Tue,Nacho Average Truck,Riverside,65.0,0.0,150,118,1186.75,3.71
+2025-10-08,Oct,Wed,Nacho Average Truck,Riverside,66.0,0.0,148,144,1250.5,3.43
+2025-10-09,Oct,Thu,Nacho Average Truck,Riverside,52.0,0.0,118,98,926.5,3.68
+2025-10-10,Oct,Fri,Nacho Average Truck,Riverside,67.0,0.0,130,108,1073.25,3.36
+2025-10-11,Oct,Sat,Nacho Average Truck,Riverside,64.0,0.28,151,107,1199.75,3.59
+2025-10-12,Oct,Sun,Nacho Average Truck,Riverside,54.0,0.34,133,113,1127.5,3.71
+2025-10-13,Oct,Mon,Nacho Average Truck,Riverside,58.0,0.0,146,124,1285.75,3.26
+2025-10-14,Oct,Tue,Nacho Average Truck,Riverside,62.0,0.0,130,116,1119.5,3.48
+2025-10-15,Oct,Wed,Nacho Average Truck,Riverside,60.0,0.0,140,124,1210.75,3.45
+2025-10-16,Oct,Thu,Nacho Average Truck,Riverside,58.0,0.0,159,134,1412.5,3.78
+2025-10-17,Oct,Fri,Nacho Average Truck,Riverside,58.0,0.0,135,96,1080.0,3.75
+2025-10-18,Oct,Sat,Nacho Average Truck,Riverside,57.0,0.0,222,209,1826.75,3.03
+2025-10-19,Oct,Sun,Nacho Average Truck,Riverside,59.0,0.12,193,158,1534.25,3.55
+2025-10-20,Oct,Mon,Nacho Average Truck,Riverside,67.0,0.0,134,123,1157.0,3.87
+2025-10-21,Oct,Tue,Nacho Average Truck,Riverside,42.0,0.0,107,89,827.0,3.68
+2025-10-22,Oct,Wed,Nacho Average Truck,Riverside,56.0,0.0,142,113,1244.75,3.52
+2025-10-23,Oct,Thu,Nacho Average Truck,Riverside,58.0,0.0,148,123,1206.0,3.88
+2025-10-24,Oct,Fri,Nacho Average Truck,Riverside,58.0,0.0,157,139,1370.0,3.42
+2025-10-25,Oct,Sat,Nacho Average Truck,Riverside,53.0,0.0,220,194,1875.5,3.69
+2025-10-26,Oct,Sun,Nacho Average Truck,Riverside,45.0,0.0,201,165,1609.75,3.83
+2025-10-27,Oct,Mon,Nacho Average Truck,Riverside,57.0,0.19,99,84,871.25,3.55
+2025-10-28,Oct,Tue,Nacho Average Truck,Riverside,65.0,0.0,161,137,1293.5,3.24
+2025-10-29,Oct,Wed,Nacho Average Truck,Riverside,45.0,0.65,65,48,473.5,3.29
+2025-10-30,Oct,Thu,Nacho Average Truck,Riverside,59.0,0.2,91,71,824.5,3.65
+2025-10-31,Oct,Fri,Nacho Average Truck,Riverside,51.0,0.35,81,65,604.0,3.51
+2025-11-01,Nov,Sat,Nacho Average Truck,Riverside,53.0,0.0,233,201,2088.75,3.33
+2025-11-02,Nov,Sun,Nacho Average Truck,Riverside,46.0,0.0,194,169,1683.25,3.79
+2025-11-03,Nov,Mon,Nacho Average Truck,Riverside,50.0,0.36,86,96,841.0,3.22
+2025-11-04,Nov,Tue,Nacho Average Truck,Riverside,59.0,0.0,150,132,1182.75,3.86
+2025-11-05,Nov,Wed,Nacho Average Truck,Riverside,55.0,0.0,157,109,1192.25,3.35
+2025-11-06,Nov,Thu,Nacho Average Truck,Riverside,61.0,0.0,141,127,1218.25,3.51
+2025-11-07,Nov,Fri,Nacho Average Truck,Riverside,58.0,0.0,144,128,1218.75,3.63
+2025-11-08,Nov,Sat,Nacho Average Truck,Riverside,53.0,0.13,161,139,1287.0,3.83
+2025-11-09,Nov,Sun,Nacho Average Truck,Riverside,60.0,0.0,245,222,2059.75,3.61
+2025-11-10,Nov,Mon,Nacho Average Truck,Riverside,52.0,0.61,51,43,406.0,3.68
+2025-11-11,Nov,Tue,Nacho Average Truck,Riverside,54.0,0.6,51,44,406.0,3.5
+2025-11-12,Nov,Wed,Nacho Average Truck,Riverside,47.0,0.0,131,118,1097.75,4.09
+2025-11-13,Nov,Thu,Nacho Average Truck,Riverside,49.0,0.0,123,87,912.75,3.19
+2025-11-14,Nov,Fri,Nacho Average Truck,Riverside,44.0,0.0,120,94,875.0,3.38
+2025-11-15,Nov,Sat,Nacho Average Truck,Riverside,53.0,0.0,191,150,1647.75,3.54
+2025-11-16,Nov,Sun,Nacho Average Truck,Riverside,40.0,0.0,181,170,1435.5,3.79
+2025-11-17,Nov,Mon,Nacho Average Truck,Riverside,51.0,0.26,102,89,869.25,3.69
+2025-11-18,Nov,Tue,Nacho Average Truck,Riverside,45.0,0.46,65,56,591.25,3.52
+2025-11-19,Nov,Wed,Nacho Average Truck,Riverside,53.0,0.12,126,100,1045.25,3.52
+2025-11-20,Nov,Thu,Nacho Average Truck,Riverside,50.0,0.78,54,55,497.25,3.15
+2025-11-21,Nov,Fri,Nacho Average Truck,Riverside,56.0,0.0,131,110,980.25,3.77
+2025-11-22,Nov,Sat,Nacho Average Truck,Riverside,49.0,0.42,109,84,794.0,3.47
+2025-11-23,Nov,Sun,Nacho Average Truck,Riverside,35.0,0.0,176,138,1464.75,3.73
+2025-11-24,Nov,Mon,Nacho Average Truck,Riverside,44.0,0.0,91,72,646.0,3.56
+2025-11-25,Nov,Tue,Nacho Average Truck,Riverside,37.0,0.0,107,95,956.75,3.61
+2025-11-26,Nov,Wed,Nacho Average Truck,Riverside,40.0,0.0,107,82,827.5,3.57
+2025-11-27,Nov,Thu,Nacho Average Truck,Riverside,52.0,0.0,130,109,1069.5,3.57
+2025-11-28,Nov,Fri,Nacho Average Truck,Riverside,47.0,0.0,122,86,1021.5,3.77
+2025-11-29,Nov,Sat,Nacho Average Truck,Riverside,38.0,0.0,166,111,1216.5,3.72
+2025-11-30,Nov,Sun,Nacho Average Truck,Riverside,36.0,0.0,158,146,1446.0,3.36
+2025-12-01,Dec,Mon,Nacho Average Truck,Riverside,42.0,0.0,129,114,1093.0,3.63
+2025-12-02,Dec,Tue,Nacho Average Truck,Riverside,34.0,0.0,112,90,986.75,3.72
+2025-12-03,Dec,Wed,Nacho Average Truck,Riverside,37.0,0.56,60,41,501.5,3.5
+2025-12-04,Dec,Thu,Nacho Average Truck,Riverside,43.0,0.0,144,130,1241.5,3.22
+2025-12-05,Dec,Fri,Nacho Average Truck,Riverside,48.0,0.09,120,114,1034.25,3.52
+2025-12-06,Dec,Sat,Nacho Average Truck,Riverside,44.0,0.0,229,213,1881.75,3.39
+2025-12-07,Dec,Sun,Nacho Average Truck,Riverside,26.0,0.0,148,117,1269.75,3.66
+2025-12-08,Dec,Mon,Nacho Average Truck,Riverside,42.0,0.0,110,90,824.75,3.32
+2025-12-09,Dec,Tue,Nacho Average Truck,Riverside,40.0,0.01,114,85,913.0,3.69
+2025-12-10,Dec,Wed,Nacho Average Truck,Riverside,42.0,0.17,96,96,889.0,3.13
+2025-12-11,Dec,Thu,Nacho Average Truck,Riverside,49.0,0.0,117,95,1068.0,3.76
+2025-12-12,Dec,Fri,Nacho Average Truck,Riverside,27.0,0.59,46,36,395.0,3.27
+2025-12-13,Dec,Sat,Nacho Average Truck,Riverside,35.0,0.18,152,131,1252.25,3.51
+2025-12-14,Dec,Sun,Nacho Average Truck,Riverside,42.0,0.37,133,105,1151.25,3.91
+2025-12-15,Dec,Mon,Nacho Average Truck,Riverside,29.0,0.16,78,63,584.75,3.47
+2025-12-16,Dec,Tue,Nacho Average Truck,Riverside,47.0,0.0,127,99,1038.25,3.53
+2025-12-17,Dec,Wed,Nacho Average Truck,Riverside,40.0,0.0,120,102,942.75,3.51
+2025-12-18,Dec,Thu,Nacho Average Truck,Riverside,43.0,0.09,105,92,920.5,3.5
+2025-12-19,Dec,Fri,Nacho Average Truck,Riverside,34.0,0.28,62,58,539.0,3.11
+2025-12-20,Dec,Sat,Nacho Average Truck,Riverside,42.0,0.24,163,128,1262.5,3.87
+2025-12-21,Dec,Sun,Nacho Average Truck,Riverside,43.0,1.08,43,33,290.0,3.3
+2025-12-22,Dec,Mon,Nacho Average Truck,Riverside,38.0,0.04,117,96,858.0,3.52
+2025-12-23,Dec,Tue,Nacho Average Truck,Riverside,38.0,0.0,114,104,994.75,3.74
+2025-12-24,Dec,Wed,Nacho Average Truck,Riverside,38.0,0.51,53,51,528.0,3.46
+2025-12-25,Dec,Thu,Nacho Average Truck,Riverside,31.0,0.25,50,45,484.5,3.64
+2025-12-26,Dec,Fri,Nacho Average Truck,Riverside,35.0,0.93,29,28,265.5,3.78
+2025-12-27,Dec,Sat,Nacho Average Truck,Riverside,35.0,0.17,139,106,1098.0,3.49
+2025-12-28,Dec,Sun,Nacho Average Truck,Riverside,38.0,0.06,162,128,1196.75,3.33
+2025-12-29,Dec,Mon,Nacho Average Truck,Riverside,42.0,0.75,48,33,374.0,3.22
+2025-12-30,Dec,Tue,Nacho Average Truck,Riverside,29.0,0.0,85,78,711.25,3.76
+2025-12-31,Dec,Wed,Nacho Average Truck,Riverside,34.0,0.2,67,58,617.5,3.38
+2025-01-01,Jan,Wed,The Lettuce Taco,Tech Park,37.0,0.0,130,186,988.75,4.37
+2025-01-02,Jan,Thu,The Lettuce Taco,Tech Park,29.0,0.0,121,153,844.75,4.34
+2025-01-03,Jan,Fri,The Lettuce Taco,Tech Park,39.0,0.0,124,164,969.25,4.53
+2025-01-04,Jan,Sat,The Lettuce Taco,Tech Park,40.0,0.0,32,37,210.25,4.47
+2025-01-05,Jan,Sun,The Lettuce Taco,Tech Park,23.0,0.0,12,10,58.0,4.38
+2025-01-06,Jan,Mon,The Lettuce Taco,Tech Park,27.0,0.22,98,120,689.25,4.32
+2025-01-07,Jan,Tue,The Lettuce Taco,Tech Park,35.0,0.0,126,167,947.25,4.69
+2025-01-08,Jan,Wed,The Lettuce Taco,Tech Park,33.0,0.0,120,173,934.25,4.64
+2025-01-09,Jan,Thu,The Lettuce Taco,Tech Park,34.0,0.0,131,182,989.75,4.33
+2025-01-10,Jan,Fri,The Lettuce Taco,Tech Park,29.0,0.81,43,54,309.0,4.06
+2025-01-11,Jan,Sat,The Lettuce Taco,Tech Park,39.0,0.0,42,46,261.25,4.34
+2025-01-12,Jan,Sun,The Lettuce Taco,Tech Park,39.0,0.0,29,42,199.5,4.27
+2025-01-13,Jan,Mon,The Lettuce Taco,Tech Park,35.0,1.01,38,59,308.25,4.69
+2025-01-14,Jan,Tue,The Lettuce Taco,Tech Park,41.0,0.0,139,178,965.5,4.32
+2025-01-15,Jan,Wed,The Lettuce Taco,Tech Park,37.0,0.0,138,187,968.5,4.51
+2025-01-16,Jan,Thu,The Lettuce Taco,Tech Park,29.0,0.74,46,84,465.25,4.1
+2025-01-17,Jan,Fri,The Lettuce Taco,Tech Park,36.0,0.24,91,111,585.0,4.22
+2025-01-18,Jan,Sat,The Lettuce Taco,Tech Park,28.0,0.0,33,46,248.25,4.45
+2025-01-19,Jan,Sun,The Lettuce Taco,Tech Park,39.0,0.03,28,36,189.0,4.41
+2025-01-20,Jan,Mon,The Lettuce Taco,Tech Park,34.0,0.23,116,136,723.5,4.26
+2025-01-21,Jan,Tue,The Lettuce Taco,Tech Park,33.0,0.55,69,97,559.0,4.27
+2025-01-22,Jan,Wed,The Lettuce Taco,Tech Park,30.0,0.01,108,159,821.75,4.25
+2025-01-23,Jan,Thu,The Lettuce Taco,Tech Park,41.0,0.0,137,170,954.75,4.55
+2025-01-24,Jan,Fri,The Lettuce Taco,Tech Park,33.0,0.0,140,191,1016.0,4.55
+2025-01-25,Jan,Sat,The Lettuce Taco,Tech Park,32.0,0.06,35,48,274.25,4.42
+2025-01-26,Jan,Sun,The Lettuce Taco,Tech Park,32.0,0.0,24,26,116.0,4.55
+2025-01-27,Jan,Mon,The Lettuce Taco,Tech Park,37.0,0.0,136,205,1104.0,4.39
+2025-01-28,Jan,Tue,The Lettuce Taco,Tech Park,36.0,0.67,54,67,397.5,4.24
+2025-01-29,Jan,Wed,The Lettuce Taco,Tech Park,37.0,0.0,114,139,802.0,4.63
+2025-01-30,Jan,Thu,The Lettuce Taco,Tech Park,37.0,1.75,14,21,113.25,4.28
+2025-01-31,Jan,Fri,The Lettuce Taco,Tech Park,47.0,0.0,163,216,1179.75,4.67
+2025-02-01,Feb,Sat,The Lettuce Taco,Tech Park,32.0,0.0,41,51,291.25,4.5
+2025-02-02,Feb,Sun,The Lettuce Taco,Tech Park,32.0,0.0,22,26,153.25,4.48
+2025-02-03,Feb,Mon,The Lettuce Taco,Tech Park,30.0,0.02,108,136,725.25,4.63
+2025-02-04,Feb,Tue,The Lettuce Taco,Tech Park,39.0,0.0,142,206,1066.5,4.38
+2025-02-05,Feb,Wed,The Lettuce Taco,Tech Park,42.0,1.17,28,29,145.75,4.35
+2025-02-06,Feb,Thu,The Lettuce Taco,Tech Park,34.0,0.24,94,102,544.75,4.77
+2025-02-07,Feb,Fri,The Lettuce Taco,Tech Park,30.0,0.7,45,56,329.5,4.14
+2025-02-08,Feb,Sat,The Lettuce Taco,Tech Park,30.0,0.0,38,60,319.75,4.67
+2025-02-09,Feb,Sun,The Lettuce Taco,Tech Park,39.0,0.26,21,25,122.0,4.23
+2025-02-10,Feb,Mon,The Lettuce Taco,Tech Park,40.0,0.0,147,208,1127.25,4.28
+2025-02-11,Feb,Tue,The Lettuce Taco,Tech Park,39.0,0.0,146,184,1074.0,4.17
+2025-02-12,Feb,Wed,The Lettuce Taco,Tech Park,32.0,0.21,101,130,766.75,4.64
+2025-02-13,Feb,Thu,The Lettuce Taco,Tech Park,38.0,0.87,50,58,309.75,4.2
+2025-02-14,Feb,Fri,The Lettuce Taco,Tech Park,37.0,0.35,91,111,611.5,4.3
+2025-02-15,Feb,Sat,The Lettuce Taco,Tech Park,38.0,0.0,46,68,362.25,4.37
+2025-02-16,Feb,Sun,The Lettuce Taco,Tech Park,42.0,0.0,18,27,153.25,4.3
+2025-02-17,Feb,Mon,The Lettuce Taco,Tech Park,38.0,0.12,113,125,711.75,4.29
+2025-02-18,Feb,Tue,The Lettuce Taco,Tech Park,41.0,0.0,177,236,1325.75,4.38
+2025-02-19,Feb,Wed,The Lettuce Taco,Tech Park,38.0,0.0,138,168,933.25,4.5
+2025-02-20,Feb,Thu,The Lettuce Taco,Tech Park,39.0,0.0,151,205,1112.5,4.24
+2025-02-21,Feb,Fri,The Lettuce Taco,Tech Park,42.0,0.0,143,178,956.0,4.59
+2025-02-22,Feb,Sat,The Lettuce Taco,Tech Park,29.0,0.0,36,55,267.0,4.3
+2025-02-23,Feb,Sun,The Lettuce Taco,Tech Park,36.0,0.0,23,26,131.25,4.23
+2025-02-24,Feb,Mon,The Lettuce Taco,Tech Park,36.0,0.0,147,195,1059.0,4.35
+2025-02-25,Feb,Tue,The Lettuce Taco,Tech Park,35.0,0.84,55,69,383.25,4.1
+2025-02-26,Feb,Wed,The Lettuce Taco,Tech Park,37.0,0.14,106,135,765.75,4.52
+2025-02-27,Feb,Thu,The Lettuce Taco,Tech Park,48.0,1.04,36,55,331.25,4.21
+2025-02-28,Feb,Fri,The Lettuce Taco,Tech Park,34.0,0.0,134,180,958.5,4.32
+2025-03-01,Mar,Sat,The Lettuce Taco,Tech Park,46.0,0.0,46,62,343.0,4.43
+2025-03-02,Mar,Sun,The Lettuce Taco,Tech Park,30.0,0.0,18,19,110.5,4.47
+2025-03-03,Mar,Mon,The Lettuce Taco,Tech Park,38.0,0.0,136,206,1120.5,4.15
+2025-03-04,Mar,Tue,The Lettuce Taco,Tech Park,42.0,0.06,121,157,841.0,4.22
+2025-03-05,Mar,Wed,The Lettuce Taco,Tech Park,44.0,0.0,156,187,1045.75,4.39
+2025-03-06,Mar,Thu,The Lettuce Taco,Tech Park,45.0,0.5,70,88,474.5,3.92
+2025-03-07,Mar,Fri,The Lettuce Taco,Tech Park,46.0,0.0,162,193,1054.75,4.55
+2025-03-08,Mar,Sat,The Lettuce Taco,Tech Park,40.0,0.0,37,41,225.0,4.47
+2025-03-09,Mar,Sun,The Lettuce Taco,Tech Park,39.0,0.0,14,25,152.25,4.4
+2025-03-10,Mar,Mon,The Lettuce Taco,Tech Park,48.0,0.0,154,241,1248.25,4.48
+2025-03-11,Mar,Tue,The Lettuce Taco,Tech Park,42.0,0.94,44,56,312.75,4.25
+2025-03-12,Mar,Wed,The Lettuce Taco,Tech Park,35.0,0.0,138,170,1005.5,4.41
+2025-03-13,Mar,Thu,The Lettuce Taco,Tech Park,37.0,0.4,87,101,579.75,4.6
+2025-03-14,Mar,Fri,The Lettuce Taco,Tech Park,38.0,0.0,138,188,1058.25,4.87
+2025-03-15,Mar,Sat,The Lettuce Taco,Tech Park,47.0,0.0,43,66,362.5,4.38
+2025-03-16,Mar,Sun,The Lettuce Taco,Tech Park,45.0,0.03,26,29,162.25,4.53
+2025-03-17,Mar,Mon,The Lettuce Taco,Tech Park,49.0,0.5,96,153,838.0,4.37
+2025-03-18,Mar,Tue,The Lettuce Taco,Tech Park,43.0,0.04,137,179,975.75,4.32
+2025-03-19,Mar,Wed,The Lettuce Taco,Tech Park,46.0,0.0,144,217,1191.5,4.08
+2025-03-20,Mar,Thu,The Lettuce Taco,Tech Park,50.0,0.0,157,210,1166.5,4.31
+2025-03-21,Mar,Fri,The Lettuce Taco,Tech Park,44.0,0.0,162,214,1218.25,4.31
+2025-03-22,Mar,Sat,The Lettuce Taco,Tech Park,49.0,0.0,53,76,376.75,3.92
+2025-03-23,Mar,Sun,The Lettuce Taco,Tech Park,43.0,0.0,19,16,89.75,4.46
+2025-03-24,Mar,Mon,The Lettuce Taco,Tech Park,45.0,0.07,122,124,748.75,4.3
+2025-03-25,Mar,Tue,The Lettuce Taco,Tech Park,45.0,0.0,158,212,1139.75,4.75
+2025-03-26,Mar,Wed,The Lettuce Taco,Tech Park,41.0,0.82,54,68,411.25,4.46
+2025-03-27,Mar,Thu,The Lettuce Taco,Tech Park,51.0,0.0,167,210,1157.25,4.54
+2025-03-28,Mar,Fri,The Lettuce Taco,Tech Park,46.0,0.0,161,208,1147.0,4.53
+2025-03-29,Mar,Sat,The Lettuce Taco,Tech Park,49.0,0.0,39,71,344.75,4.47
+2025-03-30,Mar,Sun,The Lettuce Taco,Tech Park,52.0,0.0,29,47,231.25,4.34
+2025-03-31,Mar,Mon,The Lettuce Taco,Tech Park,53.0,0.4,106,149,762.75,4.01
+2025-04-01,Apr,Tue,The Lettuce Taco,Tech Park,54.0,0.0,189,230,1316.75,4.31
+2025-04-02,Apr,Wed,The Lettuce Taco,Tech Park,50.0,0.0,153,203,1123.5,4.48
+2025-04-03,Apr,Thu,The Lettuce Taco,Tech Park,49.0,0.0,147,164,903.5,4.19
+2025-04-04,Apr,Fri,The Lettuce Taco,Tech Park,51.0,0.58,80,129,695.5,4.03
+2025-04-05,Apr,Sat,The Lettuce Taco,Tech Park,42.0,0.01,43,60,338.25,4.64
+2025-04-06,Apr,Sun,The Lettuce Taco,Tech Park,44.0,0.41,12,26,130.75,4.5
+2025-04-07,Apr,Mon,The Lettuce Taco,Tech Park,45.0,0.34,91,119,671.0,4.57
+2025-04-08,Apr,Tue,The Lettuce Taco,Tech Park,47.0,0.0,161,205,1123.5,4.8
+2025-04-09,Apr,Wed,The Lettuce Taco,Tech Park,56.0,0.0,176,245,1317.25,4.39
+2025-04-10,Apr,Thu,The Lettuce Taco,Tech Park,48.0,0.0,136,212,1072.5,4.16
+2025-04-11,Apr,Fri,The Lettuce Taco,Tech Park,52.0,0.0,163,232,1344.75,4.11
+2025-04-12,Apr,Sat,The Lettuce Taco,Tech Park,63.0,0.0,60,66,383.0,4.21
+2025-04-13,Apr,Sun,The Lettuce Taco,Tech Park,53.0,0.06,29,29,145.5,4.58
+2025-04-14,Apr,Mon,The Lettuce Taco,Tech Park,60.0,0.0,175,219,1164.75,4.1
+2025-04-15,Apr,Tue,The Lettuce Taco,Tech Park,50.0,0.0,166,244,1327.25,4.58
+2025-04-16,Apr,Wed,The Lettuce Taco,Tech Park,55.0,0.04,159,189,1075.0,4.7
+2025-04-17,Apr,Thu,The Lettuce Taco,Tech Park,51.0,0.0,160,209,1163.5,4.56
+2025-04-18,Apr,Fri,The Lettuce Taco,Tech Park,55.0,0.0,173,230,1293.5,4.15
+2025-04-19,Apr,Sat,The Lettuce Taco,Tech Park,63.0,0.18,50,62,384.0,4.55
+2025-04-20,Apr,Sun,The Lettuce Taco,Tech Park,48.0,0.0,23,32,165.5,4.07
+2025-04-21,Apr,Mon,The Lettuce Taco,Tech Park,61.0,0.0,186,263,1426.5,4.24
+2025-04-22,Apr,Tue,The Lettuce Taco,Tech Park,60.0,0.0,202,282,1482.25,4.42
+2025-04-23,Apr,Wed,The Lettuce Taco,Tech Park,56.0,0.0,162,219,1194.5,4.35
+2025-04-24,Apr,Thu,The Lettuce Taco,Tech Park,51.0,0.0,168,224,1229.0,4.34
+2025-04-25,Apr,Fri,The Lettuce Taco,Tech Park,60.0,0.0,210,277,1519.0,4.61
+2025-04-26,Apr,Sat,The Lettuce Taco,Tech Park,57.0,0.0,45,57,321.75,4.59
+2025-04-27,Apr,Sun,The Lettuce Taco,Tech Park,62.0,0.0,29,39,229.5,4.31
+2025-04-28,Apr,Mon,The Lettuce Taco,Tech Park,61.0,0.0,195,231,1326.75,4.24
+2025-04-29,Apr,Tue,The Lettuce Taco,Tech Park,71.0,0.0,183,231,1248.0,4.24
+2025-04-30,Apr,Wed,The Lettuce Taco,Tech Park,61.0,0.0,166,236,1237.25,4.58
+2025-05-01,May,Thu,The Lettuce Taco,Tech Park,56.0,0.0,162,200,1124.75,4.14
+2025-05-02,May,Fri,The Lettuce Taco,Tech Park,64.0,0.0,180,262,1475.0,4.39
+2025-05-03,May,Sat,The Lettuce Taco,Tech Park,65.0,0.0,46,65,373.0,4.58
+2025-05-04,May,Sun,The Lettuce Taco,Tech Park,72.0,0.0,35,47,255.0,4.27
+2025-05-05,May,Mon,The Lettuce Taco,Tech Park,69.0,0.0,201,260,1506.5,4.81
+2025-05-06,May,Tue,The Lettuce Taco,Tech Park,67.0,0.0,211,266,1443.75,4.25
+2025-05-07,May,Wed,The Lettuce Taco,Tech Park,74.0,0.0,221,319,1695.75,4.22
+2025-05-08,May,Thu,The Lettuce Taco,Tech Park,58.0,0.0,167,203,1201.25,4.42
+2025-05-09,May,Fri,The Lettuce Taco,Tech Park,62.0,0.0,203,265,1476.25,4.54
+2025-05-10,May,Sat,The Lettuce Taco,Tech Park,61.0,0.0,48,62,298.5,4.34
+2025-05-11,May,Sun,The Lettuce Taco,Tech Park,64.0,0.38,13,19,99.5,4.43
+2025-05-12,May,Mon,The Lettuce Taco,Tech Park,59.0,0.31,134,173,1016.25,4.13
+2025-05-13,May,Tue,The Lettuce Taco,Tech Park,71.0,0.0,229,319,1777.25,4.42
+2025-05-14,May,Wed,The Lettuce Taco,Tech Park,66.0,0.06,199,256,1348.0,4.64
+2025-05-15,May,Thu,The Lettuce Taco,Tech Park,59.0,0.0,165,206,1128.0,4.5
+2025-05-16,May,Fri,The Lettuce Taco,Tech Park,62.0,0.0,213,299,1735.0,4.01
+2025-05-17,May,Sat,The Lettuce Taco,Tech Park,71.0,1.22,13,18,95.5,4.27
+2025-05-18,May,Sun,The Lettuce Taco,Tech Park,74.0,0.0,23,27,169.5,4.4
+2025-05-19,May,Mon,The Lettuce Taco,Tech Park,81.0,0.0,250,349,1919.75,4.18
+2025-05-20,May,Tue,The Lettuce Taco,Tech Park,87.0,0.06,248,339,1978.0,4.26
+2025-05-21,May,Wed,The Lettuce Taco,Tech Park,73.0,0.0,220,273,1454.5,4.41
+2025-05-22,May,Thu,The Lettuce Taco,Tech Park,65.0,0.0,208,296,1540.5,4.34
+2025-05-23,May,Fri,The Lettuce Taco,Tech Park,58.0,0.0,178,261,1393.0,4.43
+2025-05-24,May,Sat,The Lettuce Taco,Tech Park,73.0,0.04,55,79,425.75,4.51
+2025-05-25,May,Sun,The Lettuce Taco,Tech Park,67.0,0.0,23,38,182.25,4.45
+2025-05-26,May,Mon,The Lettuce Taco,Tech Park,69.0,0.08,184,253,1398.25,4.46
+2025-05-27,May,Tue,The Lettuce Taco,Tech Park,69.0,0.0,206,266,1460.0,4.49
+2025-05-28,May,Wed,The Lettuce Taco,Tech Park,72.0,0.0,194,246,1333.0,4.59
+2025-05-29,May,Thu,The Lettuce Taco,Tech Park,79.0,0.0,240,329,1765.25,4.57
+2025-05-30,May,Fri,The Lettuce Taco,Tech Park,74.0,0.0,204,265,1438.0,4.81
+2025-05-31,May,Sat,The Lettuce Taco,Tech Park,73.0,0.0,61,88,496.75,4.74
+2025-06-01,Jun,Sun,The Lettuce Taco,Tech Park,68.0,0.0,30,49,248.5,4.79
+2025-06-02,Jun,Mon,The Lettuce Taco,Tech Park,64.0,0.0,192,265,1429.5,3.95
+2025-06-03,Jun,Tue,The Lettuce Taco,Tech Park,72.0,0.0,203,257,1431.5,4.38
+2025-06-04,Jun,Wed,The Lettuce Taco,Tech Park,74.0,0.0,230,346,1925.25,4.85
+2025-06-05,Jun,Thu,The Lettuce Taco,Tech Park,86.0,0.0,256,333,1819.5,4.43
+2025-06-06,Jun,Fri,The Lettuce Taco,Tech Park,76.0,0.0,243,344,1839.0,4.42
+2025-06-07,Jun,Sat,The Lettuce Taco,Tech Park,82.0,0.0,74,89,509.5,4.42
+2025-06-08,Jun,Sun,The Lettuce Taco,Tech Park,73.0,1.99,2,5,30.5,4.05
+2025-06-09,Jun,Mon,The Lettuce Taco,Tech Park,69.0,0.0,217,308,1614.25,4.38
+2025-06-10,Jun,Tue,The Lettuce Taco,Tech Park,71.0,0.0,233,335,1822.5,4.29
+2025-06-11,Jun,Wed,The Lettuce Taco,Tech Park,72.0,0.0,198,248,1394.75,4.42
+2025-06-12,Jun,Thu,The Lettuce Taco,Tech Park,90.0,0.0,221,295,1627.75,4.35
+2025-06-13,Jun,Fri,The Lettuce Taco,Tech Park,72.0,0.0,226,289,1597.0,4.0
+2025-06-14,Jun,Sat,The Lettuce Taco,Tech Park,83.0,0.0,65,89,481.5,4.38
+2025-06-15,Jun,Sun,The Lettuce Taco,Tech Park,72.0,0.07,25,44,220.0,4.32
+2025-06-16,Jun,Mon,The Lettuce Taco,Tech Park,84.0,0.0,258,359,2056.25,4.58
+2025-06-17,Jun,Tue,The Lettuce Taco,Tech Park,80.0,0.0,254,338,1818.25,4.61
+2025-06-18,Jun,Wed,The Lettuce Taco,Tech Park,77.0,0.06,210,261,1409.25,4.53
+2025-06-19,Jun,Thu,The Lettuce Taco,Tech Park,78.0,0.0,221,310,1680.75,4.62
+2025-06-20,Jun,Fri,The Lettuce Taco,Tech Park,75.0,0.0,221,290,1511.75,4.67
+2025-06-21,Jun,Sat,The Lettuce Taco,Tech Park,82.0,0.0,66,94,501.5,4.31
+2025-06-22,Jun,Sun,The Lettuce Taco,Tech Park,76.0,0.0,28,27,164.25,4.35
+2025-06-23,Jun,Mon,The Lettuce Taco,Tech Park,72.0,0.0,209,286,1511.25,4.51
+2025-06-24,Jun,Tue,The Lettuce Taco,Tech Park,72.0,0.0,233,300,1656.0,4.36
+2025-06-25,Jun,Wed,The Lettuce Taco,Tech Park,81.0,0.13,200,271,1431.75,4.42
+2025-06-26,Jun,Thu,The Lettuce Taco,Tech Park,89.0,0.0,253,372,1979.0,4.4
+2025-06-27,Jun,Fri,The Lettuce Taco,Tech Park,81.0,0.0,252,339,1883.25,4.56
+2025-06-28,Jun,Sat,The Lettuce Taco,Tech Park,80.0,0.0,56,72,445.0,4.65
+2025-06-29,Jun,Sun,The Lettuce Taco,Tech Park,82.0,0.0,39,37,222.0,4.4
+2025-06-30,Jun,Mon,The Lettuce Taco,Tech Park,88.0,0.0,238,292,1549.25,4.47
+2025-07-01,Jul,Tue,The Lettuce Taco,Tech Park,82.0,0.19,196,268,1463.5,4.42
+2025-07-02,Jul,Wed,The Lettuce Taco,Tech Park,78.0,0.0,221,274,1536.75,4.14
+2025-07-03,Jul,Thu,The Lettuce Taco,Tech Park,88.0,0.0,229,318,1684.25,4.36
+2025-07-04,Jul,Fri,The Lettuce Taco,Tech Park,84.0,0.0,263,359,1928.75,4.41
+2025-07-05,Jul,Sat,The Lettuce Taco,Tech Park,90.0,0.0,62,77,453.5,4.55
+2025-07-06,Jul,Sun,The Lettuce Taco,Tech Park,82.0,0.0,37,56,309.25,4.17
+2025-07-07,Jul,Mon,The Lettuce Taco,Tech Park,74.0,0.0,226,328,1806.5,4.64
+2025-07-08,Jul,Tue,The Lettuce Taco,Tech Park,73.0,0.14,194,296,1537.5,4.42
+2025-07-09,Jul,Wed,The Lettuce Taco,Tech Park,91.0,0.0,252,334,1880.5,4.37
+2025-07-10,Jul,Thu,The Lettuce Taco,Tech Park,92.0,0.0,292,391,2242.0,4.51
+2025-07-11,Jul,Fri,The Lettuce Taco,Tech Park,81.0,0.0,238,300,1659.0,4.44
+2025-07-12,Jul,Sat,The Lettuce Taco,Tech Park,79.0,0.0,62,74,387.5,4.55
+2025-07-13,Jul,Sun,The Lettuce Taco,Tech Park,91.0,0.0,40,63,337.5,4.38
+2025-07-14,Jul,Mon,The Lettuce Taco,Tech Park,75.0,0.0,228,334,1769.25,4.3
+2025-07-15,Jul,Tue,The Lettuce Taco,Tech Park,77.0,0.0,220,330,1781.25,4.57
+2025-07-16,Jul,Wed,The Lettuce Taco,Tech Park,86.0,0.0,275,392,2051.75,4.14
+2025-07-17,Jul,Thu,The Lettuce Taco,Tech Park,80.0,0.0,228,336,1850.0,4.87
+2025-07-18,Jul,Fri,The Lettuce Taco,Tech Park,82.0,0.0,262,382,2008.5,4.7
+2025-07-19,Jul,Sat,The Lettuce Taco,Tech Park,81.0,0.0,71,83,534.5,4.41
+2025-07-20,Jul,Sun,The Lettuce Taco,Tech Park,84.0,0.0,38,65,369.0,4.24
+2025-07-21,Jul,Mon,The Lettuce Taco,Tech Park,90.0,0.0,215,266,1453.75,4.22
+2025-07-22,Jul,Tue,The Lettuce Taco,Tech Park,83.0,0.0,231,304,1639.25,4.6
+2025-07-23,Jul,Wed,The Lettuce Taco,Tech Park,86.0,0.49,125,165,941.25,4.32
+2025-07-24,Jul,Thu,The Lettuce Taco,Tech Park,70.0,0.0,202,330,1699.25,4.46
+2025-07-25,Jul,Fri,The Lettuce Taco,Tech Park,82.0,0.0,238,319,1779.75,4.43
+2025-07-26,Jul,Sat,The Lettuce Taco,Tech Park,77.0,0.0,55,82,453.5,4.21
+2025-07-27,Jul,Sun,The Lettuce Taco,Tech Park,75.0,0.0,34,51,284.25,4.53
+2025-07-28,Jul,Mon,The Lettuce Taco,Tech Park,77.0,0.0,247,324,1733.25,4.51
+2025-07-29,Jul,Tue,The Lettuce Taco,Tech Park,80.0,0.0,213,290,1570.75,4.27
+2025-07-30,Jul,Wed,The Lettuce Taco,Tech Park,87.0,0.32,159,223,1202.5,4.4
+2025-07-31,Jul,Thu,The Lettuce Taco,Tech Park,74.0,0.0,241,292,1667.25,4.42
+2025-08-01,Aug,Fri,The Lettuce Taco,Tech Park,82.0,0.0,229,291,1525.25,4.42
+2025-08-02,Aug,Sat,The Lettuce Taco,Tech Park,79.0,0.0,77,85,480.5,4.37
+2025-08-03,Aug,Sun,The Lettuce Taco,Tech Park,79.0,0.0,37,51,272.75,4.55
+2025-08-04,Aug,Mon,The Lettuce Taco,Tech Park,87.0,0.21,182,267,1447.5,4.35
+2025-08-05,Aug,Tue,The Lettuce Taco,Tech Park,84.0,0.0,246,352,1945.5,4.19
+2025-08-06,Aug,Wed,The Lettuce Taco,Tech Park,89.0,0.0,261,349,1841.75,4.47
+2025-08-07,Aug,Thu,The Lettuce Taco,Tech Park,80.0,0.0,227,296,1599.5,4.3
+2025-08-08,Aug,Fri,The Lettuce Taco,Tech Park,77.0,0.0,256,364,1937.5,4.38
+2025-08-09,Aug,Sat,The Lettuce Taco,Tech Park,79.0,0.0,67,78,455.0,4.5
+2025-08-10,Aug,Sun,The Lettuce Taco,Tech Park,82.0,0.0,29,52,256.5,4.15
+2025-08-11,Aug,Mon,The Lettuce Taco,Tech Park,81.0,0.0,268,345,1843.75,4.32
+2025-08-12,Aug,Tue,The Lettuce Taco,Tech Park,74.0,0.0,215,302,1670.25,4.5
+2025-08-13,Aug,Wed,The Lettuce Taco,Tech Park,81.0,0.0,211,290,1594.5,4.54
+2025-08-14,Aug,Thu,The Lettuce Taco,Tech Park,81.0,0.0,232,364,1953.25,4.6
+2025-08-15,Aug,Fri,The Lettuce Taco,Tech Park,95.0,0.0,226,278,1576.0,4.44
+2025-08-16,Aug,Sat,The Lettuce Taco,Tech Park,91.0,0.0,53,77,430.25,4.18
+2025-08-17,Aug,Sun,The Lettuce Taco,Tech Park,74.0,0.42,24,39,184.5,4.53
+2025-08-18,Aug,Mon,The Lettuce Taco,Tech Park,77.0,0.0,208,299,1674.75,4.26
+2025-08-19,Aug,Tue,The Lettuce Taco,Tech Park,70.0,0.0,212,267,1478.75,4.48
+2025-08-20,Aug,Wed,The Lettuce Taco,Tech Park,75.0,0.0,230,274,1565.75,4.69
+2025-08-21,Aug,Thu,The Lettuce Taco,Tech Park,80.0,0.0,239,381,2045.75,4.35
+2025-08-22,Aug,Fri,The Lettuce Taco,Tech Park,86.0,0.0,250,363,2015.25,4.58
+2025-08-23,Aug,Sat,The Lettuce Taco,Tech Park,74.0,0.0,68,88,527.0,4.42
+2025-08-24,Aug,Sun,The Lettuce Taco,Tech Park,74.0,0.0,39,62,292.75,4.47
+2025-08-25,Aug,Mon,The Lettuce Taco,Tech Park,65.0,0.0,175,228,1275.5,4.57
+2025-08-26,Aug,Tue,The Lettuce Taco,Tech Park,76.0,0.0,211,321,1731.75,4.28
+2025-08-27,Aug,Wed,The Lettuce Taco,Tech Park,71.0,0.0,241,299,1658.0,4.48
+2025-08-28,Aug,Thu,The Lettuce Taco,Tech Park,74.0,0.54,109,159,856.25,4.03
+2025-08-29,Aug,Fri,The Lettuce Taco,Tech Park,71.0,0.38,145,188,1072.25,3.87
+2025-08-30,Aug,Sat,The Lettuce Taco,Tech Park,76.0,0.0,85,120,695.0,4.34
+2025-08-31,Aug,Sun,The Lettuce Taco,Tech Park,66.0,0.0,35,36,244.5,4.59
+2025-09-01,Sep,Mon,The Lettuce Taco,Tech Park,67.0,0.0,226,286,1615.5,4.38
+2025-09-02,Sep,Tue,The Lettuce Taco,Tech Park,88.0,0.0,255,358,1978.25,4.22
+2025-09-03,Sep,Wed,The Lettuce Taco,Tech Park,67.0,0.0,206,279,1529.75,4.47
+2025-09-04,Sep,Thu,The Lettuce Taco,Tech Park,68.0,0.0,213,297,1583.25,4.67
+2025-09-05,Sep,Fri,The Lettuce Taco,Tech Park,86.0,0.0,225,322,1775.75,4.59
+2025-09-06,Sep,Sat,The Lettuce Taco,Tech Park,92.0,0.18,55,76,443.75,4.32
+2025-09-07,Sep,Sun,The Lettuce Taco,Tech Park,67.0,0.0,30,33,165.5,4.42
+2025-09-08,Sep,Mon,The Lettuce Taco,Tech Park,72.0,0.0,218,298,1611.25,4.31
+2025-09-09,Sep,Tue,The Lettuce Taco,Tech Park,75.0,0.0,211,269,1545.5,4.26
+2025-09-10,Sep,Wed,The Lettuce Taco,Tech Park,83.0,0.0,226,300,1709.0,4.28
+2025-09-11,Sep,Thu,The Lettuce Taco,Tech Park,67.0,0.31,156,203,1108.0,3.85
+2025-09-12,Sep,Fri,The Lettuce Taco,Tech Park,71.0,0.0,219,276,1515.5,4.6
+2025-09-13,Sep,Sat,The Lettuce Taco,Tech Park,77.0,0.32,30,43,241.5,4.55
+2025-09-14,Sep,Sun,The Lettuce Taco,Tech Park,74.0,0.3,28,36,222.0,4.23
+2025-09-15,Sep,Mon,The Lettuce Taco,Tech Park,69.0,0.0,204,285,1595.0,4.15
+2025-09-16,Sep,Tue,The Lettuce Taco,Tech Park,70.0,0.0,213,291,1557.0,4.32
+2025-09-17,Sep,Wed,The Lettuce Taco,Tech Park,62.0,0.0,197,229,1343.75,4.3
+2025-09-18,Sep,Thu,The Lettuce Taco,Tech Park,69.0,0.0,207,258,1471.5,4.36
+2025-09-19,Sep,Fri,The Lettuce Taco,Tech Park,68.0,0.0,209,293,1611.5,4.42
+2025-09-20,Sep,Sat,The Lettuce Taco,Tech Park,71.0,0.0,53,62,354.75,4.42
+2025-09-21,Sep,Sun,The Lettuce Taco,Tech Park,66.0,0.13,33,49,234.75,4.61
+2025-09-22,Sep,Mon,The Lettuce Taco,Tech Park,72.0,0.0,205,303,1528.25,4.47
+2025-09-23,Sep,Tue,The Lettuce Taco,Tech Park,75.0,0.0,221,258,1479.25,4.46
+2025-09-24,Sep,Wed,The Lettuce Taco,Tech Park,69.0,0.0,228,296,1642.0,4.4
+2025-09-25,Sep,Thu,The Lettuce Taco,Tech Park,70.0,0.05,173,229,1243.5,4.31
+2025-09-26,Sep,Fri,The Lettuce Taco,Tech Park,68.0,0.0,184,242,1373.75,4.64
+2025-09-27,Sep,Sat,The Lettuce Taco,Tech Park,67.0,0.0,57,60,385.0,4.37
+2025-09-28,Sep,Sun,The Lettuce Taco,Tech Park,62.0,0.48,13,16,93.5,4.24
+2025-09-29,Sep,Mon,The Lettuce Taco,Tech Park,68.0,0.0,208,268,1431.25,4.21
+2025-09-30,Sep,Tue,The Lettuce Taco,Tech Park,65.0,0.0,201,257,1385.0,4.36
+2025-10-01,Oct,Wed,The Lettuce Taco,Tech Park,78.0,0.0,227,309,1741.5,4.25
+2025-10-02,Oct,Thu,The Lettuce Taco,Tech Park,75.0,0.56,114,141,777.5,4.6
+2025-10-03,Oct,Fri,The Lettuce Taco,Tech Park,67.0,0.0,190,249,1355.75,4.4
+2025-10-04,Oct,Sat,The Lettuce Taco,Tech Park,60.0,0.0,49,71,356.25,4.74
+2025-10-05,Oct,Sun,The Lettuce Taco,Tech Park,57.0,0.0,21,35,206.0,4.48
+2025-10-06,Oct,Mon,The Lettuce Taco,Tech Park,71.0,0.0,217,294,1619.75,4.49
+2025-10-07,Oct,Tue,The Lettuce Taco,Tech Park,65.0,0.0,231,329,1739.0,4.38
+2025-10-08,Oct,Wed,The Lettuce Taco,Tech Park,66.0,0.0,196,276,1429.5,4.71
+2025-10-09,Oct,Thu,The Lettuce Taco,Tech Park,52.0,0.0,150,200,1096.0,4.36
+2025-10-10,Oct,Fri,The Lettuce Taco,Tech Park,67.0,0.0,220,300,1646.25,4.46
+2025-10-11,Oct,Sat,The Lettuce Taco,Tech Park,64.0,0.28,40,50,272.5,4.37
+2025-10-12,Oct,Sun,The Lettuce Taco,Tech Park,54.0,0.34,22,22,111.5,4.37
+2025-10-13,Oct,Mon,The Lettuce Taco,Tech Park,58.0,0.0,175,231,1261.5,4.46
+2025-10-14,Oct,Tue,The Lettuce Taco,Tech Park,62.0,0.0,199,270,1476.25,4.61
+2025-10-15,Oct,Wed,The Lettuce Taco,Tech Park,60.0,0.0,203,272,1467.25,4.27
+2025-10-16,Oct,Thu,The Lettuce Taco,Tech Park,58.0,0.0,181,276,1454.25,4.45
+2025-10-17,Oct,Fri,The Lettuce Taco,Tech Park,58.0,0.0,205,277,1450.75,4.22
+2025-10-18,Oct,Sat,The Lettuce Taco,Tech Park,57.0,0.0,38,56,308.25,4.37
+2025-10-19,Oct,Sun,The Lettuce Taco,Tech Park,59.0,0.12,32,43,246.25,4.54
+2025-10-20,Oct,Mon,The Lettuce Taco,Tech Park,67.0,0.0,232,312,1775.75,4.28
+2025-10-21,Oct,Tue,The Lettuce Taco,Tech Park,42.0,0.0,135,184,997.75,4.22
+2025-10-22,Oct,Wed,The Lettuce Taco,Tech Park,56.0,0.0,164,208,1202.25,4.43
+2025-10-23,Oct,Thu,The Lettuce Taco,Tech Park,58.0,0.0,192,245,1357.75,4.48
+2025-10-24,Oct,Fri,The Lettuce Taco,Tech Park,58.0,0.0,212,270,1508.75,4.57
+2025-10-25,Oct,Sat,The Lettuce Taco,Tech Park,53.0,0.0,48,55,314.75,4.38
+2025-10-26,Oct,Sun,The Lettuce Taco,Tech Park,45.0,0.0,24,29,176.0,4.97
+2025-10-27,Oct,Mon,The Lettuce Taco,Tech Park,57.0,0.19,139,184,994.0,4.68
+2025-10-28,Oct,Tue,The Lettuce Taco,Tech Park,65.0,0.0,191,271,1452.25,4.55
+2025-10-29,Oct,Wed,The Lettuce Taco,Tech Park,45.0,0.65,69,89,537.0,4.44
+2025-10-30,Oct,Thu,The Lettuce Taco,Tech Park,59.0,0.2,147,218,1181.25,4.22
+2025-10-31,Oct,Fri,The Lettuce Taco,Tech Park,51.0,0.35,111,153,853.75,3.96
+2025-11-01,Nov,Sat,The Lettuce Taco,Tech Park,53.0,0.0,40,40,236.25,4.22
+2025-11-02,Nov,Sun,The Lettuce Taco,Tech Park,46.0,0.0,22,37,190.0,4.69
+2025-11-03,Nov,Mon,The Lettuce Taco,Tech Park,50.0,0.36,100,133,710.25,4.47
+2025-11-04,Nov,Tue,The Lettuce Taco,Tech Park,59.0,0.0,203,241,1304.75,4.11
+2025-11-05,Nov,Wed,The Lettuce Taco,Tech Park,55.0,0.0,188,269,1469.0,4.46
+2025-11-06,Nov,Thu,The Lettuce Taco,Tech Park,61.0,0.0,159,212,1164.25,4.42
+2025-11-07,Nov,Fri,The Lettuce Taco,Tech Park,58.0,0.0,170,216,1214.25,4.13
+2025-11-08,Nov,Sat,The Lettuce Taco,Tech Park,53.0,0.13,38,48,267.0,4.6
+2025-11-09,Nov,Sun,The Lettuce Taco,Tech Park,60.0,0.0,29,45,251.25,4.57
+2025-11-10,Nov,Mon,The Lettuce Taco,Tech Park,52.0,0.61,73,122,608.0,4.17
+2025-11-11,Nov,Tue,The Lettuce Taco,Tech Park,54.0,0.6,83,110,594.75,4.29
+2025-11-12,Nov,Wed,The Lettuce Taco,Tech Park,47.0,0.0,166,219,1204.5,4.16
+2025-11-13,Nov,Thu,The Lettuce Taco,Tech Park,49.0,0.0,149,205,1094.25,4.49
+2025-11-14,Nov,Fri,The Lettuce Taco,Tech Park,44.0,0.0,141,191,1051.25,4.68
+2025-11-15,Nov,Sat,The Lettuce Taco,Tech Park,53.0,0.0,32,43,229.25,4.26
+2025-11-16,Nov,Sun,The Lettuce Taco,Tech Park,40.0,0.0,21,21,113.75,4.54
+2025-11-17,Nov,Mon,The Lettuce Taco,Tech Park,51.0,0.26,120,169,898.0,4.19
+2025-11-18,Nov,Tue,The Lettuce Taco,Tech Park,45.0,0.46,81,101,540.5,4.1
+2025-11-19,Nov,Wed,The Lettuce Taco,Tech Park,53.0,0.12,142,179,987.5,4.19
+2025-11-20,Nov,Thu,The Lettuce Taco,Tech Park,50.0,0.78,67,84,456.0,4.28
+2025-11-21,Nov,Fri,The Lettuce Taco,Tech Park,56.0,0.0,182,253,1384.0,4.65
+2025-11-22,Nov,Sat,The Lettuce Taco,Tech Park,49.0,0.42,28,54,298.0,4.21
+2025-11-23,Nov,Sun,The Lettuce Taco,Tech Park,35.0,0.0,18,31,163.0,4.49
+2025-11-24,Nov,Mon,The Lettuce Taco,Tech Park,44.0,0.0,141,180,965.5,4.31
+2025-11-25,Nov,Tue,The Lettuce Taco,Tech Park,37.0,0.0,133,158,900.25,4.56
+2025-11-26,Nov,Wed,The Lettuce Taco,Tech Park,40.0,0.0,164,207,1180.0,4.77
+2025-11-27,Nov,Thu,The Lettuce Taco,Tech Park,52.0,0.0,193,246,1352.0,4.51
+2025-11-28,Nov,Fri,The Lettuce Taco,Tech Park,47.0,0.0,157,236,1251.75,4.32
+2025-11-29,Nov,Sat,The Lettuce Taco,Tech Park,38.0,0.0,42,49,271.0,4.43
+2025-11-30,Nov,Sun,The Lettuce Taco,Tech Park,36.0,0.0,23,17,117.5,4.43
+2025-12-01,Dec,Mon,The Lettuce Taco,Tech Park,42.0,0.0,157,196,1073.75,4.51
+2025-12-02,Dec,Tue,The Lettuce Taco,Tech Park,34.0,0.0,156,199,1187.75,4.23
+2025-12-03,Dec,Wed,The Lettuce Taco,Tech Park,37.0,0.56,94,114,595.5,4.29
+2025-12-04,Dec,Thu,The Lettuce Taco,Tech Park,43.0,0.0,169,203,1161.25,4.62
+2025-12-05,Dec,Fri,The Lettuce Taco,Tech Park,48.0,0.09,163,227,1230.75,4.49
+2025-12-06,Dec,Sat,The Lettuce Taco,Tech Park,44.0,0.0,47,61,318.0,4.35
+2025-12-07,Dec,Sun,The Lettuce Taco,Tech Park,26.0,0.0,24,31,136.5,4.35
+2025-12-08,Dec,Mon,The Lettuce Taco,Tech Park,42.0,0.0,159,211,1148.0,4.77
+2025-12-09,Dec,Tue,The Lettuce Taco,Tech Park,40.0,0.01,183,274,1463.75,4.58
+2025-12-10,Dec,Wed,The Lettuce Taco,Tech Park,42.0,0.17,107,143,771.75,4.52
+2025-12-11,Dec,Thu,The Lettuce Taco,Tech Park,49.0,0.0,197,285,1571.0,4.51
+2025-12-12,Dec,Fri,The Lettuce Taco,Tech Park,27.0,0.59,73,88,485.5,4.46
+2025-12-13,Dec,Sat,The Lettuce Taco,Tech Park,35.0,0.18,33,39,224.5,4.14
+2025-12-14,Dec,Sun,The Lettuce Taco,Tech Park,42.0,0.37,19,34,186.75,4.19
+2025-12-15,Dec,Mon,The Lettuce Taco,Tech Park,29.0,0.16,107,156,857.75,4.33
+2025-12-16,Dec,Tue,The Lettuce Taco,Tech Park,47.0,0.0,173,227,1200.5,4.24
+2025-12-17,Dec,Wed,The Lettuce Taco,Tech Park,40.0,0.0,176,219,1175.25,4.17
+2025-12-18,Dec,Thu,The Lettuce Taco,Tech Park,43.0,0.09,144,198,1083.0,4.49
+2025-12-19,Dec,Fri,The Lettuce Taco,Tech Park,34.0,0.28,115,169,948.25,4.33
+2025-12-20,Dec,Sat,The Lettuce Taco,Tech Park,42.0,0.24,39,51,252.5,4.56
+2025-12-21,Dec,Sun,The Lettuce Taco,Tech Park,43.0,1.08,11,20,108.75,4.33
+2025-12-22,Dec,Mon,The Lettuce Taco,Tech Park,38.0,0.04,169,206,1146.25,4.34
+2025-12-23,Dec,Tue,The Lettuce Taco,Tech Park,38.0,0.0,169,239,1273.75,4.14
+2025-12-24,Dec,Wed,The Lettuce Taco,Tech Park,38.0,0.51,75,113,585.25,4.16
+2025-12-25,Dec,Thu,The Lettuce Taco,Tech Park,31.0,0.25,75,107,603.5,4.51
+2025-12-26,Dec,Fri,The Lettuce Taco,Tech Park,35.0,0.93,48,53,331.5,4.45
+2025-12-27,Dec,Sat,The Lettuce Taco,Tech Park,35.0,0.17,26,34,176.5,4.4
+2025-12-28,Dec,Sun,The Lettuce Taco,Tech Park,38.0,0.06,19,35,165.5,4.07
+2025-12-29,Dec,Mon,The Lettuce Taco,Tech Park,42.0,0.75,53,73,398.25,4.25
+2025-12-30,Dec,Tue,The Lettuce Taco,Tech Park,29.0,0.0,116,120,687.75,4.32
+2025-12-31,Dec,Wed,The Lettuce Taco,Tech Park,34.0,0.2,106,139,811.25,4.48

@@ -1,0 +1,22 @@
+[project]
+name = "data-viz-with-ai-and-plotly-express"
+version = "1.0.0"
+description = "An AI first course on data visualization with Plotly Express."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "pandas",
+    "pyarrow",
+    "plotly",
+    "kaleido",
+    "statsmodels",
+    "jupyterlab",
+    "ipykernel",
+    "nbformat",
+    "nbclient",
+    "nbconvert",
+    "python-docx",
+]
+
+[tool.uv]
+package = false
