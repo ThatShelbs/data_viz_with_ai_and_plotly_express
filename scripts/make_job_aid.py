@@ -164,6 +164,13 @@ code_block(
     "- After the chart, print the numbers behind it so I can check them."
 )
 
+doc.add_heading("How to use a prompt (no coding needed)", level=2)
+steps([
+    "In Colab: run the Setup cell, click the Gemini button, paste the prompt, then press play on the code it writes.",
+    "In ChatGPT, Claude, or Gemini: upload the CSV file the prompt names (from the datasets folder) and paste the prompt.",
+    "Stuck on code? Paste it into any AI with: \"Explain this code like I have never coded before, one line at a time.\"",
+])
+
 # Page 3: chart chooser and best practices
 doc.add_page_break()
 doc.add_heading("Chart chooser", level=1)

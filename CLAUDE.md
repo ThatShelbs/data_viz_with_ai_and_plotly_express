@@ -16,7 +16,10 @@ A person will walk away with important skills for an AI coding future.
 
 ## Project Methodology
 - The .ipynb is the core interface where people learn
-- We use markdown for the course writing, we use HTML `<textarea>` for AI prompts, we use Python code blocks
+- We use markdown for the course writing, we use fenced ```` ```text ```` blocks for AI prompts, we use Python code blocks
+	- Not HTML `<textarea>`: GitHub's notebook viewer deletes textareas and the prompt inside them, and Colab strips their width
+	- Every prompt gets a bold label above it (in 103: **Vague prompt:** and **Effective prompt:**)
+	- Every notebook has a "No coding? Use the AI prompts" section right after the intro
 - We use uv to manage the environment, save every data visualization as an image file in `images/`, and make them viewable in the .ipynb and the .html portables
 - We generate an opening banner for each notebook that is consistent, professional, engaging, clean, and has the actual notebook name in it
 - We generate other illustrative diagrams, flow charts, and concept diagrams to supplement the text material beyond the actual data visualizations

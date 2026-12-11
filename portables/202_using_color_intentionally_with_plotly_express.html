@@ -7793,7 +7793,10 @@ a.anchor-link {
     white-space: normal;
   }
 </style>
-<!-- End of mermaid configuration --></head>
+<!-- End of mermaid configuration --><style>
+.jp-RenderedMarkdown pre { background: #f4f3f8; border-radius: 6px; padding: 12px 14px; white-space: pre-wrap; }
+</style>
+</head>
 <body class="jp-Notebook" data-jp-theme-light="true" data-jp-theme-name="JupyterLab Light">
 <main>
 <div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=7d187cd1">
@@ -7821,6 +7824,24 @@ a.anchor-link {
 <li>Put the legend in the title</li>
 <li>Know when to show off</li>
 </ol>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=87eed2b5">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<h2 id="No-coding?-Use-the-AI-prompts">No coding? Use the AI prompts<a class="anchor-link" href="#No-coding?-Use-the-AI-prompts">¶</a></h2><p>Every chart in this notebook comes with a prompt written in plain English. Copy it into an AI assistant and it writes the code for you. Here are 3 ways to use them:</p>
+<ol>
+<li><strong>In Google Colab (easiest).</strong> Click the <strong>Open in Colab</strong> badge above, sign in with a Google account, and run the Setup cell. Then click the <strong>Gemini</strong> button and paste the prompt. Gemini writes the code, and you press the play button to run it.</li>
+<li><strong>In ChatGPT, Claude, or Gemini.</strong> Download the CSV file the prompt names from the <a target="_blank" rel="noopener" href="https://github.com/ThatShelbs/data_viz_with_ai_and_plotly_express/tree/main/datasets">datasets folder</a>, upload it to the chat, and paste the prompt. Many assistants can run the code and show you the chart right in the chat. If yours cannot, paste its code into Colab.</li>
+<li><strong>Stuck on a piece of code?</strong> Paste the code cell into any AI assistant along with this prompt:</li>
+</ol>
+<div class="highlight"><pre><span></span>Explain this code like I have never coded before. Go one line at a time and use plain English.
+</pre></div>
 </div>
 </div>
 </div>
@@ -7971,10 +7992,10 @@ a.anchor-link {
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<textarea rows="3" style="width:100%; font-family:monospace;">
-Make every line light gray (#c9c6d6) except FB, which should be thick and #440154. Remove the legend, label FB at its last point in bold,
+<p><strong>Prompt to get the after chart:</strong></p>
+<div class="highlight"><pre><span></span>Make every line light gray (#c9c6d6) except FB, which should be thick and #440154. Remove the legend, label FB at its last point in bold,
 and add one gray label that says "the other 5". Title the chart with how much FB was up at the end.
-</textarea>
+</pre></div>
 <hr/>
 <h2 id="2.-Use-a-sequential-palette-for-amounts,-never-a-rainbow">2. Use a sequential palette for amounts, never a rainbow<a class="anchor-link" href="#2.-Use-a-sequential-palette-for-amounts,-never-a-rainbow">¶</a></h2><p><strong>The idea:</strong> when color shows an amount (low to high), use one smooth ramp from light to dark, like viridis. Rainbow palettes (the classic one is called "Jet") jump between hues, so the eye sees sharp borders that do not exist in the data, and yellow in the middle looks brighter than the real highs.</p>
 </div>
@@ -8057,9 +8078,9 @@ and add one gray label that says "the other 5". Title the chart with how much FB
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <p>Notice how the rainbow version seems to have hard "zones" of cyan and yellow. The viridis version shows what is really there: a smooth rise into summer, and weekends a step lower all year (Downtown office workers go home).</p>
-<textarea rows="2" style="width:100%; font-family:monospace;">
-Change the heatmap color scale from Jet to Viridis, print the rounded value in each cell, and give it a title that states the pattern.
-</textarea>
+<p><strong>Prompt to get the after chart:</strong></p>
+<div class="highlight"><pre><span></span>Change the heatmap color scale from Jet to Viridis, print the rounded value in each cell, and give it a title that states the pattern.
+</pre></div>
 <hr/>
 <h2 id="3.-Use-a-diverging-palette-when-there-is-a-meaningful-middle">3. Use a diverging palette when there is a meaningful middle<a class="anchor-link" href="#3.-Use-a-diverging-palette-when-there-is-a-meaningful-middle">¶</a></h2><p><strong>The idea:</strong> some numbers have a natural center: zero change, the average, a target. Then you need two colors that fade into a neutral middle, so "above" and "below" read instantly. Make sure the middle color sits exactly on the center value.</p>
 </div>
@@ -8146,10 +8167,10 @@ Change the heatmap color scale from Jet to Viridis, print the rounded value in e
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<textarea rows="3" style="width:100%; font-family:monospace;">
-This heatmap shows degrees above or below normal, so use a diverging scale: RdBu_r with color_continuous_midpoint=0,
+<p><strong>Prompt to get the after chart:</strong></p>
+<div class="highlight"><pre><span></span>This heatmap shows degrees above or below normal, so use a diverging scale: RdBu_r with color_continuous_midpoint=0,
 so white means normal, red means warmer, and blue means cooler. Print each value with a + or - sign and 1 decimal.
-</textarea>
+</pre></div>
 <hr/>
 <h2 id="4.-Keep-categories-to-a-handful-and-gray-out-the-rest">4. Keep categories to a handful and gray out the rest<a class="anchor-link" href="#4.-Keep-categories-to-a-handful-and-gray-out-the-rest">¶</a></h2><p><strong>The idea:</strong> people can keep about 5 to 7 colors straight. Past that, the legend becomes a scavenger hunt. Keep the few groups that matter and lump the rest into a gray "Other".</p>
 </div>
@@ -8241,10 +8262,10 @@ so white means normal, red means warmer, and blue means cooler. Print each value
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<textarea rows="3" style="width:100%; font-family:monospace;">
-There are too many colors. Keep the 5 most populous countries in 2007 as their own groups and combine every other
+<p><strong>Prompt to get the after chart:</strong></p>
+<div class="highlight"><pre><span></span>There are too many colors. Keep the 5 most populous countries in 2007 as their own groups and combine every other
 country into "Rest of Asia" in light gray (#c9c6d6). Use viridis colors for the top 5 and show population in billions.
-</textarea>
+</pre></div>
 <hr/>
 <h2 id="5.-Do-not-color-what-position-already-shows">5. Do not color what position already shows<a class="anchor-link" href="#5.-Do-not-color-what-position-already-shows">¶</a></h2><p><strong>The idea:</strong> a very common AI habit is <code>color="revenue"</code> on a bar chart of revenue. The bar length already shows revenue, so the color gradient adds a legend to read and nothing new to learn. Use color for <strong>a different</strong> piece of information, or not at all.</p>
 </div>
@@ -8329,9 +8350,9 @@ country into "Rest of Asia" in light gray (#c9c6d6). Use viridis colors for the 
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<textarea rows="2" style="width:100%; font-family:monospace;">
-Don't color the bars by revenue since bar length already shows it. Color them by category (Taco, Side, Drink) instead, and put the legend under the chart.
-</textarea>
+<p><strong>Prompt to get the after chart:</strong></p>
+<div class="highlight"><pre><span></span>Don't color the bars by revenue since bar length already shows it. Color them by category (Taco, Side, Drink) instead, and put the legend under the chart.
+</pre></div>
 <hr/>
 <h2 id="6.-Keep-colors-consistent-across-charts">6. Keep colors consistent across charts<a class="anchor-link" href="#6.-Keep-colors-consistent-across-charts">¶</a></h2><p><strong>The idea:</strong> if Guac &amp; Roll is purple on page 1, it must be purple on page 2. Plotly hands out colors in the order it meets each group, so two charts sorted differently will quietly swap colors on you. The fix is one dictionary of colors, used everywhere.</p>
 </div>
@@ -8453,10 +8474,10 @@ Don't color the bars by revenue since bar length already shows it. Color them by
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<textarea rows="3" style="width:100%; font-family:monospace;">
-Create one dictionary called truck_colors that maps each truck to a fixed viridis color, and use it with color_discrete_map
+<p><strong>Prompt to get the after chart:</strong></p>
+<div class="highlight"><pre><span></span>Create one dictionary called truck_colors that maps each truck to a fixed viridis color, and use it with color_discrete_map
 and category_orders in every chart, so each truck keeps the same color everywhere.
-</textarea>
+</pre></div>
 <hr/>
 <h2 id="7.-Make-it-colorblind-safe">7. Make it colorblind safe<a class="anchor-link" href="#7.-Make-it-colorblind-safe">¶</a></h2><p><strong>The idea:</strong> red vs green is the most common color pair in business charts (good vs bad, up vs down), and it is exactly the pair that about 1 in 12 men struggle with. Swap to blue vs orange, or the ends of viridis, and add a second cue like labels or position.</p>
 </div>
@@ -8588,10 +8609,10 @@ and category_orders in every chart, so each truck keeps the same color everywher
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<textarea rows="3" style="width:100%; font-family:monospace;">
-Replace the red and green colors with a colorblind safe pair: #3b528b for up and #fca50a for down. Also print each
+<p><strong>Prompt to get the after chart:</strong></p>
+<div class="highlight"><pre><span></span>Replace the red and green colors with a colorblind safe pair: #3b528b for up and #fca50a for down. Also print each
 value with a + or - sign above or below its bar, so the reader does not have to rely on color alone.
-</textarea>
+</pre></div>
 <hr/>
 <h2 id="8.-Use-colors-people-already-understand">8. Use colors people already understand<a class="anchor-link" href="#8.-Use-colors-people-already-understand">¶</a></h2><p><strong>The idea:</strong> some colors come with meaning built in. Sun is yellow, rain is blue, fog is gray. When your categories have a natural color, use it, and the legend almost reads itself. Fighting those instincts (red for sun, yellow for rain) slows everyone down.</p>
 </div>
@@ -8678,10 +8699,10 @@ value with a + or - sign above or below its bar, so the reader does not have to 
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<textarea rows="3" style="width:100%; font-family:monospace;">
-Use natural colors for the weather types: sun #fcb316, fog #b8b4c8, drizzle #7fa7d6, rain #2b5ea7, snow #e8e6f0.
+<p><strong>Prompt to get the after chart:</strong></p>
+<div class="highlight"><pre><span></span>Use natural colors for the weather types: sun #fcb316, fog #b8b4c8, drizzle #7fa7d6, rain #2b5ea7, snow #e8e6f0.
 Stack them in that order, put the legend on top, and title the chart with the seasonal pattern.
-</textarea>
+</pre></div>
 <hr/>
 <h2 id="9.-Put-the-legend-in-the-title">9. Put the legend in the title<a class="anchor-link" href="#9.-Put-the-legend-in-the-title">¶</a></h2><p><strong>The idea:</strong> with only 2 or 3 groups, write the group names in the title in their own colors. The reader learns the color code while reading the headline, and you get to delete the legend. Plotly titles accept a bit of HTML, so <code>&lt;span style='color:#fca50a'&gt;dry days&lt;/span&gt;</code> just works.</p>
 </div>
@@ -8772,10 +8793,10 @@ Stack them in that order, put the legend on top, and title the chart with the se
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<textarea rows="3" style="width:100%; font-family:monospace;">
-Remove the legend and color the words "rainy days" and "dry days" in the title to match their lines, using HTML spans
-like <span style="color:#3b528b">rainy days</span>. Add the overall averages for each group to the subtitle.
-</textarea>
+<p><strong>Prompt to get the after chart:</strong></p>
+<div class="highlight"><pre><span></span>Remove the legend and color the words "rainy days" and "dry days" in the title to match their lines, using HTML spans
+like &lt;span style='color:#3b528b'&gt;rainy days&lt;/span&gt;. Add the overall averages for each group to the subtitle.
+</pre></div>
 <hr/>
 <h2 id="10.-Know-when-to-show-off">10. Know when to show off<a class="anchor-link" href="#10.-Know-when-to-show-off">¶</a></h2><p><strong>The idea:</strong> most charts should be calm and easy to decode. But sometimes the job is to make people <strong>feel</strong> something, stop scrolling, or remember. That is the time for a dark background and a bold palette like inferno.</p>
 <p>The most famous example is climate scientist Ed Hawkins' <strong>warming stripes</strong> (2018): one stripe per year, colored by temperature, no axes at all. It has been printed on t-shirts, scarves, and even a car. (<a target="_blank" rel="noopener" href="https://showyourstripes.info/">#ShowYourStripes</a>) Here is the same idea with 4 years of Seattle days.</p>
@@ -8858,10 +8879,10 @@ like <span style="color:#3b528b">rainy days</span>. Add the overall averages for
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <p>Four summers glow, four winters fade to black, and you did not need to read a single number. Use this power sparingly. If every chart shows off, none of them do.</p>
-<textarea rows="3" style="width:100%; font-family:monospace;">
-Make "warming stripes" from datasets/seattle_weather.csv: px.imshow of a single row of daily highs (°F) with the dates as x,
+<p><strong>Prompt to get the after chart:</strong></p>
+<div class="highlight"><pre><span></span>Make "warming stripes" from datasets/seattle_weather.csv: px.imshow of a single row of daily highs (°F) with the dates as x,
 the inferno color scale, aspect="auto", the plotly_dark template, no y axis, and x ticks every 6 months.
-</textarea>
+</pre></div>
 <h2 id="Recap">Recap<a class="anchor-link" href="#Recap">¶</a></h2><table>
 <thead>
 <tr>

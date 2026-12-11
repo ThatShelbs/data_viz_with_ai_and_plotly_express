@@ -8,7 +8,8 @@ What it does for each notebook
    on GitHub and in the HTML portables. (Learners who run it get interactive charts.)
 2. Saves the chart from every code cell tagged "image:<file_name>" to images/<file_name>.png
 3. Saves the notebook with its outputs
-4. Exports a self-contained HTML copy (images embedded, web links open in a new tab) to portables/
+4. Exports a self-contained HTML copy (images embedded, web links open in a new tab,
+   AI prompts in gray boxes) to portables/
 """
 
 import base64
@@ -30,6 +31,11 @@ import plotly.io as pio
 pio.renderers.default = "png"
 pio.renderers["png"].scale = 2
 pio.templates["plotly_white"].layout.width = 1000
+"""
+
+PROMPT_STYLE = """<style>
+.jp-RenderedMarkdown pre { background: #f4f3f8; border-radius: 6px; padding: 12px 14px; white-space: pre-wrap; }
+</style>
 """
 
 only = sys.argv[1] if len(sys.argv) > 1 else ""
@@ -68,5 +74,7 @@ for path in notebooks:
     # Open web links (like the Colab badge) in a new tab. Colab refuses to load inside
     # a frame, so without this the badge does nothing in previews like Outlook, Teams or OneDrive
     html = html.replace('<a href="http', '<a target="_blank" rel="noopener" href="http')
+    # Show the AI prompts (text blocks in markdown cells) as gray boxes that wrap long lines, like GitHub and Colab do
+    html = html.replace("</head>", PROMPT_STYLE + "</head>", 1)
     (PORTABLES / f"{path.stem}.html").write_text(html, encoding="utf-8")
     print(f"  done: {count} code cells, portable saved")

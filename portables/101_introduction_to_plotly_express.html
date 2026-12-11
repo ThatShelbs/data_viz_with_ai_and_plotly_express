@@ -7793,7 +7793,10 @@ a.anchor-link {
     white-space: normal;
   }
 </style>
-<!-- End of mermaid configuration --></head>
+<!-- End of mermaid configuration --><style>
+.jp-RenderedMarkdown pre { background: #f4f3f8; border-radius: 6px; padding: 12px 14px; white-space: pre-wrap; }
+</style>
+</head>
 <body class="jp-Notebook" data-jp-theme-light="true" data-jp-theme-name="JupyterLab Light">
 <main>
 <div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=023f0c1c">
@@ -7814,6 +7817,24 @@ a.anchor-link {
 <li>How to make the 10 fundamental charts everyone should know</li>
 </ol>
 <p><strong>How to use this notebook:</strong> read the words, look at the charts, and skim the code only if you are curious. To run the code yourself, click the <strong>Open in Colab</strong> badge above and press <strong>Shift + Enter</strong> on each cell, starting at the top.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=798c17c6">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<h2 id="No-coding?-Use-the-AI-prompts">No coding? Use the AI prompts<a class="anchor-link" href="#No-coding?-Use-the-AI-prompts">¶</a></h2><p>Every chart in this notebook comes with a prompt written in plain English. Copy it into an AI assistant and it writes the code for you. Here are 3 ways to use them:</p>
+<ol>
+<li><strong>In Google Colab (easiest).</strong> Click the <strong>Open in Colab</strong> badge above, sign in with a Google account, and run the Setup cell. Then click the <strong>Gemini</strong> button and paste the prompt. Gemini writes the code, and you press the play button to run it.</li>
+<li><strong>In ChatGPT, Claude, or Gemini.</strong> Download the CSV file the prompt names from the <a target="_blank" rel="noopener" href="https://github.com/ThatShelbs/data_viz_with_ai_and_plotly_express/tree/main/datasets">datasets folder</a>, upload it to the chat, and paste the prompt. Many assistants can run the code and show you the chart right in the chat. If yours cannot, paste its code into Colab.</li>
+<li><strong>Stuck on a piece of code?</strong> Paste the code cell into any AI assistant along with this prompt:</li>
+</ol>
+<div class="highlight"><pre><span></span>Explain this code like I have never coded before. Go one line at a time and use plain English.
+</pre></div>
 </div>
 </div>
 </div>
@@ -8303,11 +8324,11 @@ a.anchor-link {
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <h3 id="Chart-1:-Bar-chart">Chart 1: Bar chart<a class="anchor-link" href="#Chart-1:-Bar-chart">¶</a></h3><p><strong>Use it to compare amounts across categories.</strong> It is the most useful chart in the world, and it is not close. Bars are read by length from a shared baseline, which our eyes judge very accurately.</p>
-<textarea rows="4" style="width:100%; font-family:monospace;">
-Using Python and Plotly Express, load datasets/gapminder.csv and make a horizontal bar chart of the 10 most populous countries in 2007.
+<p><strong>Prompt to try:</strong></p>
+<div class="highlight"><pre><span></span>Using Python and Plotly Express, load datasets/gapminder.csv and make a horizontal bar chart of the 10 most populous countries in 2007.
 Show population in millions, sort so the biggest bar is on top, use one color (#3b528b), and print the value on each bar.
 Use a title that states the main takeaway.
-</textarea>
+</pre></div>
 </div>
 </div>
 </div>
@@ -8359,11 +8380,11 @@ Use a title that states the main takeaway.
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <h3 id="Chart-2:-Line-chart-(time-series)">Chart 2: Line chart (time series)<a class="anchor-link" href="#Chart-2:-Line-chart-(time-series)">¶</a></h3><p><strong>Use it to show change over time.</strong> The line connects the dots, which tells the reader that the points belong in order.</p>
-<textarea rows="4" style="width:100%; font-family:monospace;">
-Using Python and Plotly Express, load datasets/stocks.csv (weekly prices where every stock starts at 1.0 in January 2018).
+<p><strong>Prompt to try:</strong></p>
+<div class="highlight"><pre><span></span>Using Python and Plotly Express, load datasets/stocks.csv (weekly prices where every stock starts at 1.0 in January 2018).
 Make a line chart for MSFT, AAPL, and FB only. Format the y axis as dollars, add a dotted line at $1 so we can see gains vs losses,
 put the legend on top, and write a title that says how much $1 in Microsoft grew to.
-</textarea>
+</pre></div>
 </div>
 </div>
 </div>
@@ -8423,11 +8444,11 @@ put the legend on top, and write a title that says how much $1 in Microsoft grew
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <h3 id="Chart-3:-Scatter-plot">Chart 3: Scatter plot<a class="anchor-link" href="#Chart-3:-Scatter-plot">¶</a></h3><p><strong>Use it to see if two numbers move together.</strong> Each dot is one thing (here, one restaurant bill). A trend line helps the reader see the pattern through the noise.</p>
-<textarea rows="4" style="width:100%; font-family:monospace;">
-Using Python and Plotly Express, load datasets/tips.csv and make a scatter plot of total_bill (x) vs tip (y).
+<p><strong>Prompt to try:</strong></p>
+<div class="highlight"><pre><span></span>Using Python and Plotly Express, load datasets/tips.csv and make a scatter plot of total_bill (x) vs tip (y).
 Add an ordinary least squares trend line in a darker color, make the dots slightly see-through, label the axes in dollars,
 and put the slope of the line in the title in plain English (write "dollars" instead of two $ signs, which Plotly reads as math).
-</textarea>
+</pre></div>
 </div>
 </div>
 </div>
@@ -8477,11 +8498,11 @@ and put the slope of the line in the title in plain English (write "dollars" ins
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <h3 id="Chart-4:-Histogram">Chart 4: Histogram<a class="anchor-link" href="#Chart-4:-Histogram">¶</a></h3><p><strong>Use it to see the shape of one number.</strong> Where do most values land? Is there a long tail? A histogram sorts values into bins and counts them.</p>
-<textarea rows="4" style="width:100%; font-family:monospace;">
-Using Python and Plotly Express, load datasets/tips.csv, add a tip_percent column (tip / total_bill * 100),
+<p><strong>Prompt to try:</strong></p>
+<div class="highlight"><pre><span></span>Using Python and Plotly Express, load datasets/tips.csv, add a tip_percent column (tip / total_bill * 100),
 and make a histogram of tip_percent with about 35 bins. Add a dashed vertical line at the median with a label.
 Title it with where the middle half of tips fall.
-</textarea>
+</pre></div>
 </div>
 </div>
 </div>
@@ -8535,11 +8556,11 @@ Title it with where the middle half of tips fall.
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <p><strong>Spot the outlier?</strong> One generous soul tipped 71%. Histograms are great at catching those.</p>
 <h3 id="Chart-5:-Box-plot">Chart 5: Box plot<a class="anchor-link" href="#Chart-5:-Box-plot">¶</a></h3><p><strong>Use it to compare spreads across groups.</strong> The box holds the middle half of the values, the line inside is the median, and the whiskers reach toward the extremes. It packs a whole histogram into one shape.</p>
-<textarea rows="4" style="width:100%; font-family:monospace;">
-Using Python and Plotly Express, load datasets/seattle_weather.csv. Convert temp_max from Celsius to Fahrenheit
+<p><strong>Prompt to try:</strong></p>
+<div class="highlight"><pre><span></span>Using Python and Plotly Express, load datasets/seattle_weather.csv. Convert temp_max from Celsius to Fahrenheit
 and add a short month name column. Make a box plot of daily high temperature by month in calendar order, one color,
 show only outlier points, and use a title that gives the coldest and warmest month medians.
-</textarea>
+</pre></div>
 </div>
 </div>
 </div>
@@ -8590,11 +8611,11 @@ show only outlier points, and use a title that gives the coldest and warmest mon
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <h3 id="Chart-6:-Area-chart">Chart 6: Area chart<a class="anchor-link" href="#Chart-6:-Area-chart">¶</a></h3><p><strong>Use it to show how a total changes over time and what it is made of.</strong> Stacked areas work best with a handful of groups. Put the biggest, steadiest group at the bottom.</p>
-<textarea rows="4" style="width:100%; font-family:monospace;">
-Using Python and Plotly Express, load datasets/gapminder.csv, total the population by year and continent,
+<p><strong>Prompt to try:</strong></p>
+<div class="highlight"><pre><span></span>Using Python and Plotly Express, load datasets/gapminder.csv, total the population by year and continent,
 and make a stacked area chart in billions. Stack Asia at the bottom, then Africa, Americas, Europe, Oceania.
 Use these colors: Asia #440154, Africa #3b528b, Americas #21918c, Europe #5ec962, Oceania #c2a300.
-</textarea>
+</pre></div>
 </div>
 </div>
 </div>
@@ -8646,11 +8667,11 @@ Use these colors: Asia #440154, Africa #3b528b, Americas #21918c, Europe #5ec962
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <h3 id="Chart-7:-Heatmap">Chart 7: Heatmap<a class="anchor-link" href="#Chart-7:-Heatmap">¶</a></h3><p><strong>Use it to spot patterns in a grid.</strong> Rows and columns are categories (here, years and months) and color shows the amount. Patterns jump out, like the big dry gap in the middle of every Seattle year.</p>
-<textarea rows="4" style="width:100%; font-family:monospace;">
-Using Python and Plotly Express, load datasets/seattle_weather.csv. Total the precipitation (mm) for each year and month,
+<p><strong>Prompt to try:</strong></p>
+<div class="highlight"><pre><span></span>Using Python and Plotly Express, load datasets/seattle_weather.csv. Total the precipitation (mm) for each year and month,
 convert it to inches, and show it as a heatmap with px.imshow. Months as columns in calendar order, years as rows,
 reversed viridis so wetter is darker, and print each value with 1 decimal.
-</textarea>
+</pre></div>
 </div>
 </div>
 </div>
@@ -8700,11 +8721,11 @@ reversed viridis so wetter is darker, and print each value with 1 decimal.
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <h3 id="Chart-8:-Pie-chart-(the-donut-version)">Chart 8: Pie chart (the donut version)<a class="anchor-link" href="#Chart-8:-Pie-chart-(the-donut-version)">¶</a></h3><p><strong>Use it only for parts of a whole with 2 or 3 slices.</strong> People are bad at comparing angles, so pies fall apart fast with more slices. With 2 slices, though, a donut is quick and friendly. (Notebook 102 has more to say about pies. Bring snacks.)</p>
-<textarea rows="4" style="width:100%; font-family:monospace;">
-Using Python and Plotly Express, load datasets/tips.csv and make a donut chart of total_bill summed by time (Lunch vs Dinner).
+<p><strong>Prompt to try:</strong></p>
+<div class="highlight"><pre><span></span>Using Python and Plotly Express, load datasets/tips.csv and make a donut chart of total_bill summed by time (Lunch vs Dinner).
 Color Dinner #440154 and Lunch light gray, show the label and percent on each slice (horizontal text), hide the legend,
 and use a title that turns the percent into plain words.
-</textarea>
+</pre></div>
 </div>
 </div>
 </div>
@@ -8753,11 +8774,11 @@ and use a title that turns the percent into plain words.
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <h3 id="Chart-9:-Map-(choropleth)">Chart 9: Map (choropleth)<a class="anchor-link" href="#Chart-9:-Map-(choropleth)">¶</a></h3><p><strong>Use it when location is the story.</strong> A choropleth colors each region by a number. One warning: big countries grab attention just for being big, so do not let land area fool you.</p>
-<textarea rows="4" style="width:100%; font-family:monospace;">
-Using Python and Plotly Express, load datasets/gapminder.csv, keep 2007, and make a world choropleth of lifeExp using the iso_alpha column.
+<p><strong>Prompt to try:</strong></p>
+<div class="highlight"><pre><span></span>Using Python and Plotly Express, load datasets/gapminder.csv, keep 2007, and make a world choropleth of lifeExp using the iso_alpha column.
 Use the viridis scale, the natural earth projection, no frame, country names on hover,
 and a title comparing the highest and lowest country.
-</textarea>
+</pre></div>
 </div>
 </div>
 </div>
@@ -8811,11 +8832,11 @@ and a title comparing the highest and lowest country.
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <h3 id="Chart-10:-Bubble-chart">Chart 10: Bubble chart<a class="anchor-link" href="#Chart-10:-Bubble-chart">¶</a></h3><p><strong>Use it to show 3 or 4 numbers at once.</strong> It is a scatter plot where dot size adds a third number and color adds a category. This exact chart made the statistician Hans Rosling famous in his TED talk <a target="_blank" rel="noopener" href="https://www.ted.com/talks/hans_rosling_the_best_stats_you_ve_ever_seen">The best stats you've ever seen</a>, which has been played more than 15 million times. In notebook 201 we will make it move.</p>
-<textarea rows="4" style="width:100%; font-family:monospace;">
-Using Python and Plotly Express, load datasets/gapminder.csv and keep 2007. Make a bubble chart with gdpPercap on a log x axis,
+<p><strong>Prompt to try:</strong></p>
+<div class="highlight"><pre><span></span>Using Python and Plotly Express, load datasets/gapminder.csv and keep 2007. Make a bubble chart with gdpPercap on a log x axis,
 lifeExp on y, bubble size by pop, and color by continent with my continent color map. Show the country name on hover,
 make the biggest bubble about 55 pixels, use clean dollar ticks (500, 1k, 2k, 5k...), and give the axes plain English labels.
-</textarea>
+</pre></div>
 </div>
 </div>
 </div>
