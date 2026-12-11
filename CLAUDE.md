@@ -68,6 +68,7 @@ A person will walk away with important skills for an AI coding future.
 - `portables/` - each notebook is also exported as a self-contained .html version and saved here
 - `scripts/` - the build scripts that make the datasets, artwork, notebook outputs, portables, and job aid
 - `job_aid/` - the .docx job aid
+- `start_jupyter.bat` / `start_jupyter.command` - double-click launchers (Windows / Mac) that install uv if missing, run `uv sync`, and open JupyterLab in the repo folder. The .bat also makes a gitignored `Start Jupyter.lnk` shortcut with the Jupyter logo (borrowed from the installed `jupyter_server` package)
 - `101_introduction_to_plotly_express.ipynb` - history of package, popularity of package, age of package, comparison with other similar packages, what makes it unique, make 10 fundamental charts (bar chart, time series, etc.)
 - `102_data_visualization_best_practices_with_plotly_express.ipynb` - run through 10 best practices of data visualization and also show a bad example and a good example of each rule in a chart
 - `103_effective_ai_prompting_with_plotly_express.ipynb` - given a dataset run through prompt engineering best practices and show an ineffective prompt and an effective prompt for 10 different chart types
