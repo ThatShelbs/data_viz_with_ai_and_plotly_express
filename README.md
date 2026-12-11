@@ -37,14 +37,20 @@ Pick whichever is easiest for you.
 
 1. **Run it in your browser (recommended).** Click an **Open in Colab** badge above, sign in with any Google account, and press **Shift + Enter** on each cell from the top. The first cell downloads the course files for you.
 2. **Just read it.** Download any file in [`portables/`](portables/) and open it in your web browser. Every chart is included, nothing to install.
-3. **Run it on your own computer.** Install [uv](https://docs.astral.sh/uv/), then:
+3. **Run it on your own computer.** Click the green **Code** button on GitHub, choose **Download ZIP**, and unzip it. Then double-click the launcher for your computer:
+    - **Windows:** `start_jupyter.bat`
+    - **Mac:** `start_jupyter.command` (the first time, right-click it and choose **Open**, since Macs are suspicious of anything downloaded)
 
-```bash
-git clone https://github.com/ThatShelbs/data_viz_with_ai_and_plotly_express.git
-cd data_viz_with_ai_and_plotly_express
-uv sync
-uv run jupyter lab
-```
+    The launcher installs [uv](https://docs.astral.sh/uv/) if you don't have it, installs Python and every package the course needs, and opens JupyterLab in your browser. The first run takes a minute or two. Keep the black window open while you work and close it when you're done. On Windows it also leaves a **Start Jupyter** shortcut with the Jupyter logo next to it. Drag that shortcut to your desktop for next time.
+
+    Like the command line? This does the same thing:
+
+    ```bash
+    git clone https://github.com/ThatShelbs/data_viz_with_ai_and_plotly_express.git
+    cd data_viz_with_ai_and_plotly_express
+    uv sync
+    uv run jupyter lab
+    ```
 
 Prefer paper? The printable **[job aid](job_aid/plotly_express_course_job_aid.docx)** has setup steps, the course map, the 10 part prompt checklist, a chart chooser, and a best practice checklist on 3 pages.
 
@@ -52,6 +58,8 @@ Prefer paper? The printable **[job aid](job_aid/plotly_express_course_job_aid.do
 
 ```
 ├── 101 ... 202 *.ipynb     the course notebooks (start here)
+├── start_jupyter.bat       double-click to open the course in Jupyter (Windows)
+├── start_jupyter.command   double-click to open the course in Jupyter (Mac)
 ├── portables/              each notebook as a single self-contained HTML page
 ├── images/                 banners, diagrams, and every chart, named <notebook>_<order>_<description>.png
 ├── datasets/               every dataset as .csv and .parquet

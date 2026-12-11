@@ -114,11 +114,14 @@ tip.add_run("Open any file in the portables folder. Each one is a single web pag
 
 doc.add_heading("Or run it on your own computer", level=1)
 steps([
-    "Install uv (a free tool that sets up Python for you): https://docs.astral.sh/uv/",
-    "Download the course: git clone " + REPO + ".git",
-    "In that folder, run: uv sync",
-    "Then run: uv run jupyter lab   (your browser opens, and you can click a notebook)",
+    "On the course page, click the green Code button, choose Download ZIP, and unzip it.",
+    "Double-click start_jupyter.bat (Windows) or start_jupyter.command (Mac: right-click, then Open, the first time).",
+    "Wait a minute or two the first time while it installs everything. Your browser opens to the course.",
+    "Keep the black window open while you work. Close it when you are done.",
 ])
+again = doc.add_paragraph()
+again.add_run("Next time: ").bold = True
+again.add_run("on Windows, double-click the Start Jupyter shortcut (it has the orange Jupyter logo). Drag it to your desktop to keep it handy.")
 
 doc.add_heading("Course map", level=1)
 table([
@@ -198,6 +201,7 @@ table([
     ["FileNotFoundError: datasets/...", "Run the first (setup) cell of the notebook again. In Colab it downloads the files."],
     ["Chart is blank or missing", "Run the cells in order from the top (Runtime > Run all in Colab)."],
     ["Title shows weird italic math", "Two $ signs in one title. Write \"dollars\" or use only one $."],
+    ["Launcher stops with an error", "Unzip the whole folder first. It cannot run from inside a ZIP file. Still stuck? Use Colab."],
     ["AI chart looks wrong", "Tell it what one row means, ask for the numbers behind the chart, and check them."],
 ], widths=[2.3, 4.4])
 
